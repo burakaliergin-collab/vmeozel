@@ -1,4 +1,3 @@
-
 <!DOCTYPE html>
 <html lang="tr">
 <head>
@@ -162,9 +161,11 @@
     }
 
     .json-info {
-      font-size: 0.9rem;
+      font-size: 0.88rem;
       font-weight: 700;
       color: #334155;
+      flex: 1;
+      min-width: 200px;
     }
 
     .json-loader-bar.loaded .json-info {
@@ -175,13 +176,38 @@
       color: #991b1b;
     }
 
+    .json-actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      align-items: center;
+    }
+
+    .json-sync-btn {
+      background: #10b981;
+      color: #fff;
+      border: none;
+      border-radius: 12px;
+      padding: 10px 14px;
+      font-size: 0.86rem;
+      font-weight: 800;
+      cursor: pointer;
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+    }
+
+    .json-sync-btn:active {
+      transform: scale(0.97);
+    }
+
     .json-pick-btn {
       background: #4f46e5;
       color: #fff;
       border: none;
       border-radius: 12px;
       padding: 10px 14px;
-      font-size: 0.88rem;
+      font-size: 0.86rem;
       font-weight: 800;
       cursor: pointer;
       display: inline-flex;
@@ -735,7 +761,6 @@
   </style>
 </head>
 <body>
-  <!-- Shared hidden file input linked via <label for="jsonFileInput"> -->
   <input type="file" id="jsonFileInput" class="hidden-file-input" accept=".json,application/json" onchange="handleJsonUpload(event)" />
 
   <div class="app-container">
@@ -756,8 +781,11 @@
 
         <!-- JSON Source Status & Quick Loader -->
         <div class="json-loader-bar" id="jsonLoaderBar">
-          <div class="json-info" id="jsonStatusText">⏳ kelimeler.json kontrol ediliyor...</div>
-          <label for="jsonFileInput" class="json-pick-btn">📂 kelimeler.json Seç / Güncelle</label>
+          <div class="json-info" id="jsonStatusText">⏳ Sunucudan kelimeler.json çekiliyor...</div>
+          <div class="json-actions">
+            <button type="button" class="json-sync-btn" onclick="fetchFromServer(true)">🔄 Sunucudan Yenile</button>
+            <label for="jsonFileInput" class="json-pick-btn">📂 Dosya Seç</label>
+          </div>
         </div>
 
         <span class="section-label">1. Kelime Başlığı / Kategorisi</span>
@@ -869,9 +897,9 @@
       <input type="range" id="micSensitivity" min="15" max="90" value="38" style="width:100%;" oninput="updateSensitivity(this.value)" />
       <div style="font-size:0.82rem; color:#64748b; text-align:right;" id="sensLabel">Eşik: 38</div>
 
-      <span class="section-label">kelimeler.json Yapısı (Yeni Başlık &amp; Kelime Ekleme)</span>
+      <span class="section-label">kelimeler.json Yapısı (Sunucuda Güncelleme)</span>
       <div class="file-box">
-        <div><strong>kelimeler.json</strong> dosyasını Not Defteri ile açıp istediğin kadar yeni başlık ve kelime ekleyebilirsin:</div>
+        <div>Sunucuda <strong>index.html</strong> ile aynı klasörde bulunan <strong>kelimeler.json</strong> dosyasını güncellediğinde <strong>"Sunucudan Yenile"</strong> butonuna basman yeterlidir:</div>
         <pre>{
   "Goethe A1": [
     { "german": "der Apfel", "turkish": "elma" }
@@ -881,13 +909,13 @@
   ]
 }</pre>
       </div>
-      <label for="jsonFileInput" class="secondary-btn">📂 Güncel kelimeler.json Dosyasını Yükle</label>
+      <button type="button" class="secondary-btn" onclick="fetchFromServer(true); closeSettings();">🔄 Sunucudan kelimeler.json Yenile</button>
+      <label for="jsonFileInput" class="secondary-btn">📂 Yerel Bilgisayardan Dosya Seç</label>
       <button class="primary-btn" style="margin-top:16px; padding:14px;" onclick="closeSettings()">TAMAM</button>
     </div>
   </div>
 
   <script>
-    // Safe Storage Helpers
     function safeStorageGet(key) {
       try {
         return localStorage.getItem(key);
@@ -904,24 +932,20 @@
       }
     }
 
-    // Dynamic Word Categories loaded from kelimeler.json
     let wordCategories = {};
     let selectedCategory = '__ALL__';
 
-    // Game Settings & State
     let cardDurationSec = 15;
     let ttsEnabled = true;
     let playerCount = 2;
     let players = [];
     let activePlayerIndex = 0;
 
-    // Deck & Queue State
     let deck = [];
     let currentCard = null;
     let cardsSeenCount = 0;
     let isRoundLocked = false;
 
-    // Timers
     let cardTimerInterval = null;
     let cardTimeLeft = 15;
     let ttsInterval = null;
@@ -929,7 +953,6 @@
     let sessionSeconds = 0;
     const MAX_SESSION_SECONDS = 3600;
 
-    // Audio / Mic State
     let audioCtx = null;
     let analyser = null;
     let micStream = null;
@@ -937,12 +960,11 @@
     let micThreshold = 38;
     let lastBellTimestamp = 0;
 
-    // Initialize App
     async function init() {
       loadSavedPreferences();
       renderPlayerCountButtons();
       renderPlayerInputs();
-      await loadWordDatabase();
+      await fetchFromServer(false);
     }
 
     function loadSavedPreferences() {
@@ -958,7 +980,6 @@
       }
     }
 
-    // Normalize JSON input into { "Heading": [ { german, turkish, category }, ... ] }
     function normalizeWordData(raw) {
       const normalized = {};
       if (Array.isArray(raw)) {
@@ -991,42 +1012,63 @@
       return normalized;
     }
 
-    async function loadWordDatabase() {
-      // 1. Try fetching kelimeler.json from the same directory
-      try {
-        const res = await fetch('./kelimeler.json?v=' + Date.now(), { cache: 'no-store' });
-        if (res.ok) {
-          const json = await res.json();
-          const parsed = normalizeWordData(json);
-          if (Object.keys(parsed).length > 0) {
-            wordCategories = parsed;
-            safeStorageSet('almanca_json_cache', JSON.stringify(wordCategories));
-            updateJsonStatusUI('loaded', 'kelimeler.json otomatik yüklendi');
-            renderCategoryButtons();
-            return;
-          }
+    async function fetchFromServer(isManualClick) {
+      const statusText = document.getElementById('jsonStatusText');
+      const bar = document.getElementById('jsonLoaderBar');
+      bar.classList.remove('loaded', 'error');
+      statusText.textContent = '⏳ Sunucudan kelimeler.json çekiliyor...';
+
+      if (window.location.protocol === 'file:') {
+        const usedCache = tryLoadCachedWords('Yerel/Ortak klasör (file://) modunda kayıtlı liste yüklendi');
+        if (!usedCache) {
+          updateJsonStatusUI('error', 'Ortak klasör (file://) doğrudan ağ okumasına izin vermez. HTTP sunucu adresiyle açın veya "Dosya Seç" kullanın.');
+          renderCategoryButtons();
+        } else if (isManualClick) {
+          alert('Bu sayfa HTTP sunucusu yerine doğrudan dosya yolundan (file://) açılmış. Sunucudan otomatik çekmesi için http://... adresiyle açmalısınız.');
         }
-      } catch (e) {
-        console.info('Direct fetch skipped (file:// mode), checking cache or manual upload.');
+        return;
       }
 
-      // 2. Fallback to cached JSON in localStorage
+      try {
+        const url = './kelimeler.json?t=' + Date.now();
+        const res = await fetch(url, { cache: 'no-store' });
+        if (!res.ok) {
+          throw new Error('HTTP ' + res.status + ' - Sunucuda kelimeler.json bulunamadı');
+        }
+        const json = await res.json();
+        const parsed = normalizeWordData(json);
+        if (Object.keys(parsed).length === 0) {
+          throw new Error('kelimeler.json içi boş veya hatalı formatta');
+        }
+        wordCategories = parsed;
+        safeStorageSet('almanca_json_cache', JSON.stringify(wordCategories));
+        updateJsonStatusUI('loaded', 'Sunucudan kelimeler.json çekildi');
+        renderCategoryButtons();
+      } catch (err) {
+        console.warn('Server fetch error:', err);
+        const usedCache = tryLoadCachedWords('Sunucuya ulaşılamadı, son kayıtlı liste yüklendi');
+        if (!usedCache) {
+          updateJsonStatusUI('error', 'Sunucudan çekilemedi: ' + err.message);
+          renderCategoryButtons();
+        } else if (isManualClick) {
+          alert('Sunucudan güncellenemedi: ' + err.message);
+        }
+      }
+    }
+
+    function tryLoadCachedWords(msg) {
       const cached = safeStorageGet('almanca_json_cache');
-      if (cached) {
-        try {
-          const parsed = normalizeWordData(JSON.parse(cached));
-          if (Object.keys(parsed).length > 0) {
-            wordCategories = parsed;
-            updateJsonStatusUI('loaded', 'Kayıtlı kelimeler.json hafızadan yüklendi');
-            renderCategoryButtons();
-            return;
-          }
-        } catch (e) {}
-      }
-
-      // 3. Prompt user to select kelimeler.json once
-      updateJsonStatusUI('error', 'Başlamak için sağdaki butondan kelimeler.json dosyasını seçin.');
-      renderCategoryButtons();
+      if (!cached) return false;
+      try {
+        const parsed = normalizeWordData(JSON.parse(cached));
+        if (Object.keys(parsed).length > 0) {
+          wordCategories = parsed;
+          updateJsonStatusUI('loaded', msg);
+          renderCategoryButtons();
+          return true;
+        }
+      } catch (e) {}
+      return false;
     }
 
     function updateJsonStatusUI(state, prefixMsg) {
@@ -1081,7 +1123,7 @@
       const headings = Object.keys(wordCategories);
 
       if (headings.length === 0) {
-        grid.innerHTML = '<div style="grid-column:1/-1; text-align:center; color:#64748b; padding:12px; font-weight:700;">Henüz kelime listesi yüklenmedi. Yukarıdaki "kelimeler.json Seç / Güncelle" butonuna basın.</div>';
+        grid.innerHTML = '<div style="grid-column:1/-1; text-align:center; color:#64748b; padding:12px; font-weight:700;">Henüz kelime listesi yüklenmedi. Yukarıdaki "Sunucudan Yenile" veya "Dosya Seç" butonunu kullanın.</div>';
         return;
       }
 
@@ -1192,7 +1234,6 @@
       }
     }
 
-    // Settings Modal
     function openSettings() {
       document.getElementById('settingsModal').classList.add('open');
     }
@@ -1201,7 +1242,6 @@
       document.getElementById('settingsModal').classList.remove('open');
     }
 
-    // Shuffle helper
     function shuffleArray(arr) {
       const copy = [...arr];
       for (let i = copy.length - 1; i > 0; i--) {
@@ -1211,11 +1251,10 @@
       return copy;
     }
 
-    // Start Game
     async function startGame() {
       const headings = Object.keys(wordCategories);
       if (headings.length === 0) {
-        alert('Lütfen önce yukarıdaki "kelimeler.json Seç / Güncelle" butonundan kelime dosyasını seçin!');
+        alert('Henüz kelime yüklenmedi! Lütfen önce "Sunucudan Yenile" veya "Dosya Seç" butonuna basın.');
         return;
       }
 
@@ -1260,7 +1299,6 @@
       document.getElementById(screenId).classList.add('active');
     }
 
-    // Session Timer (1 Hour limit)
     function startSessionTimer() {
       clearInterval(sessionTimerInterval);
       updateSessionTimerUI();
@@ -1279,7 +1317,6 @@
       document.getElementById('hudSessionTime').textContent = `Süre: ${mins}:${secs}`;
     }
 
-    // Microphone & Continuous Bell Detection
     async function initMicrophone() {
       try {
         if (!navigator.mediaDevices || !navigator.mediaDevices.getUserMedia) {
@@ -1344,7 +1381,6 @@
       requestAnimationFrame(monitorAudioLoop);
     }
 
-    // Speech Synthesis (German Pronunciation every 3s)
     function speakCurrentWord() {
       if (!ttsEnabled || !currentCard || !('speechSynthesis' in window)) return;
       try {
@@ -1378,7 +1414,6 @@
       }
     }
 
-    // Card Progression
     function nextCard() {
       clearInterval(cardTimerInterval);
       stopTTSLoop();
@@ -1564,7 +1599,6 @@
       });
     }
 
-    // End Game & Results Page
     function endGame() {
       isRoundLocked = true;
       clearInterval(cardTimerInterval);
