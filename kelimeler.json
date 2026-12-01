@@ -1,0 +1,5734 @@
+
+
+
+
+{
+  "Goethe A1": [
+    {
+      "german": "abfahren",
+      "turkish": "hareket etmek"
+    },
+    {
+      "german": "abgeben",
+      "turkish": "teslim etmek"
+    },
+    {
+      "german": "abholen",
+      "turkish": "gidip almak"
+    },
+    {
+      "german": "abwaschen",
+      "turkish": "bulaşık yıkamak"
+    },
+    {
+      "german": "an sein",
+      "turkish": "açık olmak"
+    },
+    {
+      "german": "anfangen",
+      "turkish": "başlamak"
+    },
+    {
+      "german": "ankommen",
+      "turkish": "varmak"
+    },
+    {
+      "german": "ankreuzen",
+      "turkish": "işaretlemek"
+    },
+    {
+      "german": "sich anmelden",
+      "turkish": "kayıt olmak"
+    },
+    {
+      "german": "anrufen",
+      "turkish": "telefon etmek"
+    },
+    {
+      "german": "antworten",
+      "turkish": "cevap vermek"
+    },
+    {
+      "german": "anziehen",
+      "turkish": "giymek"
+    },
+    {
+      "german": "arbeiten",
+      "turkish": "çalışmak"
+    },
+    {
+      "german": "aufhören",
+      "turkish": "bırakmak"
+    },
+    {
+      "german": "aufmachen",
+      "turkish": "açmak"
+    },
+    {
+      "german": "aufstehen",
+      "turkish": "ayağa kalkmak"
+    },
+    {
+      "german": "aufwachen",
+      "turkish": "uyanmak"
+    },
+    {
+      "german": "ausfüllen",
+      "turkish": "doldurmak"
+    },
+    {
+      "german": "sich ausruhen",
+      "turkish": "dinlenmek"
+    },
+    {
+      "german": "aussteigen",
+      "turkish": "inmek"
+    },
+    {
+      "german": "backen",
+      "turkish": "fırında pişirmek"
+    },
+    {
+      "german": "baden",
+      "turkish": "banyo yapmak"
+    },
+    {
+      "german": "beginnen",
+      "turkish": "başlamak"
+    },
+    {
+      "german": "bekommen",
+      "turkish": "almak, elde etmek"
+    },
+    {
+      "german": "benutzen",
+      "turkish": "kullanmak"
+    },
+    {
+      "german": "beschreiben",
+      "turkish": "betimlemek"
+    },
+    {
+      "german": "bestellen",
+      "turkish": "sipariş vermek"
+    },
+    {
+      "german": "besuchen",
+      "turkish": "ziyaret etmek"
+    },
+    {
+      "german": "bezahlen",
+      "turkish": "ödemek"
+    },
+    {
+      "german": "bitten",
+      "turkish": "rica etmek"
+    },
+    {
+      "german": "bleiben",
+      "turkish": "kalmak"
+    },
+    {
+      "german": "brauchen",
+      "turkish": "ihtiyaç duymak"
+    },
+    {
+      "german": "bringen",
+      "turkish": "getirmek"
+    },
+    {
+      "german": "buchstabieren",
+      "turkish": "harf harf söylemek"
+    },
+    {
+      "german": "danken",
+      "turkish": "teşekkür etmek"
+    },
+    {
+      "german": "dauern",
+      "turkish": "sürmek"
+    },
+    {
+      "german": "denken",
+      "turkish": "düşünmek"
+    },
+    {
+      "german": "drücken",
+      "turkish": "basmak"
+    },
+    {
+      "german": "duschen",
+      "turkish": "duş almak"
+    },
+    {
+      "german": "dürfen",
+      "turkish": "izinli olmak"
+    },
+    {
+      "german": "einkaufen",
+      "turkish": "alışveriş yapmak"
+    },
+    {
+      "german": "einladen",
+      "turkish": "davet etmek"
+    },
+    {
+      "german": "einschlafen",
+      "turkish": "uykuya dalmak"
+    },
+    {
+      "german": "einsteigen",
+      "turkish": "binmek"
+    },
+    {
+      "german": "sich entschuldigen",
+      "turkish": "özür dilemek"
+    },
+    {
+      "german": "ergänzen",
+      "turkish": "tamamlamak"
+    },
+    {
+      "german": "erklären",
+      "turkish": "açıklamak"
+    },
+    {
+      "german": "erzählen",
+      "turkish": "anlatmak"
+    },
+    {
+      "german": "essen",
+      "turkish": "yemek"
+    },
+    {
+      "german": "fahren",
+      "turkish": "araçla gitmek"
+    },
+    {
+      "german": "fallen",
+      "turkish": "düşmek"
+    },
+    {
+      "german": "fehlen",
+      "turkish": "eksik olmak"
+    },
+    {
+      "german": "feiern",
+      "turkish": "kutlamak"
+    },
+    {
+      "german": "fernsehen",
+      "turkish": "televizyon izlemek"
+    },
+    {
+      "german": "finden",
+      "turkish": "bulmak"
+    },
+    {
+      "german": "fliegen",
+      "turkish": "uçmak"
+    },
+    {
+      "german": "fotografieren",
+      "turkish": "fotoğraf çekmek"
+    },
+    {
+      "german": "fragen",
+      "turkish": "sormak"
+    },
+    {
+      "german": "sich freuen",
+      "turkish": "sevinmek"
+    },
+    {
+      "german": "frühstücken",
+      "turkish": "kahvaltı yapmak"
+    },
+    {
+      "german": "sich fühlen",
+      "turkish": "hissetmek"
+    },
+    {
+      "german": "geben",
+      "turkish": "vermek"
+    },
+    {
+      "german": "gefallen",
+      "turkish": "hoşuna gitmek"
+    },
+    {
+      "german": "gehen",
+      "turkish": "gitmek"
+    },
+    {
+      "german": "gehören",
+      "turkish": "ait olmak"
+    },
+    {
+      "german": "glauben",
+      "turkish": "inanmak"
+    },
+    {
+      "german": "gratulieren",
+      "turkish": "tebrik etmek"
+    },
+    {
+      "german": "haben",
+      "turkish": "sahip olmak"
+    },
+    {
+      "german": "halten",
+      "turkish": "tutmak, durmak"
+    },
+    {
+      "german": "heißen",
+      "turkish": "adı olmak"
+    },
+    {
+      "german": "helfen",
+      "turkish": "yardım etmek"
+    },
+    {
+      "german": "hoffen",
+      "turkish": "ummak"
+    },
+    {
+      "german": "holen",
+      "turkish": "gidip almak"
+    },
+    {
+      "german": "hängen",
+      "turkish": "asılı durmak"
+    },
+    {
+      "german": "hören",
+      "turkish": "duymak"
+    },
+    {
+      "german": "kaufen",
+      "turkish": "satın almak"
+    },
+    {
+      "german": "kennen",
+      "turkish": "tanımak"
+    },
+    {
+      "german": "kennenlernen",
+      "turkish": "tanışmak"
+    },
+    {
+      "german": "kochen",
+      "turkish": "yemek pişirmek"
+    },
+    {
+      "german": "kommen",
+      "turkish": "gelmek"
+    },
+    {
+      "german": "kosten",
+      "turkish": "mal olmak"
+    },
+    {
+      "german": "können",
+      "turkish": "yapabilmek"
+    },
+    {
+      "german": "lachen",
+      "turkish": "gülmek"
+    },
+    {
+      "german": "lassen",
+      "turkish": "bırakmak, izin vermek"
+    },
+    {
+      "german": "laufen",
+      "turkish": "koşmak, yürümek"
+    },
+    {
+      "german": "leben",
+      "turkish": "yaşamak"
+    },
+    {
+      "german": "legen",
+      "turkish": "koymak"
+    },
+    {
+      "german": "lernen",
+      "turkish": "öğrenmek"
+    },
+    {
+      "german": "lesen",
+      "turkish": "okumak"
+    },
+    {
+      "german": "lieben",
+      "turkish": "sevmek"
+    },
+    {
+      "german": "liegen",
+      "turkish": "yatmak, bulunmak"
+    },
+    {
+      "german": "machen",
+      "turkish": "yapmak"
+    },
+    {
+      "german": "markieren",
+      "turkish": "işaretlemek"
+    },
+    {
+      "german": "meinen",
+      "turkish": "düşünmek"
+    },
+    {
+      "german": "mieten",
+      "turkish": "kiralamak"
+    },
+    {
+      "german": "mitbringen",
+      "turkish": "yanında getirmek"
+    },
+    {
+      "german": "mitkommen",
+      "turkish": "birlikte gelmek"
+    },
+    {
+      "german": "mitnehmen",
+      "turkish": "yanında götürmek"
+    },
+    {
+      "german": "mögen",
+      "turkish": "sevmek"
+    },
+    {
+      "german": "müssen",
+      "turkish": "zorunda olmak"
+    },
+    {
+      "german": "nehmen",
+      "turkish": "almak"
+    },
+    {
+      "german": "packen",
+      "turkish": "paketlemek"
+    },
+    {
+      "german": "passen",
+      "turkish": "uymak"
+    },
+    {
+      "german": "passieren",
+      "turkish": "olmak, meydana gelmek"
+    },
+    {
+      "german": "planen",
+      "turkish": "planlamak"
+    },
+    {
+      "german": "probieren",
+      "turkish": "denemek"
+    },
+    {
+      "german": "putzen",
+      "turkish": "temizlemek"
+    },
+    {
+      "german": "rauchen",
+      "turkish": "sigara içmek"
+    },
+    {
+      "german": "regnen",
+      "turkish": "yağmur yağmak"
+    },
+    {
+      "german": "reisen",
+      "turkish": "seyahat etmek"
+    },
+    {
+      "german": "riechen",
+      "turkish": "koklamak, kokmak"
+    },
+    {
+      "german": "rufen",
+      "turkish": "seslenmek"
+    },
+    {
+      "german": "sagen",
+      "turkish": "söylemek"
+    },
+    {
+      "german": "schicken",
+      "turkish": "göndermek"
+    },
+    {
+      "german": "schlafen",
+      "turkish": "uyumak"
+    },
+    {
+      "german": "schließen",
+      "turkish": "kapatmak"
+    },
+    {
+      "german": "schmecken",
+      "turkish": "tadı hoş olmak"
+    },
+    {
+      "german": "schneiden",
+      "turkish": "kesmek"
+    },
+    {
+      "german": "schneien",
+      "turkish": "kar yağmak"
+    },
+    {
+      "german": "schreiben",
+      "turkish": "yazmak"
+    },
+    {
+      "german": "schwimmen",
+      "turkish": "yüzmek"
+    },
+    {
+      "german": "sehen",
+      "turkish": "görmek"
+    },
+    {
+      "german": "sein",
+      "turkish": "olmak"
+    },
+    {
+      "german": "senden",
+      "turkish": "göndermek"
+    },
+    {
+      "german": "setzen",
+      "turkish": "oturtmak"
+    },
+    {
+      "german": "sitzen",
+      "turkish": "oturmak"
+    },
+    {
+      "german": "sollen",
+      "turkish": "gerekmek"
+    },
+    {
+      "german": "spazieren gehen",
+      "turkish": "yürüyüşe çıkmak"
+    },
+    {
+      "german": "spielen",
+      "turkish": "oynamak"
+    },
+    {
+      "german": "sprechen",
+      "turkish": "konuşmak"
+    },
+    {
+      "german": "stehen",
+      "turkish": "ayakta durmak"
+    },
+    {
+      "german": "steigen",
+      "turkish": "yükselmek"
+    },
+    {
+      "german": "stellen",
+      "turkish": "yerleştirmek"
+    },
+    {
+      "german": "studieren",
+      "turkish": "üniversitede okumak"
+    },
+    {
+      "german": "suchen",
+      "turkish": "aramak"
+    },
+    {
+      "german": "tanzen",
+      "turkish": "dans etmek"
+    },
+    {
+      "german": "telefonieren",
+      "turkish": "telefonla konuşmak"
+    },
+    {
+      "german": "tragen",
+      "turkish": "taşımak, giymek"
+    },
+    {
+      "german": "sich treffen",
+      "turkish": "buluşmak"
+    },
+    {
+      "german": "trinken",
+      "turkish": "içmek"
+    },
+    {
+      "german": "tun",
+      "turkish": "yapmak"
+    },
+    {
+      "german": "umsteigen",
+      "turkish": "aktarma yapmak"
+    },
+    {
+      "german": "umziehen",
+      "turkish": "taşınmak (yer değiştirmek)"
+    },
+    {
+      "german": "unterschreiben",
+      "turkish": "imzalamak"
+    },
+    {
+      "german": "verdienen",
+      "turkish": "para kazanmak"
+    },
+    {
+      "german": "vergessen",
+      "turkish": "unutmak"
+    },
+    {
+      "german": "verkaufen",
+      "turkish": "satmak"
+    },
+    {
+      "german": "verlieren",
+      "turkish": "kaybetmek"
+    },
+    {
+      "german": "verstehen",
+      "turkish": "anlamak"
+    },
+    {
+      "german": "sich vorstellen",
+      "turkish": "kendini tanıtmak"
+    },
+    {
+      "german": "waschen",
+      "turkish": "yıkamak"
+    },
+    {
+      "german": "wechseln",
+      "turkish": "değiştirmek"
+    },
+    {
+      "german": "weinen",
+      "turkish": "ağlamak"
+    },
+    {
+      "german": "werden",
+      "turkish": "olmak, dönüşmek"
+    },
+    {
+      "german": "wiederholen",
+      "turkish": "tekrarlamak"
+    },
+    {
+      "german": "wissen",
+      "turkish": "bilmek"
+    },
+    {
+      "german": "wohnen",
+      "turkish": "ikamet etmek"
+    },
+    {
+      "german": "wollen",
+      "turkish": "istemek"
+    },
+    {
+      "german": "wünschen",
+      "turkish": "dilemek"
+    },
+    {
+      "german": "zahlen",
+      "turkish": "ödemek"
+    },
+    {
+      "german": "zeigen",
+      "turkish": "göstermek"
+    },
+    {
+      "german": "zum Frühstück essen",
+      "turkish": "kahvaltıda yemek"
+    },
+    {
+      "german": "zumachen",
+      "turkish": "kapatmak"
+    },
+    {
+      "german": "zuordnen",
+      "turkish": "eşleştirmek"
+    },
+    {
+      "german": "öffnen",
+      "turkish": "açmak"
+    },
+    {
+      "german": "üben",
+      "turkish": "alıştırma yapmak"
+    },
+    {
+      "german": "übernachten",
+      "turkish": "gecelemek"
+    },
+    {
+      "german": "übersetzen",
+      "turkish": "çevirmek"
+    },
+    {
+      "german": "die Schule",
+      "turkish": "okul"
+    },
+    {
+      "german": "der Unterricht",
+      "turkish": "ders"
+    },
+    {
+      "german": "die Prüfung",
+      "turkish": "sınav"
+    },
+    {
+      "german": "die Aufgabe",
+      "turkish": "görev"
+    },
+    {
+      "german": "die Lösung",
+      "turkish": "çözüm"
+    },
+    {
+      "german": "die Antwort",
+      "turkish": "cevap"
+    },
+    {
+      "german": "die Frage",
+      "turkish": "soru"
+    },
+    {
+      "german": "das Beispiel",
+      "turkish": "örnek"
+    },
+    {
+      "german": "der Text",
+      "turkish": "metin"
+    },
+    {
+      "german": "der Satz",
+      "turkish": "cümle"
+    },
+    {
+      "german": "das Wort",
+      "turkish": "kelime"
+    },
+    {
+      "german": "die Sprache",
+      "turkish": "dil"
+    },
+    {
+      "german": "das Heft",
+      "turkish": "defter"
+    },
+    {
+      "german": "das Buch",
+      "turkish": "kitap"
+    },
+    {
+      "german": "die Klasse",
+      "turkish": "sınıf"
+    },
+    {
+      "german": "der Schüler",
+      "turkish": "öğrenci"
+    },
+    {
+      "german": "die Schülerin",
+      "turkish": "kız öğrenci"
+    },
+    {
+      "german": "der Lehrer",
+      "turkish": "öğretmen"
+    },
+    {
+      "german": "die Lehrerin",
+      "turkish": "kadın öğretmen"
+    },
+    {
+      "german": "die Note",
+      "turkish": "not"
+    },
+    {
+      "german": "der Kurs",
+      "turkish": "kurs"
+    },
+    {
+      "german": "die Hausaufgabe",
+      "turkish": "ev ödevi"
+    },
+    {
+      "german": "die Anmeldung",
+      "turkish": "kayıt"
+    },
+    {
+      "german": "der Fehler",
+      "turkish": "hata"
+    },
+    {
+      "german": "die Übung",
+      "turkish": "alıştırma"
+    },
+    {
+      "german": "der Stundenplan",
+      "turkish": "ders programı"
+    },
+    {
+      "german": "die Pause",
+      "turkish": "teneffüs"
+    },
+    {
+      "german": "der Bahnhof",
+      "turkish": "tren istasyonu"
+    },
+    {
+      "german": "die Haltestelle",
+      "turkish": "durak"
+    },
+    {
+      "german": "der Flughafen",
+      "turkish": "havalimanı"
+    },
+    {
+      "german": "der Zug",
+      "turkish": "tren"
+    },
+    {
+      "german": "der Bus",
+      "turkish": "otobüs"
+    },
+    {
+      "german": "die Bahn",
+      "turkish": "raylı ulaşım"
+    },
+    {
+      "german": "die Straßenbahn",
+      "turkish": "tramvay"
+    },
+    {
+      "german": "die U-Bahn",
+      "turkish": "metro"
+    },
+    {
+      "german": "das Fahrrad",
+      "turkish": "bisiklet"
+    },
+    {
+      "german": "das Auto",
+      "turkish": "araba"
+    },
+    {
+      "german": "die Fahrkarte",
+      "turkish": "bilet"
+    },
+    {
+      "german": "der Fahrplan",
+      "turkish": "sefer tarifesi"
+    },
+    {
+      "german": "das Gleis",
+      "turkish": "peron hattı"
+    },
+    {
+      "german": "die Abfahrt",
+      "turkish": "kalkış"
+    },
+    {
+      "german": "die Ankunft",
+      "turkish": "varış"
+    },
+    {
+      "german": "die Verspätung",
+      "turkish": "gecikme"
+    },
+    {
+      "german": "die Reise",
+      "turkish": "seyahat"
+    },
+    {
+      "german": "der Urlaub",
+      "turkish": "tatil"
+    },
+    {
+      "german": "die Ferien",
+      "turkish": "tatil"
+    },
+    {
+      "german": "das Gepäck",
+      "turkish": "bagaj"
+    },
+    {
+      "german": "der Koffer",
+      "turkish": "valiz"
+    },
+    {
+      "german": "das Hotel",
+      "turkish": "otel"
+    },
+    {
+      "german": "die Rezeption",
+      "turkish": "resepsiyon"
+    },
+    {
+      "german": "der Ausflug",
+      "turkish": "gezi"
+    },
+    {
+      "german": "die Richtung",
+      "turkish": "yön"
+    },
+    {
+      "german": "der Weg",
+      "turkish": "yol"
+    },
+    {
+      "german": "die Straße",
+      "turkish": "cadde"
+    },
+    {
+      "german": "die Kreuzung",
+      "turkish": "kavşak"
+    },
+    {
+      "german": "die Ampel",
+      "turkish": "trafik ışığı"
+    },
+    {
+      "german": "der Verkehr",
+      "turkish": "trafik"
+    },
+    {
+      "german": "der Führerschein",
+      "turkish": "ehliyet"
+    },
+    {
+      "german": "der Eingang",
+      "turkish": "giriş"
+    },
+    {
+      "german": "der Ausgang",
+      "turkish": "çıkış"
+    },
+    {
+      "german": "der Preis",
+      "turkish": "fiyat"
+    },
+    {
+      "german": "das Angebot",
+      "turkish": "teklif, indirim"
+    },
+    {
+      "german": "die Kasse",
+      "turkish": "kasa"
+    },
+    {
+      "german": "die Rechnung",
+      "turkish": "fatura"
+    },
+    {
+      "german": "das Geld",
+      "turkish": "para"
+    },
+    {
+      "german": "die Münze",
+      "turkish": "madeni para"
+    },
+    {
+      "german": "der Schein",
+      "turkish": "banknot"
+    },
+    {
+      "german": "die Bank",
+      "turkish": "banka"
+    },
+    {
+      "german": "das Konto",
+      "turkish": "hesap"
+    },
+    {
+      "german": "die Karte",
+      "turkish": "kart"
+    },
+    {
+      "german": "der Supermarkt",
+      "turkish": "süpermarket"
+    },
+    {
+      "german": "das Geschäft",
+      "turkish": "mağaza"
+    },
+    {
+      "german": "der Laden",
+      "turkish": "dükkan"
+    },
+    {
+      "german": "die Größe",
+      "turkish": "beden, boyut"
+    },
+    {
+      "german": "die Kleidung",
+      "turkish": "giysi"
+    },
+    {
+      "german": "die Hose",
+      "turkish": "pantolon"
+    },
+    {
+      "german": "das Hemd",
+      "turkish": "gömlek"
+    },
+    {
+      "german": "die Jacke",
+      "turkish": "ceket"
+    },
+    {
+      "german": "der Mantel",
+      "turkish": "palto"
+    },
+    {
+      "german": "das Kleid",
+      "turkish": "elbise"
+    },
+    {
+      "german": "der Schuh",
+      "turkish": "ayakkabı"
+    },
+    {
+      "german": "die Farbe",
+      "turkish": "renk"
+    },
+    {
+      "german": "der Kunde",
+      "turkish": "müşteri"
+    },
+    {
+      "german": "die Bestellung",
+      "turkish": "sipariş"
+    },
+    {
+      "german": "das Paket",
+      "turkish": "paket"
+    },
+    {
+      "german": "der Arzt",
+      "turkish": "doktor"
+    },
+    {
+      "german": "die Ärztin",
+      "turkish": "kadın doktor"
+    },
+    {
+      "german": "das Krankenhaus",
+      "turkish": "hastane"
+    },
+    {
+      "german": "die Praxis",
+      "turkish": "muayenehane"
+    },
+    {
+      "german": "die Apotheke",
+      "turkish": "eczane"
+    },
+    {
+      "german": "das Medikament",
+      "turkish": "ilaç"
+    },
+    {
+      "german": "das Rezept",
+      "turkish": "reçete"
+    },
+    {
+      "german": "die Krankheit",
+      "turkish": "hastalık"
+    },
+    {
+      "german": "der Schmerz",
+      "turkish": "ağrı"
+    },
+    {
+      "german": "das Fieber",
+      "turkish": "ateş"
+    },
+    {
+      "german": "der Husten",
+      "turkish": "öksürük"
+    },
+    {
+      "german": "die Erkältung",
+      "turkish": "soğuk algınlığı"
+    },
+    {
+      "german": "der Unfall",
+      "turkish": "kaza"
+    },
+    {
+      "german": "die Hilfe",
+      "turkish": "yardım"
+    },
+    {
+      "german": "der Kopf",
+      "turkish": "baş"
+    },
+    {
+      "german": "der Hals",
+      "turkish": "boyun, boğaz"
+    },
+    {
+      "german": "der Rücken",
+      "turkish": "sırt"
+    },
+    {
+      "german": "der Bauch",
+      "turkish": "karın"
+    },
+    {
+      "german": "das Bein",
+      "turkish": "bacak"
+    },
+    {
+      "german": "der Arm",
+      "turkish": "kol"
+    },
+    {
+      "german": "die Hand",
+      "turkish": "el"
+    },
+    {
+      "german": "der Fuß",
+      "turkish": "ayak"
+    },
+    {
+      "german": "das Auge",
+      "turkish": "göz"
+    },
+    {
+      "german": "das Ohr",
+      "turkish": "kulak"
+    },
+    {
+      "german": "der Zahn",
+      "turkish": "diş"
+    },
+    {
+      "german": "die Gesundheit",
+      "turkish": "sağlık"
+    },
+    {
+      "german": "der Termin",
+      "turkish": "randevu"
+    },
+    {
+      "german": "die Wohnung",
+      "turkish": "daire"
+    },
+    {
+      "german": "das Haus",
+      "turkish": "ev"
+    },
+    {
+      "german": "das Zimmer",
+      "turkish": "oda"
+    },
+    {
+      "german": "die Küche",
+      "turkish": "mutfak"
+    },
+    {
+      "german": "das Bad",
+      "turkish": "banyo"
+    },
+    {
+      "german": "der Balkon",
+      "turkish": "balkon"
+    },
+    {
+      "german": "der Garten",
+      "turkish": "bahçe"
+    },
+    {
+      "german": "die Tür",
+      "turkish": "kapı"
+    },
+    {
+      "german": "das Fenster",
+      "turkish": "pencere"
+    },
+    {
+      "german": "der Schlüssel",
+      "turkish": "anahtar"
+    },
+    {
+      "german": "die Miete",
+      "turkish": "kira"
+    },
+    {
+      "german": "der Nachbar",
+      "turkish": "komşu"
+    },
+    {
+      "german": "die Adresse",
+      "turkish": "adres"
+    },
+    {
+      "german": "die Heizung",
+      "turkish": "kalorifer"
+    },
+    {
+      "german": "der Strom",
+      "turkish": "elektrik"
+    },
+    {
+      "german": "das Wasser",
+      "turkish": "su"
+    },
+    {
+      "german": "die Möbel",
+      "turkish": "mobilyalar"
+    },
+    {
+      "german": "der Tisch",
+      "turkish": "masa"
+    },
+    {
+      "german": "der Stuhl",
+      "turkish": "sandalye"
+    },
+    {
+      "german": "das Bett",
+      "turkish": "yatak"
+    },
+    {
+      "german": "der Schrank",
+      "turkish": "dolap"
+    },
+    {
+      "german": "das Regal",
+      "turkish": "raf"
+    },
+    {
+      "german": "die Lampe",
+      "turkish": "lamba"
+    },
+    {
+      "german": "der Kühlschrank",
+      "turkish": "buzdolabı"
+    },
+    {
+      "german": "die Waschmaschine",
+      "turkish": "çamaşır makinesi"
+    },
+    {
+      "german": "der Müll",
+      "turkish": "çöp"
+    },
+    {
+      "german": "die Stadt",
+      "turkish": "şehir"
+    },
+    {
+      "german": "das Dorf",
+      "turkish": "köy"
+    },
+    {
+      "german": "der Park",
+      "turkish": "park"
+    },
+    {
+      "german": "der Aufzug",
+      "turkish": "asansör"
+    },
+    {
+      "german": "die Arbeit",
+      "turkish": "iş"
+    },
+    {
+      "german": "der Beruf",
+      "turkish": "meslek"
+    },
+    {
+      "german": "die Firma",
+      "turkish": "şirket"
+    },
+    {
+      "german": "das Büro",
+      "turkish": "ofis"
+    },
+    {
+      "german": "der Chef",
+      "turkish": "patron"
+    },
+    {
+      "german": "der Kollege",
+      "turkish": "iş arkadaşı"
+    },
+    {
+      "german": "das Gehalt",
+      "turkish": "maaş"
+    },
+    {
+      "german": "die Stelle",
+      "turkish": "iş pozisyonu"
+    },
+    {
+      "german": "die Nachricht",
+      "turkish": "mesaj"
+    },
+    {
+      "german": "die E-Mail",
+      "turkish": "e-posta"
+    },
+    {
+      "german": "der Brief",
+      "turkish": "mektup"
+    },
+    {
+      "german": "der Anruf",
+      "turkish": "telefon araması"
+    },
+    {
+      "german": "das Handy",
+      "turkish": "cep telefonu"
+    },
+    {
+      "german": "der Computer",
+      "turkish": "bilgisayar"
+    },
+    {
+      "german": "das Internet",
+      "turkish": "internet"
+    },
+    {
+      "german": "die Information",
+      "turkish": "bilgi"
+    },
+    {
+      "german": "die Anzeige",
+      "turkish": "ilan"
+    },
+    {
+      "german": "die Zeitung",
+      "turkish": "gazete"
+    },
+    {
+      "german": "die Einladung",
+      "turkish": "davet"
+    },
+    {
+      "german": "die Veranstaltung",
+      "turkish": "etkinlik"
+    },
+    {
+      "german": "die Unterschrift",
+      "turkish": "imza"
+    },
+    {
+      "german": "das Formular",
+      "turkish": "form"
+    },
+    {
+      "german": "die Nummer",
+      "turkish": "numara"
+    },
+    {
+      "german": "das Frühstück",
+      "turkish": "kahvaltı"
+    },
+    {
+      "german": "das Mittagessen",
+      "turkish": "öğle yemeği"
+    },
+    {
+      "german": "das Abendessen",
+      "turkish": "akşam yemeği"
+    },
+    {
+      "german": "das Brot",
+      "turkish": "ekmek"
+    },
+    {
+      "german": "das Brötchen",
+      "turkish": "ekmekçik"
+    },
+    {
+      "german": "die Butter",
+      "turkish": "tereyağı"
+    },
+    {
+      "german": "der Käse",
+      "turkish": "peynir"
+    },
+    {
+      "german": "das Ei",
+      "turkish": "yumurta"
+    },
+    {
+      "german": "die Milch",
+      "turkish": "süt"
+    },
+    {
+      "german": "das Fleisch",
+      "turkish": "et"
+    },
+    {
+      "german": "der Fisch",
+      "turkish": "balık"
+    },
+    {
+      "german": "das Gemüse",
+      "turkish": "sebze"
+    },
+    {
+      "german": "das Obst",
+      "turkish": "meyve"
+    },
+    {
+      "german": "der Apfel",
+      "turkish": "elma"
+    },
+    {
+      "german": "die Kartoffel",
+      "turkish": "patates"
+    },
+    {
+      "german": "der Reis",
+      "turkish": "pirinç"
+    },
+    {
+      "german": "die Suppe",
+      "turkish": "çorba"
+    },
+    {
+      "german": "der Salat",
+      "turkish": "salata"
+    },
+    {
+      "german": "der Kuchen",
+      "turkish": "kek"
+    },
+    {
+      "german": "der Zucker",
+      "turkish": "şeker"
+    },
+    {
+      "german": "das Salz",
+      "turkish": "tuz"
+    },
+    {
+      "german": "der Tee",
+      "turkish": "çay"
+    },
+    {
+      "german": "der Kaffee",
+      "turkish": "kahve"
+    },
+    {
+      "german": "der Saft",
+      "turkish": "meyve suyu"
+    },
+    {
+      "german": "das Getränk",
+      "turkish": "içecek"
+    },
+    {
+      "german": "die Speisekarte",
+      "turkish": "menü"
+    },
+    {
+      "german": "das Restaurant",
+      "turkish": "restoran"
+    },
+    {
+      "german": "der Hunger",
+      "turkish": "açlık"
+    },
+    {
+      "german": "der Durst",
+      "turkish": "susuzluk"
+    },
+    {
+      "german": "die Familie",
+      "turkish": "aile"
+    },
+    {
+      "german": "die Eltern",
+      "turkish": "ebeveynler"
+    },
+    {
+      "german": "die Mutter",
+      "turkish": "anne"
+    },
+    {
+      "german": "der Vater",
+      "turkish": "baba"
+    },
+    {
+      "german": "das Kind",
+      "turkish": "çocuk"
+    },
+    {
+      "german": "der Sohn",
+      "turkish": "oğul"
+    },
+    {
+      "german": "die Tochter",
+      "turkish": "kız evlat"
+    },
+    {
+      "german": "der Bruder",
+      "turkish": "erkek kardeş"
+    },
+    {
+      "german": "die Schwester",
+      "turkish": "kız kardeş"
+    },
+    {
+      "german": "der Freund",
+      "turkish": "arkadaş"
+    },
+    {
+      "german": "die Freundin",
+      "turkish": "kız arkadaş"
+    },
+    {
+      "german": "der Geburtstag",
+      "turkish": "doğum günü"
+    },
+    {
+      "german": "das Geschenk",
+      "turkish": "hediye"
+    },
+    {
+      "german": "das Fest",
+      "turkish": "kutlama"
+    },
+    {
+      "german": "die Party",
+      "turkish": "parti"
+    },
+    {
+      "german": "die Freizeit",
+      "turkish": "boş zaman"
+    },
+    {
+      "german": "das Hobby",
+      "turkish": "hobi"
+    },
+    {
+      "german": "der Sport",
+      "turkish": "spor"
+    },
+    {
+      "german": "das Spiel",
+      "turkish": "oyun"
+    },
+    {
+      "german": "der Verein",
+      "turkish": "dernek, kulüp"
+    },
+    {
+      "german": "das Kino",
+      "turkish": "sinema"
+    },
+    {
+      "german": "der Film",
+      "turkish": "film"
+    },
+    {
+      "german": "das Theater",
+      "turkish": "tiyatro"
+    },
+    {
+      "german": "das Konzert",
+      "turkish": "konser"
+    },
+    {
+      "german": "die Musik",
+      "turkish": "müzik"
+    },
+    {
+      "german": "das Lied",
+      "turkish": "şarkı"
+    },
+    {
+      "german": "das Museum",
+      "turkish": "müze"
+    },
+    {
+      "german": "das Bild",
+      "turkish": "resim"
+    },
+    {
+      "german": "das Foto",
+      "turkish": "fotoğraf"
+    },
+    {
+      "german": "das Schwimmbad",
+      "turkish": "yüzme havuzu"
+    },
+    {
+      "german": "der Tag",
+      "turkish": "gün"
+    },
+    {
+      "german": "die Woche",
+      "turkish": "hafta"
+    },
+    {
+      "german": "der Monat",
+      "turkish": "ay"
+    },
+    {
+      "german": "das Jahr",
+      "turkish": "yıl"
+    },
+    {
+      "german": "die Stunde",
+      "turkish": "saat"
+    },
+    {
+      "german": "die Minute",
+      "turkish": "dakika"
+    },
+    {
+      "german": "der Morgen",
+      "turkish": "sabah"
+    },
+    {
+      "german": "der Abend",
+      "turkish": "akşam"
+    },
+    {
+      "german": "die Nacht",
+      "turkish": "gece"
+    },
+    {
+      "german": "das Wochenende",
+      "turkish": "hafta sonu"
+    },
+    {
+      "german": "der Feiertag",
+      "turkish": "resmî tatil"
+    },
+    {
+      "german": "der Frühling",
+      "turkish": "ilkbahar"
+    },
+    {
+      "german": "der Sommer",
+      "turkish": "yaz"
+    },
+    {
+      "german": "der Herbst",
+      "turkish": "sonbahar"
+    },
+    {
+      "german": "der Winter",
+      "turkish": "kış"
+    },
+    {
+      "german": "das Wetter",
+      "turkish": "hava durumu"
+    },
+    {
+      "german": "die Sonne",
+      "turkish": "güneş"
+    },
+    {
+      "german": "der Regen",
+      "turkish": "yağmur"
+    },
+    {
+      "german": "der Schnee",
+      "turkish": "kar"
+    },
+    {
+      "german": "der Wind",
+      "turkish": "rüzgar"
+    },
+    {
+      "german": "die Wolke",
+      "turkish": "bulut"
+    },
+    {
+      "german": "der Berg",
+      "turkish": "dağ"
+    },
+    {
+      "german": "der See",
+      "turkish": "göl"
+    },
+    {
+      "german": "das Meer",
+      "turkish": "deniz"
+    },
+    {
+      "german": "der Wald",
+      "turkish": "orman"
+    },
+    {
+      "german": "der Fluss",
+      "turkish": "nehir"
+    },
+    {
+      "german": "die Luft",
+      "turkish": "hava"
+    },
+    {
+      "german": "das Tier",
+      "turkish": "hayvan"
+    },
+    {
+      "german": "die Pflanze",
+      "turkish": "bitki"
+    },
+    {
+      "german": "gut",
+      "turkish": "iyi"
+    },
+    {
+      "german": "schlecht",
+      "turkish": "kötü"
+    },
+    {
+      "german": "groß",
+      "turkish": "büyük"
+    },
+    {
+      "german": "klein",
+      "turkish": "küçük"
+    },
+    {
+      "german": "lang",
+      "turkish": "uzun"
+    },
+    {
+      "german": "kurz",
+      "turkish": "kısa"
+    },
+    {
+      "german": "alt",
+      "turkish": "eski, yaşlı"
+    },
+    {
+      "german": "jung",
+      "turkish": "genç"
+    },
+    {
+      "german": "neu",
+      "turkish": "yeni"
+    },
+    {
+      "german": "schön",
+      "turkish": "güzel"
+    },
+    {
+      "german": "hässlich",
+      "turkish": "çirkin"
+    },
+    {
+      "german": "leicht",
+      "turkish": "kolay, hafif"
+    },
+    {
+      "german": "schwer",
+      "turkish": "zor, ağır"
+    },
+    {
+      "german": "einfach",
+      "turkish": "basit"
+    },
+    {
+      "german": "schwierig",
+      "turkish": "zor"
+    },
+    {
+      "german": "schnell",
+      "turkish": "hızlı"
+    },
+    {
+      "german": "langsam",
+      "turkish": "yavaş"
+    },
+    {
+      "german": "teuer",
+      "turkish": "pahalı"
+    },
+    {
+      "german": "billig",
+      "turkish": "ucuz"
+    },
+    {
+      "german": "günstig",
+      "turkish": "uygun fiyatlı"
+    },
+    {
+      "german": "kostenlos",
+      "turkish": "ücretsiz"
+    },
+    {
+      "german": "frei",
+      "turkish": "boş, serbest"
+    },
+    {
+      "german": "besetzt",
+      "turkish": "dolu"
+    },
+    {
+      "german": "offen",
+      "turkish": "açık"
+    },
+    {
+      "german": "geschlossen",
+      "turkish": "kapalı"
+    },
+    {
+      "german": "wichtig",
+      "turkish": "önemli"
+    },
+    {
+      "german": "richtig",
+      "turkish": "doğru"
+    },
+    {
+      "german": "falsch",
+      "turkish": "yanlış"
+    },
+    {
+      "german": "möglich",
+      "turkish": "mümkün"
+    },
+    {
+      "german": "gesund",
+      "turkish": "sağlıklı"
+    },
+    {
+      "german": "krank",
+      "turkish": "hasta"
+    },
+    {
+      "german": "müde",
+      "turkish": "yorgun"
+    },
+    {
+      "german": "hungrig",
+      "turkish": "aç"
+    },
+    {
+      "german": "durstig",
+      "turkish": "susamış"
+    },
+    {
+      "german": "freundlich",
+      "turkish": "arkadaşça"
+    },
+    {
+      "german": "nett",
+      "turkish": "hoş"
+    },
+    {
+      "german": "zufrieden",
+      "turkish": "memnun"
+    },
+    {
+      "german": "traurig",
+      "turkish": "üzgün"
+    },
+    {
+      "german": "glücklich",
+      "turkish": "mutlu"
+    },
+    {
+      "german": "interessant",
+      "turkish": "ilginç"
+    },
+    {
+      "german": "langweilig",
+      "turkish": "sıkıcı"
+    },
+    {
+      "german": "ruhig",
+      "turkish": "sakin"
+    },
+    {
+      "german": "laut",
+      "turkish": "gürültülü"
+    },
+    {
+      "german": "sauber",
+      "turkish": "temiz"
+    },
+    {
+      "german": "schmutzig",
+      "turkish": "kirli"
+    },
+    {
+      "german": "voll",
+      "turkish": "dolu"
+    },
+    {
+      "german": "leer",
+      "turkish": "boş"
+    },
+    {
+      "german": "warm",
+      "turkish": "ılık"
+    },
+    {
+      "german": "kalt",
+      "turkish": "soğuk"
+    },
+    {
+      "german": "heiß",
+      "turkish": "sıcak"
+    },
+    {
+      "german": "nass",
+      "turkish": "ıslak"
+    },
+    {
+      "german": "trocken",
+      "turkish": "kuru"
+    },
+    {
+      "german": "verboten",
+      "turkish": "yasak"
+    },
+    {
+      "german": "erlaubt",
+      "turkish": "izinli"
+    },
+    {
+      "german": "gemeinsam",
+      "turkish": "ortak"
+    },
+    {
+      "german": "allein",
+      "turkish": "yalnız"
+    },
+    {
+      "german": "fertig",
+      "turkish": "hazır, bitmiş"
+    },
+    {
+      "german": "bekannt",
+      "turkish": "tanınmış"
+    },
+    {
+      "german": "verschieden",
+      "turkish": "farklı"
+    },
+    {
+      "german": "heute",
+      "turkish": "bugün"
+    },
+    {
+      "german": "gestern",
+      "turkish": "dün"
+    },
+    {
+      "german": "morgen",
+      "turkish": "yarın"
+    },
+    {
+      "german": "vorgestern",
+      "turkish": "evvelsi gün"
+    },
+    {
+      "german": "übermorgen",
+      "turkish": "öbür gün"
+    },
+    {
+      "german": "jetzt",
+      "turkish": "şimdi"
+    },
+    {
+      "german": "sofort",
+      "turkish": "hemen"
+    },
+    {
+      "german": "später",
+      "turkish": "daha sonra"
+    },
+    {
+      "german": "früher",
+      "turkish": "daha önce"
+    },
+    {
+      "german": "bald",
+      "turkish": "yakında"
+    },
+    {
+      "german": "schon",
+      "turkish": "çoktan"
+    },
+    {
+      "german": "noch",
+      "turkish": "henüz, hâlâ"
+    },
+    {
+      "german": "immer",
+      "turkish": "her zaman"
+    },
+    {
+      "german": "oft",
+      "turkish": "sık sık"
+    },
+    {
+      "german": "manchmal",
+      "turkish": "bazen"
+    },
+    {
+      "german": "selten",
+      "turkish": "nadiren"
+    },
+    {
+      "german": "nie",
+      "turkish": "asla"
+    },
+    {
+      "german": "täglich",
+      "turkish": "her gün"
+    },
+    {
+      "german": "ungefähr",
+      "turkish": "yaklaşık"
+    },
+    {
+      "german": "fast",
+      "turkish": "neredeyse"
+    },
+    {
+      "german": "nur",
+      "turkish": "sadece"
+    },
+    {
+      "german": "auch",
+      "turkish": "de, da"
+    },
+    {
+      "german": "besonders",
+      "turkish": "özellikle"
+    },
+    {
+      "german": "leider",
+      "turkish": "maalesef"
+    },
+    {
+      "german": "vielleicht",
+      "turkish": "belki"
+    },
+    {
+      "german": "wirklich",
+      "turkish": "gerçekten"
+    },
+    {
+      "german": "zusammen",
+      "turkish": "birlikte"
+    },
+    {
+      "german": "draußen",
+      "turkish": "dışarıda"
+    },
+    {
+      "german": "drinnen",
+      "turkish": "içeride"
+    },
+    {
+      "german": "oben",
+      "turkish": "yukarıda"
+    },
+    {
+      "german": "unten",
+      "turkish": "aşağıda"
+    },
+    {
+      "german": "links",
+      "turkish": "solda"
+    },
+    {
+      "german": "rechts",
+      "turkish": "sağda"
+    },
+    {
+      "german": "geradeaus",
+      "turkish": "dümdüz"
+    },
+    {
+      "german": "überall",
+      "turkish": "her yerde"
+    },
+    {
+      "german": "sonst",
+      "turkish": "aksi halde"
+    },
+    {
+      "german": "deshalb",
+      "turkish": "bu nedenle"
+    },
+    {
+      "german": "dann",
+      "turkish": "sonra"
+    },
+    {
+      "german": "danach",
+      "turkish": "ondan sonra"
+    },
+    {
+      "german": "zuerst",
+      "turkish": "önce"
+    },
+    {
+      "german": "zuletzt",
+      "turkish": "son olarak"
+    },
+    {
+      "german": "weil",
+      "turkish": "çünkü"
+    },
+    {
+      "german": "denn",
+      "turkish": "çünkü"
+    },
+    {
+      "german": "dass",
+      "turkish": "ki"
+    },
+    {
+      "german": "wenn",
+      "turkish": "eğer, -dığında"
+    },
+    {
+      "german": "als",
+      "turkish": "-dığında (geçmiş)"
+    },
+    {
+      "german": "ob",
+      "turkish": "olup olmadığı"
+    },
+    {
+      "german": "aber",
+      "turkish": "ama"
+    },
+    {
+      "german": "oder",
+      "turkish": "veya"
+    },
+    {
+      "german": "und",
+      "turkish": "ve"
+    },
+    {
+      "german": "sondern",
+      "turkish": "aksine"
+    },
+    {
+      "german": "während",
+      "turkish": "sırasında, iken"
+    },
+    {
+      "german": "bevor",
+      "turkish": "önce"
+    },
+    {
+      "german": "bis",
+      "turkish": "-e kadar"
+    },
+    {
+      "german": "seit",
+      "turkish": "-den beri"
+    },
+    {
+      "german": "mit",
+      "turkish": "ile"
+    },
+    {
+      "german": "ohne",
+      "turkish": "olmadan"
+    },
+    {
+      "german": "für",
+      "turkish": "için"
+    },
+    {
+      "german": "gegen",
+      "turkish": "karşı, civarında"
+    },
+    {
+      "german": "um",
+      "turkish": "saatinde, etrafında"
+    },
+    {
+      "german": "durch",
+      "turkish": "içinden"
+    },
+    {
+      "german": "aus",
+      "turkish": "-den"
+    },
+    {
+      "german": "bei",
+      "turkish": "yanında"
+    },
+    {
+      "german": "nach",
+      "turkish": "sonra, -e doğru"
+    },
+    {
+      "german": "von",
+      "turkish": "-den"
+    },
+    {
+      "german": "zu",
+      "turkish": "-e"
+    },
+    {
+      "german": "vor",
+      "turkish": "önünde, önce"
+    },
+    {
+      "german": "hinter",
+      "turkish": "arkasında"
+    },
+    {
+      "german": "neben",
+      "turkish": "yanında"
+    },
+    {
+      "german": "zwischen",
+      "turkish": "arasında"
+    },
+    {
+      "german": "unter",
+      "turkish": "altında"
+    },
+    {
+      "german": "über",
+      "turkish": "üstünde, hakkında"
+    },
+    {
+      "german": "auf",
+      "turkish": "üzerinde"
+    },
+    {
+      "german": "in",
+      "turkish": "içinde"
+    },
+    {
+      "german": "an",
+      "turkish": "kenarında"
+    },
+    {
+      "german": "ab",
+      "turkish": "-den itibaren"
+    },
+    {
+      "german": "außer",
+      "turkish": "dışında"
+    },
+    {
+      "german": "pro",
+      "turkish": "başına"
+    },
+    {
+      "german": "Bescheid geben",
+      "turkish": "haber vermek"
+    },
+    {
+      "german": "in der Nähe",
+      "turkish": "yakınlarda"
+    },
+    {
+      "german": "zu Fuß",
+      "turkish": "yürüyerek"
+    },
+    {
+      "german": "zum Beispiel",
+      "turkish": "örneğin"
+    },
+    {
+      "german": "ab sofort",
+      "turkish": "hemen itibaren"
+    },
+    {
+      "german": "Eintritt frei",
+      "turkish": "giriş ücretsiz"
+    },
+    {
+      "german": "nur nach Anmeldung",
+      "turkish": "sadece kayıtla"
+    },
+    {
+      "german": "außer Betrieb",
+      "turkish": "hizmet dışı"
+    },
+    {
+      "german": "Hin und zurück",
+      "turkish": "gidiş dönüş"
+    },
+    {
+      "german": "der Name",
+      "turkish": "isim"
+    },
+    {
+      "german": "der Vorname",
+      "turkish": "ad"
+    },
+    {
+      "german": "der Familienname",
+      "turkish": "soyadı"
+    },
+    {
+      "german": "das Alter",
+      "turkish": "yaş"
+    },
+    {
+      "german": "der Geburtsort",
+      "turkish": "doğum yeri"
+    },
+    {
+      "german": "das Geburtsdatum",
+      "turkish": "doğum tarihi"
+    },
+    {
+      "german": "das Land",
+      "turkish": "ülke"
+    },
+    {
+      "german": "die Nationalität",
+      "turkish": "uyruk"
+    },
+    {
+      "german": "der Mann",
+      "turkish": "erkek"
+    },
+    {
+      "german": "die Frau",
+      "turkish": "kadın"
+    },
+    {
+      "german": "die Person",
+      "turkish": "kişi"
+    },
+    {
+      "german": "das Baby",
+      "turkish": "bebek"
+    },
+    {
+      "german": "die Oma",
+      "turkish": "büyükanne"
+    },
+    {
+      "german": "der Opa",
+      "turkish": "büyükbaba"
+    },
+    {
+      "german": "die Großeltern",
+      "turkish": "büyükanne ve büyükbaba"
+    },
+    {
+      "german": "die Geschwister",
+      "turkish": "kardeşler"
+    },
+    {
+      "german": "die Leute",
+      "turkish": "insanlar"
+    },
+    {
+      "german": "der Herr",
+      "turkish": "bay"
+    },
+    {
+      "german": "die Dame",
+      "turkish": "hanımefendi"
+    },
+    {
+      "german": "die Heimat",
+      "turkish": "memleket"
+    },
+    {
+      "german": "der Bleistift",
+      "turkish": "kurşun kalem"
+    },
+    {
+      "german": "der Kugelschreiber",
+      "turkish": "tükenmez kalem"
+    },
+    {
+      "german": "das Papier",
+      "turkish": "kağıt"
+    },
+    {
+      "german": "die Tafel",
+      "turkish": "tahta"
+    },
+    {
+      "german": "die Tasche",
+      "turkish": "çanta"
+    },
+    {
+      "german": "das Wörterbuch",
+      "turkish": "sözlük"
+    },
+    {
+      "german": "der Test",
+      "turkish": "test"
+    },
+    {
+      "german": "der Bogen",
+      "turkish": "kağıt, form"
+    },
+    {
+      "german": "das Sofa",
+      "turkish": "kanepe"
+    },
+    {
+      "german": "die Dusche",
+      "turkish": "duş"
+    },
+    {
+      "german": "die Toilette",
+      "turkish": "tuvalet"
+    },
+    {
+      "german": "der Fernseher",
+      "turkish": "televizyon"
+    },
+    {
+      "german": "das Radio",
+      "turkish": "radyo"
+    },
+    {
+      "german": "das Telefon",
+      "turkish": "telefon"
+    },
+    {
+      "german": "die Uhr",
+      "turkish": "saat"
+    },
+    {
+      "german": "der Herd",
+      "turkish": "ocak"
+    },
+    {
+      "german": "der Stock",
+      "turkish": "kat"
+    },
+    {
+      "german": "die Treppe",
+      "turkish": "merdiven"
+    },
+    {
+      "german": "das Licht",
+      "turkish": "ışık"
+    },
+    {
+      "german": "die Wand",
+      "turkish": "duvar"
+    },
+    {
+      "german": "der Boden",
+      "turkish": "zemin"
+    },
+    {
+      "german": "die Banane",
+      "turkish": "muz"
+    },
+    {
+      "german": "die Orange",
+      "turkish": "portakal"
+    },
+    {
+      "german": "die Tomate",
+      "turkish": "domates"
+    },
+    {
+      "german": "die Gurke",
+      "turkish": "salatalık"
+    },
+    {
+      "german": "die Zwiebel",
+      "turkish": "soğan"
+    },
+    {
+      "german": "die Wurst",
+      "turkish": "sucuk, sosis"
+    },
+    {
+      "german": "die Nudel",
+      "turkish": "makarna"
+    },
+    {
+      "german": "das Hähnchen",
+      "turkish": "tavuk"
+    },
+    {
+      "german": "das Bier",
+      "turkish": "bira"
+    },
+    {
+      "german": "der Wein",
+      "turkish": "şarap"
+    },
+    {
+      "german": "das Glas",
+      "turkish": "bardak"
+    },
+    {
+      "german": "die Tasse",
+      "turkish": "fincan"
+    },
+    {
+      "german": "der Teller",
+      "turkish": "tabak"
+    },
+    {
+      "german": "das Messer",
+      "turkish": "bıçak"
+    },
+    {
+      "german": "die Gabel",
+      "turkish": "çatal"
+    },
+    {
+      "german": "der Löffel",
+      "turkish": "kaşık"
+    },
+    {
+      "german": "die Flasche",
+      "turkish": "şişe"
+    },
+    {
+      "german": "das Kilo",
+      "turkish": "kilo"
+    },
+    {
+      "german": "der Liter",
+      "turkish": "litre"
+    },
+    {
+      "german": "der Euro",
+      "turkish": "avro"
+    },
+    {
+      "german": "der Cent",
+      "turkish": "sent"
+    },
+    {
+      "german": "der Pullover",
+      "turkish": "kazak"
+    },
+    {
+      "german": "der Rock",
+      "turkish": "etek"
+    },
+    {
+      "german": "das T-Shirt",
+      "turkish": "tişört"
+    },
+    {
+      "german": "die Socke",
+      "turkish": "çorap"
+    },
+    {
+      "german": "der Markt",
+      "turkish": "pazar"
+    },
+    {
+      "german": "die Bäckerei",
+      "turkish": "fırın"
+    },
+    {
+      "german": "die Post",
+      "turkish": "posta"
+    },
+    {
+      "german": "die Polizei",
+      "turkish": "polis"
+    },
+    {
+      "german": "das Rathaus",
+      "turkish": "belediye binası"
+    },
+    {
+      "german": "die Bibliothek",
+      "turkish": "kütüphane"
+    },
+    {
+      "german": "das Café",
+      "turkish": "kafe"
+    },
+    {
+      "german": "der Platz",
+      "turkish": "meydan, yer"
+    },
+    {
+      "german": "die Brücke",
+      "turkish": "köprü"
+    },
+    {
+      "german": "das Taxi",
+      "turkish": "taksi"
+    },
+    {
+      "german": "das Flugzeug",
+      "turkish": "uçak"
+    },
+    {
+      "german": "das Ticket",
+      "turkish": "bilet"
+    },
+    {
+      "german": "der Pass",
+      "turkish": "pasaport"
+    },
+    {
+      "german": "der Ausweis",
+      "turkish": "kimlik"
+    },
+    {
+      "german": "die Briefmarke",
+      "turkish": "posta pulu"
+    },
+    {
+      "german": "die Postleitzahl",
+      "turkish": "posta kodu"
+    },
+    {
+      "german": "die Hausnummer",
+      "turkish": "kapı numarası"
+    },
+    {
+      "german": "die Öffnungszeit",
+      "turkish": "açılış saati"
+    },
+    {
+      "german": "der Mund",
+      "turkish": "ağız"
+    },
+    {
+      "german": "die Nase",
+      "turkish": "burun"
+    },
+    {
+      "german": "das Gesicht",
+      "turkish": "yüz"
+    },
+    {
+      "german": "das Haar",
+      "turkish": "saç"
+    },
+    {
+      "german": "der Finger",
+      "turkish": "parmak"
+    },
+    {
+      "german": "der Hund",
+      "turkish": "köpek"
+    },
+    {
+      "german": "die Katze",
+      "turkish": "kedi"
+    },
+    {
+      "german": "der Vogel",
+      "turkish": "kuş"
+    },
+    {
+      "german": "die Blume",
+      "turkish": "çiçek"
+    },
+    {
+      "german": "der Baum",
+      "turkish": "ağaç"
+    },
+    {
+      "german": "ich",
+      "turkish": "ben"
+    },
+    {
+      "german": "du",
+      "turkish": "sen"
+    },
+    {
+      "german": "er",
+      "turkish": "o (erkek)"
+    },
+    {
+      "german": "sie",
+      "turkish": "o (kadın), onlar"
+    },
+    {
+      "german": "es",
+      "turkish": "o (nötr)"
+    },
+    {
+      "german": "wir",
+      "turkish": "biz"
+    },
+    {
+      "german": "ihr",
+      "turkish": "siz (samimi çoğul)"
+    },
+    {
+      "german": "Sie",
+      "turkish": "siz (resmî)"
+    },
+    {
+      "german": "mich",
+      "turkish": "beni"
+    },
+    {
+      "german": "dich",
+      "turkish": "seni"
+    },
+    {
+      "german": "mir",
+      "turkish": "bana"
+    },
+    {
+      "german": "dir",
+      "turkish": "sana"
+    },
+    {
+      "german": "ihm",
+      "turkish": "ona (er/es)"
+    },
+    {
+      "german": "ihn",
+      "turkish": "onu (er)"
+    },
+    {
+      "german": "uns",
+      "turkish": "bizi, bize"
+    },
+    {
+      "german": "euch",
+      "turkish": "sizi, size"
+    },
+    {
+      "german": "Ihnen",
+      "turkish": "size"
+    },
+    {
+      "german": "mein",
+      "turkish": "benim"
+    },
+    {
+      "german": "dein",
+      "turkish": "senin"
+    },
+    {
+      "german": "sein",
+      "turkish": "onun (er/es)"
+    },
+    {
+      "german": "ihr",
+      "turkish": "onun (sie), onların"
+    },
+    {
+      "german": "unser",
+      "turkish": "bizim"
+    },
+    {
+      "german": "euer",
+      "turkish": "sizin"
+    },
+    {
+      "german": "wer",
+      "turkish": "kim"
+    },
+    {
+      "german": "was",
+      "turkish": "ne"
+    },
+    {
+      "german": "wo",
+      "turkish": "nerede"
+    },
+    {
+      "german": "wohin",
+      "turkish": "nereye"
+    },
+    {
+      "german": "woher",
+      "turkish": "nereden"
+    },
+    {
+      "german": "wann",
+      "turkish": "ne zaman"
+    },
+    {
+      "german": "wie",
+      "turkish": "nasıl"
+    },
+    {
+      "german": "warum",
+      "turkish": "neden"
+    },
+    {
+      "german": "wie viel",
+      "turkish": "ne kadar"
+    },
+    {
+      "german": "wie viele",
+      "turkish": "kaç tane"
+    },
+    {
+      "german": "welcher",
+      "turkish": "hangi"
+    },
+    {
+      "german": "kein",
+      "turkish": "hiçbir, değil"
+    },
+    {
+      "german": "ein",
+      "turkish": "bir"
+    },
+    {
+      "german": "alle",
+      "turkish": "hepsi"
+    },
+    {
+      "german": "etwas",
+      "turkish": "bir şey"
+    },
+    {
+      "german": "nichts",
+      "turkish": "hiçbir şey"
+    },
+    {
+      "german": "jemand",
+      "turkish": "birisi"
+    },
+    {
+      "german": "niemand",
+      "turkish": "hiç kimse"
+    },
+    {
+      "german": "man",
+      "turkish": "insan, genel özne"
+    },
+    {
+      "german": "dieser",
+      "turkish": "bu"
+    },
+    {
+      "german": "beide",
+      "turkish": "her ikisi"
+    },
+    {
+      "german": "ja",
+      "turkish": "evet"
+    },
+    {
+      "german": "nein",
+      "turkish": "hayır"
+    },
+    {
+      "german": "doch",
+      "turkish": "hayır, aksine evet"
+    },
+    {
+      "german": "bitte",
+      "turkish": "lütfen, buyurun"
+    },
+    {
+      "german": "danke",
+      "turkish": "teşekkürler"
+    },
+    {
+      "german": "gern",
+      "turkish": "seve seve"
+    },
+    {
+      "german": "lieber",
+      "turkish": "tercihen"
+    },
+    {
+      "german": "sehr",
+      "turkish": "çok"
+    },
+    {
+      "german": "viel",
+      "turkish": "çok"
+    },
+    {
+      "german": "wenig",
+      "turkish": "az"
+    },
+    {
+      "german": "mehr",
+      "turkish": "daha fazla"
+    },
+    {
+      "german": "genug",
+      "turkish": "yeterince"
+    },
+    {
+      "german": "nicht",
+      "turkish": "değil"
+    },
+    {
+      "german": "hier",
+      "turkish": "burada"
+    },
+    {
+      "german": "dort",
+      "turkish": "orada"
+    },
+    {
+      "german": "da",
+      "turkish": "orada, burada"
+    },
+    {
+      "german": "weg",
+      "turkish": "uzakta"
+    },
+    {
+      "german": "zurück",
+      "turkish": "geri"
+    },
+    {
+      "german": "halb",
+      "turkish": "yarım"
+    },
+    {
+      "german": "ganz",
+      "turkish": "tamamen"
+    },
+    {
+      "german": "circa",
+      "turkish": "yaklaşık"
+    },
+    {
+      "german": "ledig",
+      "turkish": "bekâr"
+    },
+    {
+      "german": "verheiratet",
+      "turkish": "evli"
+    },
+    {
+      "german": "geschieden",
+      "turkish": "boşanmış"
+    },
+    {
+      "german": "deutsch",
+      "turkish": "Almanca, Alman"
+    },
+    {
+      "german": "türkisch",
+      "turkish": "Türkçe, Türk"
+    },
+    {
+      "german": "rot",
+      "turkish": "kırmızı"
+    },
+    {
+      "german": "blau",
+      "turkish": "mavi"
+    },
+    {
+      "german": "gelb",
+      "turkish": "sarı"
+    },
+    {
+      "german": "grün",
+      "turkish": "yeşil"
+    },
+    {
+      "german": "weiß",
+      "turkish": "beyaz"
+    },
+    {
+      "german": "schwarz",
+      "turkish": "siyah"
+    },
+    {
+      "german": "braun",
+      "turkish": "kahverengi"
+    },
+    {
+      "german": "grau",
+      "turkish": "gri"
+    },
+    {
+      "german": "rosa",
+      "turkish": "pembe"
+    },
+    {
+      "german": "orange",
+      "turkish": "turuncu"
+    },
+    {
+      "german": "Montag",
+      "turkish": "pazartesi"
+    },
+    {
+      "german": "Dienstag",
+      "turkish": "salı"
+    },
+    {
+      "german": "Mittwoch",
+      "turkish": "çarşamba"
+    },
+    {
+      "german": "Donnerstag",
+      "turkish": "perşembe"
+    },
+    {
+      "german": "Freitag",
+      "turkish": "cuma"
+    },
+    {
+      "german": "Samstag",
+      "turkish": "cumartesi"
+    },
+    {
+      "german": "Sonntag",
+      "turkish": "pazar"
+    },
+    {
+      "german": "Januar",
+      "turkish": "ocak"
+    },
+    {
+      "german": "Februar",
+      "turkish": "şubat"
+    },
+    {
+      "german": "März",
+      "turkish": "mart"
+    },
+    {
+      "german": "April",
+      "turkish": "nisan"
+    },
+    {
+      "german": "Mai",
+      "turkish": "mayıs"
+    },
+    {
+      "german": "Juni",
+      "turkish": "haziran"
+    },
+    {
+      "german": "Juli",
+      "turkish": "temmuz"
+    },
+    {
+      "german": "August",
+      "turkish": "ağustos"
+    },
+    {
+      "german": "September",
+      "turkish": "eylül"
+    },
+    {
+      "german": "Oktober",
+      "turkish": "ekim"
+    },
+    {
+      "german": "November",
+      "turkish": "kasım"
+    },
+    {
+      "german": "Dezember",
+      "turkish": "aralık"
+    },
+    {
+      "german": "null",
+      "turkish": "sıfır"
+    },
+    {
+      "german": "eins",
+      "turkish": "bir"
+    },
+    {
+      "german": "zwei",
+      "turkish": "iki"
+    },
+    {
+      "german": "drei",
+      "turkish": "üç"
+    },
+    {
+      "german": "vier",
+      "turkish": "dört"
+    },
+    {
+      "german": "fünf",
+      "turkish": "beş"
+    },
+    {
+      "german": "sechs",
+      "turkish": "altı"
+    },
+    {
+      "german": "sieben",
+      "turkish": "yedi"
+    },
+    {
+      "german": "acht",
+      "turkish": "sekiz"
+    },
+    {
+      "german": "neun",
+      "turkish": "dokuz"
+    },
+    {
+      "german": "zehn",
+      "turkish": "on"
+    },
+    {
+      "german": "elf",
+      "turkish": "on bir"
+    },
+    {
+      "german": "zwölf",
+      "turkish": "on iki"
+    },
+    {
+      "german": "dreizehn",
+      "turkish": "on üç"
+    },
+    {
+      "german": "vierzehn",
+      "turkish": "on dört"
+    },
+    {
+      "german": "fünfzehn",
+      "turkish": "on beş"
+    },
+    {
+      "german": "sechzehn",
+      "turkish": "on altı"
+    },
+    {
+      "german": "siebzehn",
+      "turkish": "on yedi"
+    },
+    {
+      "german": "achtzehn",
+      "turkish": "on sekiz"
+    },
+    {
+      "german": "neunzehn",
+      "turkish": "on dokuz"
+    },
+    {
+      "german": "zwanzig",
+      "turkish": "yirmi"
+    },
+    {
+      "german": "dreißig",
+      "turkish": "otuz"
+    },
+    {
+      "german": "vierzig",
+      "turkish": "kırk"
+    },
+    {
+      "german": "fünfzig",
+      "turkish": "elli"
+    },
+    {
+      "german": "sechzig",
+      "turkish": "altmış"
+    },
+    {
+      "german": "siebzig",
+      "turkish": "yetmiş"
+    },
+    {
+      "german": "achtzig",
+      "turkish": "seksen"
+    },
+    {
+      "german": "neunzig",
+      "turkish": "doksan"
+    },
+    {
+      "german": "hundert",
+      "turkish": "yüz"
+    },
+    {
+      "german": "tausend",
+      "turkish": "bin"
+    },
+    {
+      "german": "erste",
+      "turkish": "birinci"
+    },
+    {
+      "german": "zweite",
+      "turkish": "ikinci"
+    },
+    {
+      "german": "dritte",
+      "turkish": "üçüncü"
+    },
+    {
+      "german": "letzte",
+      "turkish": "son"
+    },
+    {
+      "german": "Guten Morgen!",
+      "turkish": "Günaydın!"
+    },
+    {
+      "german": "Guten Tag!",
+      "turkish": "İyi günler!"
+    },
+    {
+      "german": "Guten Abend!",
+      "turkish": "İyi akşamlar!"
+    },
+    {
+      "german": "Gute Nacht!",
+      "turkish": "İyi geceler!"
+    },
+    {
+      "german": "Auf Wiedersehen!",
+      "turkish": "Hoşça kalın!"
+    },
+    {
+      "german": "Bis morgen!",
+      "turkish": "Yarın görüşürüz!"
+    },
+    {
+      "german": "Entschuldigung!",
+      "turkish": "Affedersiniz!"
+    },
+    {
+      "german": "Alles Gute!",
+      "turkish": "Her şey gönlünüzce olsun!"
+    },
+    {
+      "german": "Guten Appetit!",
+      "turkish": "Afiyet olsun!"
+    },
+    {
+      "german": "Wie geht es Ihnen?",
+      "turkish": "Nasılsınız?"
+    },
+    {
+      "german": "Woher kommen Sie?",
+      "turkish": "Nerelisiniz?"
+    },
+    {
+      "german": "Wie spät ist es?",
+      "turkish": "Saat kaç?"
+    },
+    {
+      "german": "Was kostet das?",
+      "turkish": "Bu ne kadar?"
+    },
+    {
+      "german": "Ich hätte gern …",
+      "turkish": "… rica ediyorum."
+    },
+    {
+      "german": "Ich möchte …",
+      "turkish": "… istiyorum."
+    },
+    {
+      "german": "Können Sie mir helfen?",
+      "turkish": "Bana yardım edebilir misiniz?"
+    },
+    {
+      "german": "Bitte wiederholen Sie das.",
+      "turkish": "Lütfen tekrar edin."
+    },
+    {
+      "german": "Ich verstehe das nicht.",
+      "turkish": "Bunu anlamıyorum."
+    },
+    {
+      "german": "Wie schreibt man das?",
+      "turkish": "Bu nasıl yazılır?"
+    },
+    {
+      "german": "zu Hause",
+      "turkish": "evde"
+    },
+    {
+      "german": "nach Hause",
+      "turkish": "eve"
+    },
+    {
+      "german": "von … bis …",
+      "turkish": "…den …e kadar"
+    },
+    {
+      "german": "halb acht",
+      "turkish": "saat yedi buçuk"
+    },
+    {
+      "german": "Viertel nach acht",
+      "turkish": "sekizi çeyrek geçiyor"
+    },
+    {
+      "german": "Viertel vor acht",
+      "turkish": "sekize çeyrek var"
+    },
+    {
+      "german": "Ich habe Hunger.",
+      "turkish": "Acıktım."
+    },
+    {
+      "german": "Ich habe Durst.",
+      "turkish": "Susadım."
+    }
+  ],
+  "Goethe A2": [
+    {
+      "german": "abfahren",
+      "turkish": "hareket etmek"
+    },
+    {
+      "german": "abholen",
+      "turkish": "gidip almak"
+    },
+    {
+      "german": "anbieten",
+      "turkish": "sunmak"
+    },
+    {
+      "german": "anfangen",
+      "turkish": "başlamak"
+    },
+    {
+      "german": "ankommen",
+      "turkish": "varmak"
+    },
+    {
+      "german": "sich anmelden",
+      "turkish": "kayıt olmak"
+    },
+    {
+      "german": "anrufen",
+      "turkish": "telefon etmek"
+    },
+    {
+      "german": "anziehen",
+      "turkish": "giymek"
+    },
+    {
+      "german": "arbeiten",
+      "turkish": "çalışmak"
+    },
+    {
+      "german": "aufhören",
+      "turkish": "bırakmak"
+    },
+    {
+      "german": "aufstehen",
+      "turkish": "ayağa kalkmak"
+    },
+    {
+      "german": "aufwachen",
+      "turkish": "uyanmak"
+    },
+    {
+      "german": "ausfallen",
+      "turkish": "iptal olmak"
+    },
+    {
+      "german": "sich ausruhen",
+      "turkish": "dinlenmek"
+    },
+    {
+      "german": "aussteigen",
+      "turkish": "inmek"
+    },
+    {
+      "german": "backen",
+      "turkish": "fırında pişirmek"
+    },
+    {
+      "german": "baden",
+      "turkish": "banyo yapmak"
+    },
+    {
+      "german": "sich beeilen",
+      "turkish": "acele etmek"
+    },
+    {
+      "german": "beginnen",
+      "turkish": "başlamak"
+    },
+    {
+      "german": "bekommen",
+      "turkish": "almak, elde etmek"
+    },
+    {
+      "german": "benutzen",
+      "turkish": "kullanmak"
+    },
+    {
+      "german": "benötigen",
+      "turkish": "gereksinim duymak"
+    },
+    {
+      "german": "beschreiben",
+      "turkish": "betimlemek"
+    },
+    {
+      "german": "besichtigen",
+      "turkish": "gezmek"
+    },
+    {
+      "german": "bestehen",
+      "turkish": "başarmak, geçmek"
+    },
+    {
+      "german": "bestellen",
+      "turkish": "sipariş vermek"
+    },
+    {
+      "german": "besuchen",
+      "turkish": "ziyaret etmek"
+    },
+    {
+      "german": "sich bewerben",
+      "turkish": "başvurmak"
+    },
+    {
+      "german": "bezahlen",
+      "turkish": "ödemek"
+    },
+    {
+      "german": "bitten",
+      "turkish": "rica etmek"
+    },
+    {
+      "german": "bleiben",
+      "turkish": "kalmak"
+    },
+    {
+      "german": "brauchen",
+      "turkish": "ihtiyaç duymak"
+    },
+    {
+      "german": "bringen",
+      "turkish": "getirmek"
+    },
+    {
+      "german": "buchen",
+      "turkish": "rezervasyon yapmak"
+    },
+    {
+      "german": "dauern",
+      "turkish": "sürmek"
+    },
+    {
+      "german": "denken",
+      "turkish": "düşünmek"
+    },
+    {
+      "german": "drücken",
+      "turkish": "basmak"
+    },
+    {
+      "german": "duschen",
+      "turkish": "duş almak"
+    },
+    {
+      "german": "dürfen",
+      "turkish": "izinli olmak"
+    },
+    {
+      "german": "einschlafen",
+      "turkish": "uykuya dalmak"
+    },
+    {
+      "german": "einsteigen",
+      "turkish": "binmek"
+    },
+    {
+      "german": "empfehlen",
+      "turkish": "tavsiye etmek"
+    },
+    {
+      "german": "entscheiden",
+      "turkish": "karar vermek"
+    },
+    {
+      "german": "sich entschuldigen",
+      "turkish": "özür dilemek"
+    },
+    {
+      "german": "sich erinnern",
+      "turkish": "hatırlamak"
+    },
+    {
+      "german": "erklären",
+      "turkish": "açıklamak"
+    },
+    {
+      "german": "erlauben",
+      "turkish": "izin vermek"
+    },
+    {
+      "german": "erleben",
+      "turkish": "deneyimlemek"
+    },
+    {
+      "german": "erreichen",
+      "turkish": "ulaşmak"
+    },
+    {
+      "german": "erwarten",
+      "turkish": "beklemek"
+    },
+    {
+      "german": "erzählen",
+      "turkish": "anlatmak"
+    },
+    {
+      "german": "essen",
+      "turkish": "yemek"
+    },
+    {
+      "german": "fahren",
+      "turkish": "araçla gitmek"
+    },
+    {
+      "german": "fallen",
+      "turkish": "düşmek"
+    },
+    {
+      "german": "fehlen",
+      "turkish": "eksik olmak"
+    },
+    {
+      "german": "feiern",
+      "turkish": "kutlamak"
+    },
+    {
+      "german": "finden",
+      "turkish": "bulmak"
+    },
+    {
+      "german": "fliegen",
+      "turkish": "uçmak"
+    },
+    {
+      "german": "fotografieren",
+      "turkish": "fotoğraf çekmek"
+    },
+    {
+      "german": "fragen",
+      "turkish": "sormak"
+    },
+    {
+      "german": "sich freuen",
+      "turkish": "sevinmek"
+    },
+    {
+      "german": "funktionieren",
+      "turkish": "çalışmak"
+    },
+    {
+      "german": "sich fühlen",
+      "turkish": "hissetmek"
+    },
+    {
+      "german": "geben",
+      "turkish": "vermek"
+    },
+    {
+      "german": "gefallen",
+      "turkish": "hoşuna gitmek"
+    },
+    {
+      "german": "gehen",
+      "turkish": "gitmek"
+    },
+    {
+      "german": "gehören",
+      "turkish": "ait olmak"
+    },
+    {
+      "german": "gewinnen",
+      "turkish": "kazanmak"
+    },
+    {
+      "german": "glauben",
+      "turkish": "inanmak"
+    },
+    {
+      "german": "haben",
+      "turkish": "sahip olmak"
+    },
+    {
+      "german": "halten",
+      "turkish": "tutmak, durmak"
+    },
+    {
+      "german": "helfen",
+      "turkish": "yardım etmek"
+    },
+    {
+      "german": "hoffen",
+      "turkish": "ummak"
+    },
+    {
+      "german": "holen",
+      "turkish": "gidip almak"
+    },
+    {
+      "german": "hören",
+      "turkish": "duymak"
+    },
+    {
+      "german": "informieren",
+      "turkish": "bilgilendirmek"
+    },
+    {
+      "german": "sich interessieren",
+      "turkish": "ilgilenmek"
+    },
+    {
+      "german": "joggen",
+      "turkish": "hafif koşmak"
+    },
+    {
+      "german": "kaufen",
+      "turkish": "satın almak"
+    },
+    {
+      "german": "kennen",
+      "turkish": "tanımak"
+    },
+    {
+      "german": "kochen",
+      "turkish": "yemek pişirmek"
+    },
+    {
+      "german": "kommen",
+      "turkish": "gelmek"
+    },
+    {
+      "german": "kosten",
+      "turkish": "mal olmak"
+    },
+    {
+      "german": "können",
+      "turkish": "yapabilmek"
+    },
+    {
+      "german": "lachen",
+      "turkish": "gülmek"
+    },
+    {
+      "german": "lassen",
+      "turkish": "bırakmak, izin vermek"
+    },
+    {
+      "german": "laufen",
+      "turkish": "koşmak, yürümek"
+    },
+    {
+      "german": "leben",
+      "turkish": "yaşamak"
+    },
+    {
+      "german": "legen",
+      "turkish": "koymak"
+    },
+    {
+      "german": "lernen",
+      "turkish": "öğrenmek"
+    },
+    {
+      "german": "lesen",
+      "turkish": "okumak"
+    },
+    {
+      "german": "lieben",
+      "turkish": "sevmek"
+    },
+    {
+      "german": "liegen",
+      "turkish": "yatmak, bulunmak"
+    },
+    {
+      "german": "machen",
+      "turkish": "yapmak"
+    },
+    {
+      "german": "meinen",
+      "turkish": "düşünmek"
+    },
+    {
+      "german": "mieten",
+      "turkish": "kiralamak"
+    },
+    {
+      "german": "mitbringen",
+      "turkish": "yanında getirmek"
+    },
+    {
+      "german": "mitkommen",
+      "turkish": "birlikte gelmek"
+    },
+    {
+      "german": "mitnehmen",
+      "turkish": "yanında götürmek"
+    },
+    {
+      "german": "mögen",
+      "turkish": "sevmek"
+    },
+    {
+      "german": "müssen",
+      "turkish": "zorunda olmak"
+    },
+    {
+      "german": "nehmen",
+      "turkish": "almak"
+    },
+    {
+      "german": "organisieren",
+      "turkish": "düzenlemek"
+    },
+    {
+      "german": "packen",
+      "turkish": "paketlemek"
+    },
+    {
+      "german": "passen",
+      "turkish": "uymak"
+    },
+    {
+      "german": "passieren",
+      "turkish": "olmak, meydana gelmek"
+    },
+    {
+      "german": "planen",
+      "turkish": "planlamak"
+    },
+    {
+      "german": "probieren",
+      "turkish": "denemek"
+    },
+    {
+      "german": "putzen",
+      "turkish": "temizlemek"
+    },
+    {
+      "german": "reisen",
+      "turkish": "seyahat etmek"
+    },
+    {
+      "german": "reparieren",
+      "turkish": "tamir etmek"
+    },
+    {
+      "german": "reservieren",
+      "turkish": "ayırtmak"
+    },
+    {
+      "german": "riechen",
+      "turkish": "koklamak, kokmak"
+    },
+    {
+      "german": "rufen",
+      "turkish": "seslenmek"
+    },
+    {
+      "german": "sagen",
+      "turkish": "söylemek"
+    },
+    {
+      "german": "sammeln",
+      "turkish": "toplamak"
+    },
+    {
+      "german": "schicken",
+      "turkish": "göndermek"
+    },
+    {
+      "german": "schlafen",
+      "turkish": "uyumak"
+    },
+    {
+      "german": "schließen",
+      "turkish": "kapatmak"
+    },
+    {
+      "german": "schmecken",
+      "turkish": "tadı hoş olmak"
+    },
+    {
+      "german": "schneiden",
+      "turkish": "kesmek"
+    },
+    {
+      "german": "schreiben",
+      "turkish": "yazmak"
+    },
+    {
+      "german": "schwimmen",
+      "turkish": "yüzmek"
+    },
+    {
+      "german": "sehen",
+      "turkish": "görmek"
+    },
+    {
+      "german": "sein",
+      "turkish": "olmak"
+    },
+    {
+      "german": "senden",
+      "turkish": "göndermek"
+    },
+    {
+      "german": "setzen",
+      "turkish": "oturtmak"
+    },
+    {
+      "german": "sitzen",
+      "turkish": "oturmak"
+    },
+    {
+      "german": "sollen",
+      "turkish": "gerekmek"
+    },
+    {
+      "german": "spielen",
+      "turkish": "oynamak"
+    },
+    {
+      "german": "sprechen",
+      "turkish": "konuşmak"
+    },
+    {
+      "german": "stattfinden",
+      "turkish": "gerçekleşmek"
+    },
+    {
+      "german": "stehen",
+      "turkish": "ayakta durmak"
+    },
+    {
+      "german": "steigen",
+      "turkish": "yükselmek"
+    },
+    {
+      "german": "stellen",
+      "turkish": "yerleştirmek"
+    },
+    {
+      "german": "studieren",
+      "turkish": "üniversitede okumak"
+    },
+    {
+      "german": "suchen",
+      "turkish": "aramak"
+    },
+    {
+      "german": "tanzen",
+      "turkish": "dans etmek"
+    },
+    {
+      "german": "teilnehmen",
+      "turkish": "katılmak"
+    },
+    {
+      "german": "telefonieren",
+      "turkish": "telefonla konuşmak"
+    },
+    {
+      "german": "tragen",
+      "turkish": "taşımak, giymek"
+    },
+    {
+      "german": "trainieren",
+      "turkish": "antrenman yapmak"
+    },
+    {
+      "german": "sich treffen",
+      "turkish": "buluşmak"
+    },
+    {
+      "german": "trinken",
+      "turkish": "içmek"
+    },
+    {
+      "german": "tun",
+      "turkish": "yapmak"
+    },
+    {
+      "german": "umsteigen",
+      "turkish": "aktarma yapmak"
+    },
+    {
+      "german": "umziehen",
+      "turkish": "taşınmak"
+    },
+    {
+      "german": "sich unterhalten",
+      "turkish": "sohbet etmek"
+    },
+    {
+      "german": "unterschreiben",
+      "turkish": "imzalamak"
+    },
+    {
+      "german": "verbieten",
+      "turkish": "yasaklamak"
+    },
+    {
+      "german": "verdienen",
+      "turkish": "para kazanmak"
+    },
+    {
+      "german": "vergessen",
+      "turkish": "unutmak"
+    },
+    {
+      "german": "verkaufen",
+      "turkish": "satmak"
+    },
+    {
+      "german": "verlieren",
+      "turkish": "kaybetmek"
+    },
+    {
+      "german": "vermieten",
+      "turkish": "kiraya vermek"
+    },
+    {
+      "german": "verpassen",
+      "turkish": "kaçırmak"
+    },
+    {
+      "german": "verschieben",
+      "turkish": "ertelemek"
+    },
+    {
+      "german": "verstehen",
+      "turkish": "anlamak"
+    },
+    {
+      "german": "versuchen",
+      "turkish": "denemek"
+    },
+    {
+      "german": "wandern",
+      "turkish": "doğa yürüyüşü yapmak"
+    },
+    {
+      "german": "waschen",
+      "turkish": "yıkamak"
+    },
+    {
+      "german": "wechseln",
+      "turkish": "değiştirmek"
+    },
+    {
+      "german": "weinen",
+      "turkish": "ağlamak"
+    },
+    {
+      "german": "werden",
+      "turkish": "olmak, dönüşmek"
+    },
+    {
+      "german": "wiederholen",
+      "turkish": "tekrarlamak"
+    },
+    {
+      "german": "wissen",
+      "turkish": "bilmek"
+    },
+    {
+      "german": "wohnen",
+      "turkish": "ikamet etmek"
+    },
+    {
+      "german": "wollen",
+      "turkish": "istemek"
+    },
+    {
+      "german": "wünschen",
+      "turkish": "dilemek"
+    },
+    {
+      "german": "zahlen",
+      "turkish": "ödemek"
+    },
+    {
+      "german": "zeigen",
+      "turkish": "göstermek"
+    },
+    {
+      "german": "öffnen",
+      "turkish": "açmak"
+    },
+    {
+      "german": "üben",
+      "turkish": "alıştırma yapmak"
+    },
+    {
+      "german": "übernachten",
+      "turkish": "gecelemek"
+    },
+    {
+      "german": "übersetzen",
+      "turkish": "çevirmek"
+    },
+    {
+      "german": "überweisen",
+      "turkish": "havale etmek"
+    },
+    {
+      "german": "die Schule",
+      "turkish": "okul"
+    },
+    {
+      "german": "die Prüfung",
+      "turkish": "sınav"
+    },
+    {
+      "german": "die Lösung",
+      "turkish": "çözüm"
+    },
+    {
+      "german": "die Frage",
+      "turkish": "soru"
+    },
+    {
+      "german": "der Text",
+      "turkish": "metin"
+    },
+    {
+      "german": "das Wort",
+      "turkish": "kelime"
+    },
+    {
+      "german": "die Fremdsprache",
+      "turkish": "yabancı dil"
+    },
+    {
+      "german": "das Buch",
+      "turkish": "kitap"
+    },
+    {
+      "german": "der Schüler",
+      "turkish": "öğrenci"
+    },
+    {
+      "german": "der Lehrer",
+      "turkish": "öğretmen"
+    },
+    {
+      "german": "die Note",
+      "turkish": "not"
+    },
+    {
+      "german": "die Ausbildung",
+      "turkish": "meslek eğitimi"
+    },
+    {
+      "german": "die Hausaufgabe",
+      "turkish": "ev ödevi"
+    },
+    {
+      "german": "der Fehler",
+      "turkish": "hata"
+    },
+    {
+      "german": "der Stundenplan",
+      "turkish": "ders programı"
+    },
+    {
+      "german": "der Unterricht",
+      "turkish": "ders"
+    },
+    {
+      "german": "die Aufgabe",
+      "turkish": "görev"
+    },
+    {
+      "german": "die Antwort",
+      "turkish": "cevap"
+    },
+    {
+      "german": "das Beispiel",
+      "turkish": "örnek"
+    },
+    {
+      "german": "der Satz",
+      "turkish": "cümle"
+    },
+    {
+      "german": "die Sprache",
+      "turkish": "dil"
+    },
+    {
+      "german": "das Heft",
+      "turkish": "defter"
+    },
+    {
+      "german": "die Klasse",
+      "turkish": "sınıf"
+    },
+    {
+      "german": "die Schülerin",
+      "turkish": "kız öğrenci"
+    },
+    {
+      "german": "die Lehrerin",
+      "turkish": "kadın öğretmen"
+    },
+    {
+      "german": "das Zeugnis",
+      "turkish": "karne"
+    },
+    {
+      "german": "der Kurs",
+      "turkish": "kurs"
+    },
+    {
+      "german": "die Anmeldung",
+      "turkish": "kayıt"
+    },
+    {
+      "german": "die Übung",
+      "turkish": "alıştırma"
+    },
+    {
+      "german": "die Pause",
+      "turkish": "teneffüs"
+    },
+    {
+      "german": "der Bahnhof",
+      "turkish": "tren istasyonu"
+    },
+    {
+      "german": "der Flughafen",
+      "turkish": "havalimanı"
+    },
+    {
+      "german": "der Bus",
+      "turkish": "otobüs"
+    },
+    {
+      "german": "die Straßenbahn",
+      "turkish": "tramvay"
+    },
+    {
+      "german": "das Fahrrad",
+      "turkish": "bisiklet"
+    },
+    {
+      "german": "die Fahrkarte",
+      "turkish": "bilet"
+    },
+    {
+      "german": "das Gleis",
+      "turkish": "peron hattı"
+    },
+    {
+      "german": "die Ankunft",
+      "turkish": "varış"
+    },
+    {
+      "german": "die Reise",
+      "turkish": "seyahat"
+    },
+    {
+      "german": "die Ferien",
+      "turkish": "tatil"
+    },
+    {
+      "german": "der Koffer",
+      "turkish": "valiz"
+    },
+    {
+      "german": "das Hotel",
+      "turkish": "otel"
+    },
+    {
+      "german": "der Ausflug",
+      "turkish": "gezi"
+    },
+    {
+      "german": "der Weg",
+      "turkish": "yol"
+    },
+    {
+      "german": "die Kreuzung",
+      "turkish": "kavşak"
+    },
+    {
+      "german": "der Verkehr",
+      "turkish": "trafik"
+    },
+    {
+      "german": "der Führerschein",
+      "turkish": "ehliyet"
+    },
+    {
+      "german": "der Ausgang",
+      "turkish": "çıkış"
+    },
+    {
+      "german": "die Haltestelle",
+      "turkish": "durak"
+    },
+    {
+      "german": "der Zug",
+      "turkish": "tren"
+    },
+    {
+      "german": "die Bahn",
+      "turkish": "raylı ulaşım"
+    },
+    {
+      "german": "die U-Bahn",
+      "turkish": "metro"
+    },
+    {
+      "german": "das Auto",
+      "turkish": "araba"
+    },
+    {
+      "german": "der Fahrplan",
+      "turkish": "sefer tarifesi"
+    },
+    {
+      "german": "die Abfahrt",
+      "turkish": "kalkış"
+    },
+    {
+      "german": "die Verspätung",
+      "turkish": "gecikme"
+    },
+    {
+      "german": "der Urlaub",
+      "turkish": "tatil"
+    },
+    {
+      "german": "das Gepäck",
+      "turkish": "bagaj"
+    },
+    {
+      "german": "die Unterkunft",
+      "turkish": "konaklama yeri"
+    },
+    {
+      "german": "die Rezeption",
+      "turkish": "resepsiyon"
+    },
+    {
+      "german": "die Richtung",
+      "turkish": "yön"
+    },
+    {
+      "german": "die Straße",
+      "turkish": "cadde"
+    },
+    {
+      "german": "die Ampel",
+      "turkish": "trafik ışığı"
+    },
+    {
+      "german": "die Grenze",
+      "turkish": "sınır"
+    },
+    {
+      "german": "der Eingang",
+      "turkish": "giriş"
+    },
+    {
+      "german": "der Preis",
+      "turkish": "fiyat"
+    },
+    {
+      "german": "die Kasse",
+      "turkish": "kasa"
+    },
+    {
+      "german": "das Geld",
+      "turkish": "para"
+    },
+    {
+      "german": "der Schein",
+      "turkish": "banknot"
+    },
+    {
+      "german": "das Konto",
+      "turkish": "hesap"
+    },
+    {
+      "german": "der Supermarkt",
+      "turkish": "süpermarket"
+    },
+    {
+      "german": "der Laden",
+      "turkish": "dükkan"
+    },
+    {
+      "german": "die Kleidung",
+      "turkish": "giysi"
+    },
+    {
+      "german": "das Hemd",
+      "turkish": "gömlek"
+    },
+    {
+      "german": "der Mantel",
+      "turkish": "palto"
+    },
+    {
+      "german": "der Schuh",
+      "turkish": "ayakkabı"
+    },
+    {
+      "german": "die Qualität",
+      "turkish": "kalite"
+    },
+    {
+      "german": "die Bestellung",
+      "turkish": "sipariş"
+    },
+    {
+      "german": "die Ware",
+      "turkish": "mal"
+    },
+    {
+      "german": "das Angebot",
+      "turkish": "teklif, indirim"
+    },
+    {
+      "german": "die Rechnung",
+      "turkish": "fatura"
+    },
+    {
+      "german": "die Münze",
+      "turkish": "madeni para"
+    },
+    {
+      "german": "die Bank",
+      "turkish": "banka"
+    },
+    {
+      "german": "die Karte",
+      "turkish": "kart"
+    },
+    {
+      "german": "das Geschäft",
+      "turkish": "mağaza"
+    },
+    {
+      "german": "die Größe",
+      "turkish": "beden, boyut"
+    },
+    {
+      "german": "die Hose",
+      "turkish": "pantolon"
+    },
+    {
+      "german": "die Jacke",
+      "turkish": "ceket"
+    },
+    {
+      "german": "das Kleid",
+      "turkish": "elbise"
+    },
+    {
+      "german": "die Farbe",
+      "turkish": "renk"
+    },
+    {
+      "german": "der Kunde",
+      "turkish": "müşteri"
+    },
+    {
+      "german": "das Paket",
+      "turkish": "paket"
+    },
+    {
+      "german": "die Quittung",
+      "turkish": "makbuz"
+    },
+    {
+      "german": "der Arzt",
+      "turkish": "doktor"
+    },
+    {
+      "german": "das Krankenhaus",
+      "turkish": "hastane"
+    },
+    {
+      "german": "die Apotheke",
+      "turkish": "eczane"
+    },
+    {
+      "german": "das Rezept",
+      "turkish": "reçete"
+    },
+    {
+      "german": "der Schmerz",
+      "turkish": "ağrı"
+    },
+    {
+      "german": "der Husten",
+      "turkish": "öksürük"
+    },
+    {
+      "german": "der Unfall",
+      "turkish": "kaza"
+    },
+    {
+      "german": "der Kopf",
+      "turkish": "baş"
+    },
+    {
+      "german": "der Rücken",
+      "turkish": "sırt"
+    },
+    {
+      "german": "das Bein",
+      "turkish": "bacak"
+    },
+    {
+      "german": "die Hand",
+      "turkish": "el"
+    },
+    {
+      "german": "das Auge",
+      "turkish": "göz"
+    },
+    {
+      "german": "der Zahn",
+      "turkish": "diş"
+    },
+    {
+      "german": "der Termin",
+      "turkish": "randevu"
+    },
+    {
+      "german": "die Ärztin",
+      "turkish": "kadın doktor"
+    },
+    {
+      "german": "die Praxis",
+      "turkish": "muayenehane"
+    },
+    {
+      "german": "das Medikament",
+      "turkish": "ilaç"
+    },
+    {
+      "german": "die Krankheit",
+      "turkish": "hastalık"
+    },
+    {
+      "german": "das Fieber",
+      "turkish": "ateş"
+    },
+    {
+      "german": "die Erkältung",
+      "turkish": "soğuk algınlığı"
+    },
+    {
+      "german": "die Hilfe",
+      "turkish": "yardım"
+    },
+    {
+      "german": "der Hals",
+      "turkish": "boyun, boğaz"
+    },
+    {
+      "german": "der Bauch",
+      "turkish": "karın"
+    },
+    {
+      "german": "der Arm",
+      "turkish": "kol"
+    },
+    {
+      "german": "der Fuß",
+      "turkish": "ayak"
+    },
+    {
+      "german": "das Ohr",
+      "turkish": "kulak"
+    },
+    {
+      "german": "die Gesundheit",
+      "turkish": "sağlık"
+    },
+    {
+      "german": "die Versicherung",
+      "turkish": "sigorta"
+    },
+    {
+      "german": "die Wohnung",
+      "turkish": "daire"
+    },
+    {
+      "german": "das Zimmer",
+      "turkish": "oda"
+    },
+    {
+      "german": "das Bad",
+      "turkish": "banyo"
+    },
+    {
+      "german": "der Garten",
+      "turkish": "bahçe"
+    },
+    {
+      "german": "das Fenster",
+      "turkish": "pencere"
+    },
+    {
+      "german": "die Miete",
+      "turkish": "kira"
+    },
+    {
+      "german": "der Nachbar",
+      "turkish": "komşu"
+    },
+    {
+      "german": "die Adresse",
+      "turkish": "adres"
+    },
+    {
+      "german": "der Strom",
+      "turkish": "elektrik"
+    },
+    {
+      "german": "die Möbel",
+      "turkish": "mobilyalar"
+    },
+    {
+      "german": "der Stuhl",
+      "turkish": "sandalye"
+    },
+    {
+      "german": "der Schrank",
+      "turkish": "dolap"
+    },
+    {
+      "german": "die Lampe",
+      "turkish": "lamba"
+    },
+    {
+      "german": "die Waschmaschine",
+      "turkish": "çamaşır makinesi"
+    },
+    {
+      "german": "die Stadt",
+      "turkish": "şehir"
+    },
+    {
+      "german": "der Park",
+      "turkish": "park"
+    },
+    {
+      "german": "das Haus",
+      "turkish": "ev"
+    },
+    {
+      "german": "die Küche",
+      "turkish": "mutfak"
+    },
+    {
+      "german": "der Balkon",
+      "turkish": "balkon"
+    },
+    {
+      "german": "die Tür",
+      "turkish": "kapı"
+    },
+    {
+      "german": "der Schlüssel",
+      "turkish": "anahtar"
+    },
+    {
+      "german": "der Vermieter",
+      "turkish": "ev sahibi"
+    },
+    {
+      "german": "der Umzug",
+      "turkish": "taşınma"
+    },
+    {
+      "german": "die Heizung",
+      "turkish": "kalorifer"
+    },
+    {
+      "german": "das Wasser",
+      "turkish": "su"
+    },
+    {
+      "german": "der Tisch",
+      "turkish": "masa"
+    },
+    {
+      "german": "das Bett",
+      "turkish": "yatak"
+    },
+    {
+      "german": "das Regal",
+      "turkish": "raf"
+    },
+    {
+      "german": "der Kühlschrank",
+      "turkish": "buzdolabı"
+    },
+    {
+      "german": "der Müll",
+      "turkish": "çöp"
+    },
+    {
+      "german": "das Dorf",
+      "turkish": "köy"
+    },
+    {
+      "german": "der Aufzug",
+      "turkish": "asansör"
+    },
+    {
+      "german": "die Arbeit",
+      "turkish": "iş"
+    },
+    {
+      "german": "die Firma",
+      "turkish": "şirket"
+    },
+    {
+      "german": "der Chef",
+      "turkish": "patron"
+    },
+    {
+      "german": "die Bewerbung",
+      "turkish": "başvuru"
+    },
+    {
+      "german": "das Gehalt",
+      "turkish": "maaş"
+    },
+    {
+      "german": "der Vertrag",
+      "turkish": "sözleşme"
+    },
+    {
+      "german": "die Nachricht",
+      "turkish": "mesaj"
+    },
+    {
+      "german": "der Brief",
+      "turkish": "mektup"
+    },
+    {
+      "german": "das Handy",
+      "turkish": "cep telefonu"
+    },
+    {
+      "german": "das Internet",
+      "turkish": "internet"
+    },
+    {
+      "german": "die Anzeige",
+      "turkish": "ilan"
+    },
+    {
+      "german": "die Einladung",
+      "turkish": "davet"
+    },
+    {
+      "german": "die Anmeldung",
+      "turkish": "kayıt"
+    },
+    {
+      "german": "das Formular",
+      "turkish": "form"
+    },
+    {
+      "german": "der Beruf",
+      "turkish": "meslek"
+    },
+    {
+      "german": "das Büro",
+      "turkish": "ofis"
+    },
+    {
+      "german": "der Kollege",
+      "turkish": "iş arkadaşı"
+    },
+    {
+      "german": "der Lebenslauf",
+      "turkish": "özgeçmiş"
+    },
+    {
+      "german": "die Stelle",
+      "turkish": "iş pozisyonu"
+    },
+    {
+      "german": "die Arbeitszeit",
+      "turkish": "çalışma süresi"
+    },
+    {
+      "german": "die E-Mail",
+      "turkish": "e-posta"
+    },
+    {
+      "german": "der Anruf",
+      "turkish": "telefon araması"
+    },
+    {
+      "german": "der Computer",
+      "turkish": "bilgisayar"
+    },
+    {
+      "german": "die Information",
+      "turkish": "bilgi"
+    },
+    {
+      "german": "die Zeitung",
+      "turkish": "gazete"
+    },
+    {
+      "german": "die Veranstaltung",
+      "turkish": "etkinlik"
+    },
+    {
+      "german": "die Unterschrift",
+      "turkish": "imza"
+    },
+    {
+      "german": "die Nummer",
+      "turkish": "numara"
+    },
+    {
+      "german": "das Frühstück",
+      "turkish": "kahvaltı"
+    },
+    {
+      "german": "das Abendessen",
+      "turkish": "akşam yemeği"
+    },
+    {
+      "german": "das Brötchen",
+      "turkish": "ekmekçik"
+    },
+    {
+      "german": "der Käse",
+      "turkish": "peynir"
+    },
+    {
+      "german": "die Milch",
+      "turkish": "süt"
+    },
+    {
+      "german": "der Fisch",
+      "turkish": "balık"
+    },
+    {
+      "german": "das Obst",
+      "turkish": "meyve"
+    },
+    {
+      "german": "die Kartoffel",
+      "turkish": "patates"
+    },
+    {
+      "german": "die Suppe",
+      "turkish": "çorba"
+    },
+    {
+      "german": "der Kuchen",
+      "turkish": "kek"
+    },
+    {
+      "german": "das Salz",
+      "turkish": "tuz"
+    },
+    {
+      "german": "der Kaffee",
+      "turkish": "kahve"
+    },
+    {
+      "german": "das Getränk",
+      "turkish": "içecek"
+    },
+    {
+      "german": "das Restaurant",
+      "turkish": "restoran"
+    },
+    {
+      "german": "der Durst",
+      "turkish": "susuzluk"
+    },
+    {
+      "german": "das Mittagessen",
+      "turkish": "öğle yemeği"
+    },
+    {
+      "german": "das Brot",
+      "turkish": "ekmek"
+    },
+    {
+      "german": "die Butter",
+      "turkish": "tereyağı"
+    },
+    {
+      "german": "das Ei",
+      "turkish": "yumurta"
+    },
+    {
+      "german": "das Fleisch",
+      "turkish": "et"
+    },
+    {
+      "german": "das Gemüse",
+      "turkish": "sebze"
+    },
+    {
+      "german": "der Apfel",
+      "turkish": "elma"
+    },
+    {
+      "german": "der Reis",
+      "turkish": "pirinç"
+    },
+    {
+      "german": "der Salat",
+      "turkish": "salata"
+    },
+    {
+      "german": "der Zucker",
+      "turkish": "şeker"
+    },
+    {
+      "german": "der Tee",
+      "turkish": "çay"
+    },
+    {
+      "german": "der Saft",
+      "turkish": "meyve suyu"
+    },
+    {
+      "german": "die Speisekarte",
+      "turkish": "menü"
+    },
+    {
+      "german": "der Hunger",
+      "turkish": "açlık"
+    },
+    {
+      "german": "die Familie",
+      "turkish": "aile"
+    },
+    {
+      "german": "die Mutter",
+      "turkish": "anne"
+    },
+    {
+      "german": "das Kind",
+      "turkish": "çocuk"
+    },
+    {
+      "german": "die Tochter",
+      "turkish": "kız evlat"
+    },
+    {
+      "german": "die Schwester",
+      "turkish": "kız kardeş"
+    },
+    {
+      "german": "die Freundin",
+      "turkish": "kız arkadaş"
+    },
+    {
+      "german": "das Geschenk",
+      "turkish": "hediye"
+    },
+    {
+      "german": "die Party",
+      "turkish": "parti"
+    },
+    {
+      "german": "das Hobby",
+      "turkish": "hobi"
+    },
+    {
+      "german": "das Spiel",
+      "turkish": "oyun"
+    },
+    {
+      "german": "das Kino",
+      "turkish": "sinema"
+    },
+    {
+      "german": "das Theater",
+      "turkish": "tiyatro"
+    },
+    {
+      "german": "die Musik",
+      "turkish": "müzik"
+    },
+    {
+      "german": "das Museum",
+      "turkish": "müze"
+    },
+    {
+      "german": "das Foto",
+      "turkish": "fotoğraf"
+    },
+    {
+      "german": "die Eltern",
+      "turkish": "ebeveynler"
+    },
+    {
+      "german": "der Vater",
+      "turkish": "baba"
+    },
+    {
+      "german": "der Sohn",
+      "turkish": "oğul"
+    },
+    {
+      "german": "der Bruder",
+      "turkish": "erkek kardeş"
+    },
+    {
+      "german": "der Freund",
+      "turkish": "arkadaş"
+    },
+    {
+      "german": "der Geburtstag",
+      "turkish": "doğum günü"
+    },
+    {
+      "german": "das Fest",
+      "turkish": "kutlama"
+    },
+    {
+      "german": "die Freizeit",
+      "turkish": "boş zaman"
+    },
+    {
+      "german": "der Sport",
+      "turkish": "spor"
+    },
+    {
+      "german": "der Verein",
+      "turkish": "dernek, kulüp"
+    },
+    {
+      "german": "der Film",
+      "turkish": "film"
+    },
+    {
+      "german": "das Konzert",
+      "turkish": "konser"
+    },
+    {
+      "german": "das Lied",
+      "turkish": "şarkı"
+    },
+    {
+      "german": "das Bild",
+      "turkish": "resim"
+    },
+    {
+      "german": "das Schwimmbad",
+      "turkish": "yüzme havuzu"
+    },
+    {
+      "german": "der Tag",
+      "turkish": "gün"
+    },
+    {
+      "german": "der Monat",
+      "turkish": "ay"
+    },
+    {
+      "german": "die Stunde",
+      "turkish": "saat"
+    },
+    {
+      "german": "der Morgen",
+      "turkish": "sabah"
+    },
+    {
+      "german": "die Nacht",
+      "turkish": "gece"
+    },
+    {
+      "german": "der Feiertag",
+      "turkish": "resmî tatil"
+    },
+    {
+      "german": "der Sommer",
+      "turkish": "yaz"
+    },
+    {
+      "german": "der Winter",
+      "turkish": "kış"
+    },
+    {
+      "german": "die Sonne",
+      "turkish": "güneş"
+    },
+    {
+      "german": "der Schnee",
+      "turkish": "kar"
+    },
+    {
+      "german": "die Wolke",
+      "turkish": "bulut"
+    },
+    {
+      "german": "der See",
+      "turkish": "göl"
+    },
+    {
+      "german": "der Wald",
+      "turkish": "orman"
+    },
+    {
+      "german": "die Luft",
+      "turkish": "hava"
+    },
+    {
+      "german": "die Pflanze",
+      "turkish": "bitki"
+    },
+    {
+      "german": "die Woche",
+      "turkish": "hafta"
+    },
+    {
+      "german": "das Jahr",
+      "turkish": "yıl"
+    },
+    {
+      "german": "die Minute",
+      "turkish": "dakika"
+    },
+    {
+      "german": "der Abend",
+      "turkish": "akşam"
+    },
+    {
+      "german": "das Wochenende",
+      "turkish": "hafta sonu"
+    },
+    {
+      "german": "der Frühling",
+      "turkish": "ilkbahar"
+    },
+    {
+      "german": "der Herbst",
+      "turkish": "sonbahar"
+    },
+    {
+      "german": "das Wetter",
+      "turkish": "hava durumu"
+    },
+    {
+      "german": "der Regen",
+      "turkish": "yağmur"
+    },
+    {
+      "german": "der Wind",
+      "turkish": "rüzgar"
+    },
+    {
+      "german": "der Berg",
+      "turkish": "dağ"
+    },
+    {
+      "german": "das Meer",
+      "turkish": "deniz"
+    },
+    {
+      "german": "der Fluss",
+      "turkish": "nehir"
+    },
+    {
+      "german": "das Tier",
+      "turkish": "hayvan"
+    },
+    {
+      "german": "die Umwelt",
+      "turkish": "çevre"
+    },
+    {
+      "german": "gut",
+      "turkish": "iyi"
+    },
+    {
+      "german": "groß",
+      "turkish": "büyük"
+    },
+    {
+      "german": "lang",
+      "turkish": "uzun"
+    },
+    {
+      "german": "alt",
+      "turkish": "eski, yaşlı"
+    },
+    {
+      "german": "neu",
+      "turkish": "yeni"
+    },
+    {
+      "german": "hässlich",
+      "turkish": "çirkin"
+    },
+    {
+      "german": "schwer",
+      "turkish": "zor, ağır"
+    },
+    {
+      "german": "schwierig",
+      "turkish": "zor"
+    },
+    {
+      "german": "langsam",
+      "turkish": "yavaş"
+    },
+    {
+      "german": "billig",
+      "turkish": "ucuz"
+    },
+    {
+      "german": "kostenlos",
+      "turkish": "ücretsiz"
+    },
+    {
+      "german": "besetzt",
+      "turkish": "dolu"
+    },
+    {
+      "german": "geschlossen",
+      "turkish": "kapalı"
+    },
+    {
+      "german": "richtig",
+      "turkish": "doğru"
+    },
+    {
+      "german": "möglich",
+      "turkish": "mümkün"
+    },
+    {
+      "german": "notwendig",
+      "turkish": "gerekli"
+    },
+    {
+      "german": "gesund",
+      "turkish": "sağlıklı"
+    },
+    {
+      "german": "müde",
+      "turkish": "yorgun"
+    },
+    {
+      "german": "durstig",
+      "turkish": "susamış"
+    },
+    {
+      "german": "nett",
+      "turkish": "hoş"
+    },
+    {
+      "german": "traurig",
+      "turkish": "üzgün"
+    },
+    {
+      "german": "schlecht",
+      "turkish": "kötü"
+    },
+    {
+      "german": "klein",
+      "turkish": "küçük"
+    },
+    {
+      "german": "kurz",
+      "turkish": "kısa"
+    },
+    {
+      "german": "jung",
+      "turkish": "genç"
+    },
+    {
+      "german": "schön",
+      "turkish": "güzel"
+    },
+    {
+      "german": "leicht",
+      "turkish": "kolay, hafif"
+    },
+    {
+      "german": "einfach",
+      "turkish": "basit"
+    },
+    {
+      "german": "schnell",
+      "turkish": "hızlı"
+    },
+    {
+      "german": "teuer",
+      "turkish": "pahalı"
+    },
+    {
+      "german": "günstig",
+      "turkish": "uygun fiyatlı"
+    },
+    {
+      "german": "frei",
+      "turkish": "boş, serbest"
+    },
+    {
+      "german": "offen",
+      "turkish": "açık"
+    },
+    {
+      "german": "wichtig",
+      "turkish": "önemli"
+    },
+    {
+      "german": "falsch",
+      "turkish": "yanlış"
+    },
+    {
+      "german": "unmöglich",
+      "turkish": "imkansız"
+    },
+    {
+      "german": "erforderlich",
+      "turkish": "gerekli"
+    },
+    {
+      "german": "krank",
+      "turkish": "hasta"
+    },
+    {
+      "german": "hungrig",
+      "turkish": "aç"
+    },
+    {
+      "german": "freundlich",
+      "turkish": "arkadaşça"
+    },
+    {
+      "german": "zufrieden",
+      "turkish": "memnun"
+    },
+    {
+      "german": "glücklich",
+      "turkish": "mutlu"
+    },
+    {
+      "german": "interessant",
+      "turkish": "ilginç"
+    },
+    {
+      "german": "ruhig",
+      "turkish": "sakin"
+    },
+    {
+      "german": "sauber",
+      "turkish": "temiz"
+    },
+    {
+      "german": "voll",
+      "turkish": "dolu"
+    },
+    {
+      "german": "warm",
+      "turkish": "ılık"
+    },
+    {
+      "german": "heiß",
+      "turkish": "sıcak"
+    },
+    {
+      "german": "trocken",
+      "turkish": "kuru"
+    },
+    {
+      "german": "erlaubt",
+      "turkish": "izinli"
+    },
+    {
+      "german": "allein",
+      "turkish": "yalnız"
+    },
+    {
+      "german": "bekannt",
+      "turkish": "tanınmış"
+    },
+    {
+      "german": "langweilig",
+      "turkish": "sıkıcı"
+    },
+    {
+      "german": "laut",
+      "turkish": "gürültülü"
+    },
+    {
+      "german": "schmutzig",
+      "turkish": "kirli"
+    },
+    {
+      "german": "leer",
+      "turkish": "boş"
+    },
+    {
+      "german": "kalt",
+      "turkish": "soğuk"
+    },
+    {
+      "german": "nass",
+      "turkish": "ıslak"
+    },
+    {
+      "german": "verboten",
+      "turkish": "yasak"
+    },
+    {
+      "german": "gemeinsam",
+      "turkish": "ortak"
+    },
+    {
+      "german": "fertig",
+      "turkish": "hazır, bitmiş"
+    },
+    {
+      "german": "verschieden",
+      "turkish": "farklı"
+    },
+    {
+      "german": "heute",
+      "turkish": "bugün"
+    },
+    {
+      "german": "morgen",
+      "turkish": "yarın"
+    },
+    {
+      "german": "übermorgen",
+      "turkish": "öbür gün"
+    },
+    {
+      "german": "sofort",
+      "turkish": "hemen"
+    },
+    {
+      "german": "früher",
+      "turkish": "daha önce"
+    },
+    {
+      "german": "schon",
+      "turkish": "çoktan"
+    },
+    {
+      "german": "immer",
+      "turkish": "her zaman"
+    },
+    {
+      "german": "manchmal",
+      "turkish": "bazen"
+    },
+    {
+      "german": "nie",
+      "turkish": "asla"
+    },
+    {
+      "german": "regelmäßig",
+      "turkish": "düzenli"
+    },
+    {
+      "german": "spätestens",
+      "turkish": "en geç"
+    },
+    {
+      "german": "höchstens",
+      "turkish": "en fazla"
+    },
+    {
+      "german": "fast",
+      "turkish": "neredeyse"
+    },
+    {
+      "german": "auch",
+      "turkish": "de, da"
+    },
+    {
+      "german": "leider",
+      "turkish": "maalesef"
+    },
+    {
+      "german": "wirklich",
+      "turkish": "gerçekten"
+    },
+    {
+      "german": "draußen",
+      "turkish": "dışarıda"
+    },
+    {
+      "german": "oben",
+      "turkish": "yukarıda"
+    },
+    {
+      "german": "links",
+      "turkish": "solda"
+    },
+    {
+      "german": "geradeaus",
+      "turkish": "dümdüz"
+    },
+    {
+      "german": "sonst",
+      "turkish": "aksi halde"
+    },
+    {
+      "german": "gestern",
+      "turkish": "dün"
+    },
+    {
+      "german": "vorgestern",
+      "turkish": "evvelsi gün"
+    },
+    {
+      "german": "jetzt",
+      "turkish": "şimdi"
+    },
+    {
+      "german": "später",
+      "turkish": "daha sonra"
+    },
+    {
+      "german": "bald",
+      "turkish": "yakında"
+    },
+    {
+      "german": "noch",
+      "turkish": "henüz, hâlâ"
+    },
+    {
+      "german": "oft",
+      "turkish": "sık sık"
+    },
+    {
+      "german": "selten",
+      "turkish": "nadiren"
+    },
+    {
+      "german": "täglich",
+      "turkish": "her gün"
+    },
+    {
+      "german": "rechtzeitig",
+      "turkish": "zamanında"
+    },
+    {
+      "german": "mindestens",
+      "turkish": "en az"
+    },
+    {
+      "german": "ungefähr",
+      "turkish": "yaklaşık"
+    },
+    {
+      "german": "nur",
+      "turkish": "sadece"
+    },
+    {
+      "german": "besonders",
+      "turkish": "özellikle"
+    },
+    {
+      "german": "vielleicht",
+      "turkish": "belki"
+    },
+    {
+      "german": "zusammen",
+      "turkish": "birlikte"
+    },
+    {
+      "german": "drinnen",
+      "turkish": "içeride"
+    },
+    {
+      "german": "unten",
+      "turkish": "aşağıda"
+    },
+    {
+      "german": "rechts",
+      "turkish": "sağda"
+    },
+    {
+      "german": "überall",
+      "turkish": "her yerde"
+    },
+    {
+      "german": "deshalb",
+      "turkish": "bu nedenle"
+    },
+    {
+      "german": "trotzdem",
+      "turkish": "buna rağmen"
+    },
+    {
+      "german": "danach",
+      "turkish": "ondan sonra"
+    },
+    {
+      "german": "zuletzt",
+      "turkish": "son olarak"
+    },
+    {
+      "german": "denn",
+      "turkish": "çünkü"
+    },
+    {
+      "german": "wenn",
+      "turkish": "eğer, -dığında"
+    },
+    {
+      "german": "ob",
+      "turkish": "olup olmadığı"
+    },
+    {
+      "german": "oder",
+      "turkish": "veya"
+    },
+    {
+      "german": "sondern",
+      "turkish": "aksine"
+    },
+    {
+      "german": "bevor",
+      "turkish": "önce"
+    },
+    {
+      "german": "seit",
+      "turkish": "-den beri"
+    },
+    {
+      "german": "dann",
+      "turkish": "sonra"
+    },
+    {
+      "german": "zuerst",
+      "turkish": "önce"
+    },
+    {
+      "german": "weil",
+      "turkish": "çünkü"
+    },
+    {
+      "german": "dass",
+      "turkish": "ki"
+    },
+    {
+      "german": "als",
+      "turkish": "-dığında (geçmiş)"
+    },
+    {
+      "german": "aber",
+      "turkish": "ama"
+    },
+    {
+      "german": "und",
+      "turkish": "ve"
+    },
+    {
+      "german": "während",
+      "turkish": "sırasında, iken"
+    },
+    {
+      "german": "bis",
+      "turkish": "-e kadar"
+    },
+    {
+      "german": "obwohl",
+      "turkish": "rağmen"
+    },
+    {
+      "german": "mit",
+      "turkish": "ile"
+    },
+    {
+      "german": "für",
+      "turkish": "için"
+    },
+    {
+      "german": "um",
+      "turkish": "saatinde, etrafında"
+    },
+    {
+      "german": "aus",
+      "turkish": "-den"
+    },
+    {
+      "german": "nach",
+      "turkish": "sonra, -e doğru"
+    },
+    {
+      "german": "zu",
+      "turkish": "-e"
+    },
+    {
+      "german": "hinter",
+      "turkish": "arkasında"
+    },
+    {
+      "german": "zwischen",
+      "turkish": "arasında"
+    },
+    {
+      "german": "über",
+      "turkish": "üstünde, hakkında"
+    },
+    {
+      "german": "in",
+      "turkish": "içinde"
+    },
+    {
+      "german": "ab",
+      "turkish": "-den itibaren"
+    },
+    {
+      "german": "außer",
+      "turkish": "dışında"
+    },
+    {
+      "german": "Bescheid geben",
+      "turkish": "haber vermek"
+    },
+    {
+      "german": "in der Nähe",
+      "turkish": "yakınlarda"
+    },
+    {
+      "german": "auf jeden Fall",
+      "turkish": "kesinlikle"
+    },
+    {
+      "german": "zum Beispiel",
+      "turkish": "örneğin"
+    },
+    {
+      "german": "ab sofort",
+      "turkish": "hemen itibaren"
+    },
+    {
+      "german": "Eintritt frei",
+      "turkish": "giriş ücretsiz"
+    },
+    {
+      "german": "außer Betrieb",
+      "turkish": "hizmet dışı"
+    },
+    {
+      "german": "je nach",
+      "turkish": "duruma göre"
+    },
+    {
+      "german": "ohne",
+      "turkish": "olmadan"
+    },
+    {
+      "german": "gegen",
+      "turkish": "karşı, civarında"
+    },
+    {
+      "german": "durch",
+      "turkish": "içinden"
+    },
+    {
+      "german": "bei",
+      "turkish": "yanında"
+    },
+    {
+      "german": "von",
+      "turkish": "-den"
+    },
+    {
+      "german": "vor",
+      "turkish": "önünde, önce"
+    },
+    {
+      "german": "neben",
+      "turkish": "yanında"
+    },
+    {
+      "german": "unter",
+      "turkish": "altında"
+    },
+    {
+      "german": "auf",
+      "turkish": "üzerinde"
+    },
+    {
+      "german": "an",
+      "turkish": "kenarında"
+    },
+    {
+      "german": "innerhalb",
+      "turkish": "içinde"
+    },
+    {
+      "german": "pro",
+      "turkish": "başına"
+    },
+    {
+      "german": "zur Verfügung stehen",
+      "turkish": "kullanıma hazır olmak"
+    },
+    {
+      "german": "zu Fuß",
+      "turkish": "yürüyerek"
+    },
+    {
+      "german": "auf keinen Fall",
+      "turkish": "asla"
+    },
+    {
+      "german": "im Voraus",
+      "turkish": "önceden"
+    },
+    {
+      "german": "wegen Bauarbeiten",
+      "turkish": "inşaat çalışmaları nedeniyle"
+    },
+    {
+      "german": "nur nach Anmeldung",
+      "turkish": "sadece kayıtla"
+    },
+    {
+      "german": "Hin und zurück",
+      "turkish": "gidiş dönüş"
+    },
+    {
+      "german": "etwas vorhaben",
+      "turkish": "bir planı olmak"
+    }
+  ]
+}
