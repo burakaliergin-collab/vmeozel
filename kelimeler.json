@@ -5988,5 +5988,395 @@
       "german": "Wie viele Stunden arbeitest du?",
       "turkish": "Kaç saat çalışıyorsun?"
     }
+  ],
+  "Personalpronomen (Kişi Zamirleri)": [
+    {
+      "german": "Wo ist der Schlüssel? Er liegt auf dem Tisch.",
+      "turkish": "Anahtar nerede? O masanın üzerinde duruyor."
+    },
+    {
+      "german": "Wo ist die Lampe? Sie steht neben dem Bett.",
+      "turkish": "Lamba nerede? O yatağın yanında duruyor."
+    },
+    {
+      "german": "Wo ist das Handy? Es liegt in der Tasche.",
+      "turkish": "Telefon nerede? O çantanın içinde duruyor."
+    },
+    {
+      "german": "Wo sind die Schuhe? Sie stehen im Flur.",
+      "turkish": "Ayakkabılar nerede? Onlar koridorda duruyor."
+    },
+    {
+      "german": "Ich bin bereit, aber du bist noch müde.",
+      "turkish": "Ben hazırım ama sen hâlâ yorgunsun."
+    },
+    {
+      "german": "Wir kaufen heute ein neues Sofa.",
+      "turkish": "Biz bugün yeni bir kanepe satın alıyoruz."
+    },
+    {
+      "german": "Habt ihr den Ausweis dabei?",
+      "turkish": "Kimliğiniz yanınızda mı?"
+    },
+    {
+      "german": "Haben Sie kurz Zeit für mich?",
+      "turkish": "Benim için kısa bir vaktiniz var mı?"
+    },
+    {
+      "german": "Siehst du den Stift? Ja, ich sehe ihn.",
+      "turkish": "Kalemi görüyor musun? Evet, onu görüyorum."
+    },
+    {
+      "german": "Suchst du die Brille? Nein, ich habe sie schon.",
+      "turkish": "Gözlüğü mü arıyorsun? Hayır, o zaten bende."
+    },
+    {
+      "german": "Brauchst du das Buch? Ja, ich nehme es.",
+      "turkish": "Kitaba ihtiyacın var mı? Evet, onu alıyorum."
+    },
+    {
+      "german": "Findest du die Tickets? Ja, ich habe sie hier.",
+      "turkish": "Biletleri bulabiliyor musun? Evet, onlar burada elimde."
+    },
+    {
+      "german": "Kannst du mich gut hören?",
+      "turkish": "Beni iyi duyabiliyor musun?"
+    },
+    {
+      "german": "Ich rufe dich heute Abend an.",
+      "turkish": "Seni bu akşam telefonla arayacağım."
+    },
+    {
+      "german": "Der Lehrer fragt uns nach den Hausaufgaben.",
+      "turkish": "Öğretmen bize ev ödevlerini soruyor."
+    },
+    {
+      "german": "Ich lade euch morgen zum Essen ein.",
+      "turkish": "Sizi yarın yemeğe davet ediyorum."
+    },
+    {
+      "german": "Er kennt den Weg nicht und sucht ihn auf der Karte.",
+      "turkish": "O yolu bilmiyor ve haritada onu arıyor."
+    },
+    {
+      "german": "Die Tasche ist sehr schön, ich kaufe sie.",
+      "turkish": "Çanta çok güzel, onu satın alıyorum."
+    },
+    {
+      "german": "Das Fenster ist schmutzig, wir putzen es.",
+      "turkish": "Pencere kirli, onu temizliyoruz."
+    },
+    {
+      "german": "Ich begleite Sie gerne bis zur Tür.",
+      "turkish": "Size kapıya kadar memnuniyetle eşlik ederim."
+    },
+    {
+      "german": "Gehört der Mantel dir? Ja, er gehört mir.",
+      "turkish": "Palto sana mı ait? Evet, bana ait."
+    },
+    {
+      "german": "Die Jacke passt ihm sehr gut.",
+      "turkish": "Ceket ona çok iyi uyuyor."
+    },
+    {
+      "german": "Das neue Kleid gefällt ihr wirklich gut.",
+      "turkish": "Yeni elbise onun gerçekten çok hoşuna gidiyor."
+    },
+    {
+      "german": "Dem Kind ist kalt, ich bringe ihm eine Decke.",
+      "turkish": "Çocuk üşüyor, ona bir battaniye getiriyorum."
+    },
+    {
+      "german": "Kannst du uns bitte kurz helfen?",
+      "turkish": "Bize lütfen biraz yardım edebilir misin?"
+    },
+    {
+      "german": "Schmeckt euch der Kaffee?",
+      "turkish": "Kahve hoşunuza gidiyor mu?"
+    },
+    {
+      "german": "Die Kinder spielen im Garten und ich gebe ihnen Wasser.",
+      "turkish": "Çocuklar bahçede oynuyor ve ben onlara su veriyorum."
+    },
+    {
+      "german": "Ich danke Ihnen herzlich für die Hilfe.",
+      "turkish": "Yardım için size içtenlikle teşekkür ederim."
+    },
+    {
+      "german": "Ich zeige ihm morgen den neuen Vertrag.",
+      "turkish": "Ona yarın yeni sözleşmeyi göstereceğim."
+    },
+    {
+      "german": "Er schickt ihr eine Nachricht auf das Handy.",
+      "turkish": "O ona cep telefonuna bir mesaj gönderiyor."
+    },
+    {
+      "german": "Ich sehe den Mann und gebe ihm den Schlüssel.",
+      "turkish": "Adamı görüyorum ve ona anahtarı veriyorum."
+    },
+    {
+      "german": "Dort steht der Wagen, ich wasche ihn heute.",
+      "turkish": "Araba orada duruyor, bugün onu yıkıyorum."
+    },
+    {
+      "german": "Meine Schwester ist hier, ich helfe ihr bei der Arbeit.",
+      "turkish": "Kız kardeşim burada, işinde ona yardım ediyorum."
+    },
+    {
+      "german": "Dort warten die Kunden. Ich begrüße sie und gebe ihnen die Dokumente.",
+      "turkish": "Müşteriler orada bekliyor. Onları selamlıyorum ve onlara belgeleri veriyorum."
+    },
+    {
+      "german": "Das Fahrrad ist kaputt, aber ich repariere es.",
+      "turkish": "Bisiklet bozuk ama onu tamir ediyorum."
+    },
+    {
+      "german": "Das Baby schläft, bitte gib ihm keine Milch mehr.",
+      "turkish": "Bebek uyuyor, lütfen ona artık süt verme."
+    }
+  ],
+  "Possessivartikel (İyelik Artikelleri)": [
+    {
+      "german": "Mein Schlüssel liegt auf dem Tisch.",
+      "turkish": "Benim anahtarım masanın üzerinde duruyor."
+    },
+    {
+      "german": "Meine Tasche ist heute sehr schwer.",
+      "turkish": "Benim çantam bugün çok ağır."
+    },
+    {
+      "german": "Mein Handy ist leider kaputt.",
+      "turkish": "Benim telefonum maalesef bozuk."
+    },
+    {
+      "german": "Meine Schuhe stehen vor der Tür.",
+      "turkish": "Benim ayakkabılarım kapının önünde duruyor."
+    },
+    {
+      "german": "Dein Kaffee wird sonst kalt.",
+      "turkish": "Yoksa kahven soğuyacak."
+    },
+    {
+      "german": "Deine Brille liegt neben dem Buch.",
+      "turkish": "Senin gözlüğün kitabın yanında duruyor."
+    },
+    {
+      "german": "Sein neuer Wagen steht vor dem Haus.",
+      "turkish": "Onun yeni arabası evin önünde duruyor."
+    },
+    {
+      "german": "Seine Idee gefällt mir wirklich sehr.",
+      "turkish": "Onun fikri gerçekten çok hoşuma gidiyor."
+    },
+    {
+      "german": "Ihr Kind geht schon in die Schule.",
+      "turkish": "Onun çocuğu artık okula gidiyor."
+    },
+    {
+      "german": "Unser Tisch ist groß genug für alle.",
+      "turkish": "Bizim masamız herkes için yeterince büyük."
+    },
+    {
+      "german": "Euer Zug fährt in zehn Minuten ab.",
+      "turkish": "Sizin treniniz on dakika içinde kalkıyor."
+    },
+    {
+      "german": "Ihre Dokumente sind vollständig.",
+      "turkish": "Belgeleriniz eksiksiz."
+    },
+    {
+      "german": "Ich suche meinen Stift schon seit zehn Minuten.",
+      "turkish": "On dakikadır kalemimi arıyorum."
+    },
+    {
+      "german": "Ich nehme meine Jacke mit, weil es regnet.",
+      "turkish": "Yağmur yağdığı için ceketimi yanıma alıyorum."
+    },
+    {
+      "german": "Ich habe mein Ticket bereits gekauft.",
+      "turkish": "Biletimi çoktan satın aldım."
+    },
+    {
+      "german": "Hast du deinen Ausweis gefunden?",
+      "turkish": "Kimliğini buldun mu?"
+    },
+    {
+      "german": "Vergiss bitte deine Karte nicht.",
+      "turkish": "Lütfen kartını unutma."
+    },
+    {
+      "german": "Er repariert heute sein altes Fahrrad.",
+      "turkish": "O bugün eski bisikletini tamir ediyor."
+    },
+    {
+      "german": "Er packt seine Koffer für die Reise.",
+      "turkish": "O yolculuk için bavullarını topluyor."
+    },
+    {
+      "german": "Sie putzt gerade ihre Fenster.",
+      "turkish": "O şu an pencerelerini siliyor."
+    },
+    {
+      "german": "Wir besuchen am Wochenende unsere Freunde.",
+      "turkish": "Hafta sonu arkadaşlarımızı ziyaret ediyoruz."
+    },
+    {
+      "german": "Habt ihr euer Gepäck schon abgeholt?",
+      "turkish": "Bagajınızı çoktan teslim aldınız mı?"
+    },
+    {
+      "german": "Können Sie bitte Ihren Namen hier schreiben?",
+      "turkish": "Lütfen adınızı buraya yazabilir misiniz?"
+    },
+    {
+      "german": "Die Kinder räumen ihre Zimmer auf.",
+      "turkish": "Çocuklar odalarını topluyor."
+    },
+    {
+      "german": "Ich fahre jeden Tag mit meinem Auto zur Arbeit.",
+      "turkish": "Her gün arabamla işe gidiyorum."
+    },
+    {
+      "german": "Der Schlüssel ist in meiner Tasche.",
+      "turkish": "Anahtar benim çantamda."
+    },
+    {
+      "german": "Ich helfe meinem Bruder beim Umzug.",
+      "turkish": "Taşınmada erkek kardeşime yardım ediyorum."
+    },
+    {
+      "german": "Gehst du heute mit deinem Hund spazieren?",
+      "turkish": "Bugün köpeğinle yürüyüşe çıkıyor musun?"
+    },
+    {
+      "german": "Er spielt mit seinen Freunden im Park.",
+      "turkish": "O parkta arkadaşlarıyla oynuyor."
+    },
+    {
+      "german": "Sie spricht gerade mit ihrer Mutter am Telefon.",
+      "turkish": "O şu an telefonda annesiyle konuşuyor."
+    },
+    {
+      "german": "Wir wohnen seit September in unserer neuen Wohnung.",
+      "turkish": "Eylülden beri yeni dairemizde oturuyoruz."
+    },
+    {
+      "german": "Wie geht es eurem Sohn in der Schule?",
+      "turkish": "Oğlunuzun okulda durumu nasıl?"
+    },
+    {
+      "german": "Die Eltern sind mit ihren Kindern im Urlaub.",
+      "turkish": "Ebeveynler çocuklarıyla tatilde."
+    },
+    {
+      "german": "Ich bin mit Ihrer Arbeit sehr zufrieden.",
+      "turkish": "Çalışmanızdan çok memnunum."
+    },
+    {
+      "german": "Der Ball liegt unter seinem Bett.",
+      "turkish": "Top onun yatağının altında duruyor."
+    },
+    {
+      "german": "Sie gibt ihrem Kind ein Glas Wasser.",
+      "turkish": "O çocuğuna bir bardak su veriyor."
+    }
+  ],
+  "Possessivpronomen (İyelik Zamirleri)": [
+    {
+      "german": "Ist das dein Schlüssel? Ja, das ist meiner.",
+      "turkish": "Bu senin anahtarın mı? Evet, bu benimki."
+    },
+    {
+      "german": "Ist das deine Tasche? Ja, das ist meine.",
+      "turkish": "Bu senin çantan mı? Evet, bu benimki."
+    },
+    {
+      "german": "Ist das dein Handy? Ja, das ist meins.",
+      "turkish": "Bu senin telefonun mu? Evet, bu benimki."
+    },
+    {
+      "german": "Sind das deine Schuhe? Ja, das sind meine.",
+      "turkish": "Bunlar senin ayakkabıların mı? Evet, bunlar benimkiler."
+    },
+    {
+      "german": "Mein Kaffee ist kalt, wie ist deiner?",
+      "turkish": "Benim kahvem soğuk, seninki nasıl?"
+    },
+    {
+      "german": "Meine Jacke ist schwarz, welche Farbe hat deine?",
+      "turkish": "Benim ceketim siyah, seninki ne renk?"
+    },
+    {
+      "german": "Unser Auto ist klein, aber seins ist sehr groß.",
+      "turkish": "Bizim arabamız küçük ama onunki çok büyük."
+    },
+    {
+      "german": "Wessen Brille liegt hier? Das ist ihre.",
+      "turkish": "Burada kimin gözlüğü duruyor? Bu onunki."
+    },
+    {
+      "german": "Euer Tisch ist rund, unserer ist eckig.",
+      "turkish": "Sizin masanız yuvarlak, bizimki köşeli."
+    },
+    {
+      "german": "Mein Ticket habe ich schon, wo ist eures?",
+      "turkish": "Benim biletim zaten bende, sizinki nerede?"
+    },
+    {
+      "german": "Ich finde meinen Stift nicht, kannst du mir deinen leihen?",
+      "turkish": "Kalemimi bulamıyorum, bana seninkini ödünç verebilir misin?"
+    },
+    {
+      "german": "Ich habe meine Karte vergessen, nimmst du deine mit?",
+      "turkish": "Kartımı unuttum, seninkini yanına alır mısın?"
+    },
+    {
+      "german": "Er hat sein Buch dabei, aber ich habe meins zu Hause gelassen.",
+      "turkish": "Onun kitabı yanında ama ben benimkini evde bıraktım."
+    },
+    {
+      "german": "Sie sucht ihren Ausweis, und er sucht seinen.",
+      "turkish": "Kadın kendi kimliğini arıyor, adam da kendininkini arıyor."
+    },
+    {
+      "german": "Wir putzen heute unsere Fenster und morgen eure.",
+      "turkish": "Bugün bizim pencerelerimizi temizliyoruz, yarın sizinkileri."
+    },
+    {
+      "german": "Ich brauche einen Regenschirm, gibst du mir deinen?",
+      "turkish": "Bir şemsiyeye ihtiyacım var, bana seninkini verir misin?"
+    },
+    {
+      "german": "Sie hat ihre Tasche schon gepackt, hast du deine auch fertig?",
+      "turkish": "O çantasını çoktan hazırladı, sen seninkini de hazırladın mı?"
+    },
+    {
+      "german": "Ich trinke meinen Tee, trinkst du deinen nicht?",
+      "turkish": "Ben çayımı içiyorum, sen seninkini içmiyor musun?"
+    },
+    {
+      "german": "Ich fahre heute nicht mit meinem Auto, sondern mit deinem.",
+      "turkish": "Bugün benim arabamla değil, seninkiyle gidiyorum."
+    },
+    {
+      "german": "Der Schlüssel ist nicht in meiner Tasche, vielleicht ist er in deiner.",
+      "turkish": "Anahtar benim çantamda değil, belki seninkindedir."
+    },
+    {
+      "german": "Ich spiele heute mit meinem Ball, nicht mit seinem.",
+      "turkish": "Bugün benim topumla oynuyorum, onunkiyle değil."
+    },
+    {
+      "german": "Wir wohnen in unserer Wohnung, und sie wohnen in ihrer.",
+      "turkish": "Biz kendi dairemizde oturuyoruz, onlar da kendi dairelerinde oturuyor."
+    },
+    {
+      "german": "Er schreibt mit meinem Stift, weil er mit seinem nicht schreiben kann.",
+      "turkish": "Benim kalemimle yazıyor, çünkü kendi kalemiyle yazamıyor."
+    },
+    {
+      "german": "Ich bin mit meiner Arbeit fertig, bist du mit deiner auch fertig?",
+      "turkish": "Ben işimi bitirdim, sen seninkini de bitirdin mi?"
+    }
   ]
 }
