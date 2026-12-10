@@ -45,7 +45,7 @@
       flex-direction: column;
       justify-content: space-between;
       padding: max(16px, env(safe-area-inset-top)) 16px max(16px, env(safe-area-inset-bottom)) 16px;
-      max-width: 960px;
+      max-width: 1040px;
       margin: 0 auto;
     }
 
@@ -238,7 +238,13 @@
       display: block;
     }
 
-    /* Dynamic Category Selector Grid */
+    /* Dynamic Category Selector Grid - Fixed Overflow for Long German Headings */
+    .category-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(205px, 1fr));
+      gap: 10px;
+    }
+
     .option-grid {
       display: grid;
       grid-template-columns: repeat(auto-fit, minmax(135px, 1fr));
@@ -249,13 +255,32 @@
       background: #f1f5f9;
       border: 3px solid transparent;
       border-radius: 16px;
-      padding: 14px 10px;
+      padding: 14px 12px;
       font-weight: 800;
-      font-size: 1rem;
+      font-size: 0.96rem;
+      line-height: 1.28;
       color: #334155;
       cursor: pointer;
       text-align: center;
       transition: all 0.15s ease;
+      max-width: 100%;
+      min-width: 0;
+      overflow: hidden;
+      overflow-wrap: anywhere;
+      word-break: break-word;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+    }
+
+    .choice-btn .cat-title {
+      display: block;
+      width: 100%;
+      font-size: clamp(0.86rem, 1.6vw, 0.98rem);
+      line-height: 1.25;
+      overflow-wrap: anywhere;
+      word-break: break-word;
     }
 
     .choice-btn small {
@@ -263,7 +288,7 @@
       font-weight: 600;
       font-size: 0.78rem;
       color: #64748b;
-      margin-top: 3px;
+      margin-top: 4px;
     }
 
     .choice-btn.selected {
@@ -368,10 +393,10 @@
     .mic-status {
       display: inline-flex;
       align-items: center;
-      gap: 6px;
-      padding: 4px 10px;
+      gap: 8px;
+      padding: 5px 12px;
       border-radius: 999px;
-      background: rgba(0, 0, 0, 0.25);
+      background: rgba(0, 0, 0, 0.28);
     }
 
     .mic-dot {
@@ -379,12 +404,29 @@
       height: 10px;
       border-radius: 50%;
       background: #94a3b8;
+      flex-shrink: 0;
     }
 
     .mic-dot.listening {
       background: #22c55e;
       box-shadow: 0 0 10px #22c55e;
       animation: pulse 1.2s infinite;
+    }
+
+    .mic-meter-wrap {
+      width: 54px;
+      height: 8px;
+      background: rgba(255, 255, 255, 0.2);
+      border-radius: 999px;
+      overflow: hidden;
+      position: relative;
+    }
+
+    .mic-meter-fill {
+      height: 100%;
+      width: 0%;
+      background: #22c55e;
+      transition: width 0.05s linear, background 0.1s ease;
     }
 
     @keyframes pulse {
@@ -436,11 +478,12 @@
     }
 
     .german-word {
-      font-size: clamp(2.1rem, 6vw, 4rem);
+      font-size: clamp(2rem, 5.5vw, 3.8rem);
       font-weight: 900;
       color: #1e1b4b;
-      line-height: 1.15;
+      line-height: 1.18;
       margin: 8px 0;
+      overflow-wrap: break-word;
       word-break: break-word;
     }
 
@@ -466,11 +509,11 @@
       background: #fef3c7;
       border: 2px solid #f59e0b;
       color: #92400e;
-      font-size: clamp(1.4rem, 4vw, 2.2rem);
+      font-size: clamp(1.35rem, 3.8vw, 2.1rem);
       font-weight: 900;
       display: none;
       width: 100%;
-      max-width: 540px;
+      max-width: 560px;
     }
 
     .turkish-reveal.visible {
@@ -490,6 +533,26 @@
       to { transform: scale(1); opacity: 1; }
     }
 
+    /* Keyboard Keycap Badge */
+    .kbd-badge {
+      display: inline-block;
+      background: rgba(0, 0, 0, 0.16);
+      border: 1px solid rgba(255, 255, 255, 0.35);
+      border-radius: 6px;
+      padding: 2px 7px;
+      font-size: 0.78rem;
+      font-weight: 800;
+      margin-left: 6px;
+      vertical-align: middle;
+      letter-spacing: 0.3px;
+    }
+
+    .kbd-badge.dark {
+      background: rgba(15, 23, 42, 0.08);
+      border-color: rgba(15, 23, 42, 0.2);
+      color: inherit;
+    }
+
     /* Manual Bell + Judge Controls */
     .controls-area {
       margin-top: 20px;
@@ -504,7 +567,7 @@
       border-radius: 20px;
       background: linear-gradient(135deg, #f59e0b 0%, #d97706 100%);
       color: #fff;
-      font-size: 1.3rem;
+      font-size: 1.25rem;
       font-weight: 900;
       cursor: pointer;
       box-shadow: 0 10px 25px rgba(245, 158, 11, 0.35);
@@ -539,7 +602,7 @@
 
     .who-grid {
       display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(110px, 1fr));
+      grid-template-columns: repeat(auto-fit, minmax(120px, 1fr));
       gap: 8px;
     }
 
@@ -558,6 +621,7 @@
       background: #4f46e5;
       border-color: #4f46e5;
       color: #fff;
+      box-shadow: 0 6px 14px rgba(79, 70, 229, 0.28);
     }
 
     .reveal-hint-btn {
@@ -581,7 +645,7 @@
       padding: 16px;
       border: none;
       border-radius: 16px;
-      font-size: 1.15rem;
+      font-size: 1.1rem;
       font-weight: 900;
       color: #fff;
       cursor: pointer;
@@ -612,10 +676,18 @@
 
     .score-chip {
       background: rgba(255, 255, 255, 0.92);
+      border: 3px solid transparent;
       border-radius: 16px;
       padding: 10px 8px;
       text-align: center;
       box-shadow: 0 6px 15px rgba(0, 0, 0, 0.12);
+      transition: all 0.15s ease;
+    }
+
+    .score-chip.selected-player {
+      border-color: #f59e0b;
+      background: #fffbeb;
+      transform: translateY(-2px);
     }
 
     .score-chip .p-name {
@@ -694,7 +766,7 @@
       border-radius: 24px;
       padding: 24px;
       width: 100%;
-      max-width: 500px;
+      max-width: 520px;
       max-height: 90vh;
       overflow-y: auto;
       box-shadow: 0 25px 50px rgba(0, 0, 0, 0.35);
@@ -722,6 +794,50 @@
       font-size: 1.1rem;
       font-weight: 900;
       cursor: pointer;
+    }
+
+    .mic-test-box {
+      background: #f8fafc;
+      border: 2px solid #e2e8f0;
+      border-radius: 14px;
+      padding: 12px;
+      margin-top: 8px;
+    }
+
+    .mic-test-bar-bg {
+      width: 100%;
+      height: 14px;
+      background: #e2e8f0;
+      border-radius: 999px;
+      overflow: hidden;
+      position: relative;
+      margin: 8px 0 4px 0;
+    }
+
+    .mic-test-bar-fill {
+      height: 100%;
+      width: 0%;
+      background: #10b981;
+      transition: width 0.05s linear;
+    }
+
+    .mic-test-threshold-line {
+      position: absolute;
+      top: 0;
+      bottom: 0;
+      width: 3px;
+      background: #ef4444;
+      left: 32%;
+    }
+
+    .shortcut-list {
+      background: #f8fafc;
+      border: 2px solid #e2e8f0;
+      border-radius: 14px;
+      padding: 10px 14px;
+      font-size: 0.85rem;
+      color: #334155;
+      line-height: 1.7;
     }
 
     .file-box {
@@ -789,7 +905,7 @@
         </div>
 
         <span class="section-label">1. Kelime Başlığı / Kategorisi</span>
-        <div class="option-grid" id="levelGrid">
+        <div class="category-grid" id="levelGrid">
           <!-- Dynamically populated from kelimeler.json headings -->
         </div>
 
@@ -818,6 +934,9 @@
         <span class="mic-status">
           <span class="mic-dot" id="micDot"></span>
           <span id="micLabel">Mikrofon Kapalı</span>
+          <span class="mic-meter-wrap" title="Anlık Mikrofon Ses Seviyesi">
+            <div class="mic-meter-fill" id="hudMicMeter"></div>
+          </span>
         </span>
       </div>
 
@@ -825,7 +944,7 @@
         <div class="timer-pill" id="cardTimerPill">⏱️ 15 sn</div>
         <div class="category-tag" id="cardCategoryTag">Goethe A1</div>
         <div class="german-word" id="germanWordDisplay">der Apfel</div>
-        <button class="speak-btn" onclick="speakCurrentWord()">🔊 Tekrar Dinle</button>
+        <button class="speak-btn" onclick="speakCurrentWord(true)">🔊 Tekrar Dinle</button>
 
         <div class="turkish-reveal" id="turkishRevealBox">
           <span class="feedback-tag" id="revealFeedbackTag" style="display:none;"></span>
@@ -835,24 +954,24 @@
         <div class="controls-area">
           <!-- State A: Waiting for Bell / Pass / Timeout -->
           <div id="waitingControls">
-            <button class="bell-trigger-btn" onclick="triggerBell('Manuel Zil')">🔔 ZİL ÇALDI / CEVAPLA</button>
-            <button class="pass-btn" onclick="handlePassCard()">⏭️ Kimse Bilmiyor / Pas Geç</button>
+            <button class="bell-trigger-btn" onclick="triggerBell('Manuel Zil')">🔔 ZİL ÇALDI / CEVAPLA <span class="kbd-badge">Space</span></button>
+            <button class="pass-btn" onclick="handlePassCard()">⏭️ Kimse Bilmiyor / Pas Geç <span class="kbd-badge dark">Enter</span></button>
           </div>
 
           <!-- State B: Bell Rung -> Pick Player, Speak Answer, Reveal & Judge -->
           <div id="judgeControls" class="judge-panel">
-            <div style="font-weight:800; color:#475569; font-size:0.95rem;">Hangi oyuncu zil çaldı? (Önce cevabı söylesin!)</div>
+            <div style="font-weight:800; color:#475569; font-size:0.95rem;">Hangi oyuncu zil çaldı? (Tuş: <strong>1–8</strong>)</div>
             <div class="who-grid" id="whoPlayerGrid"></div>
-            <button class="reveal-hint-btn" id="revealAnswerBtn" onclick="revealMeaningOnly()">👁️ Türkçe Anlamını Göster</button>
+            <button class="reveal-hint-btn" id="revealAnswerBtn" onclick="revealMeaningOnly()">👁️ Türkçe Anlamını Göster <span class="kbd-badge dark">Enter</span></button>
             <div class="verdict-row">
-              <button class="btn-correct" onclick="submitVerdict(true)">✅ DOĞRU (+1)</button>
-              <button class="btn-wrong" onclick="submitVerdict(false)">❌ YANLIŞ (-1)</button>
+              <button class="btn-correct" onclick="submitVerdict(true)">✅ DOĞRU (+1) <span class="kbd-badge">R</span></button>
+              <button class="btn-wrong" onclick="submitVerdict(false)">❌ YANLIŞ (-1) <span class="kbd-badge">F</span></button>
             </div>
           </div>
 
           <!-- State C: Answer Revealed / Timeout / Pass -> Next Card -->
           <div id="timeoutControls" style="display:none;">
-            <button class="btn-next" onclick="nextCard()">➡️ SONRAKİ KELİME</button>
+            <button class="btn-next" onclick="nextCard()">➡️ SONRAKİ KELİME <span class="kbd-badge">Enter / Space</span></button>
           </div>
         </div>
       </div>
@@ -887,25 +1006,47 @@
         <button class="choice-btn modal-sec-btn" data-sec="0" onclick="selectDuration(0)">♾️ Süresiz</button>
       </div>
 
-      <span class="section-label">Sesli Telaffuz (3 sn aralıkla)</span>
+      <span class="section-label">Sesli Telaffuz (Cümle bitiminden 3 sn sonra tekrar)</span>
       <div class="option-grid">
         <button class="choice-btn selected" id="ttsOnBtn" onclick="toggleTTS(true)">🔊 Açık</button>
         <button class="choice-btn" id="ttsOffBtn" onclick="toggleTTS(false)">🔇 Kapalı</button>
       </div>
 
-      <span class="section-label">Mikrofon Zil Hassasiyeti</span>
-      <input type="range" id="micSensitivity" min="15" max="90" value="38" style="width:100%;" oninput="updateSensitivity(this.value)" />
-      <div style="font-size:0.82rem; color:#64748b; text-align:right;" id="sensLabel">Eşik: 38</div>
+      <span class="section-label">Mikrofon Zil Hassasiyeti &amp; Canlı Test</span>
+      <div class="mic-test-box">
+        <div style="display:flex; justify-content:space-between; font-size:0.84rem; font-weight:700;">
+          <span>Düşük değer = Daha hassas</span>
+          <span id="sensLabel">Eşik: 32</span>
+        </div>
+        <input type="range" id="micSensitivity" min="10" max="90" value="32" style="width:100%; margin-top:6px;" oninput="updateSensitivity(this.value)" />
+        <div class="mic-test-bar-bg">
+          <div class="mic-test-bar-fill" id="modalMicMeter"></div>
+          <div class="mic-test-threshold-line" id="modalMicThreshLine" style="left:32%;"></div>
+        </div>
+        <div style="display:flex; justify-content:space-between; align-items:center; margin-top:6px;">
+          <span style="font-size:0.8rem; color:#64748b;" id="modalMicStatus">Zil veya alkış sesi çıkararak kırmızı çizgiyi geçtiğini test et</span>
+          <button type="button" style="background:#4f46e5; color:#fff; border:none; border-radius:8px; padding:6px 10px; font-size:0.78rem; font-weight:800; cursor:pointer;" onclick="initMicrophone()">🎙️ Mikrofonu Başlat</button>
+        </div>
+      </div>
 
-      <span class="section-label">kelimeler.json Yapısı (Sunucuda Güncelleme)</span>
+      <span class="section-label">Klavye Kısayolları</span>
+      <div class="shortcut-list">
+        <div><strong>Space:</strong> Zil Çaldı / Cevapla (veya Sonraki Kelime)</div>
+        <div><strong>Enter:</strong> Türkçe Anlamını Göster / Kimse Bilmiyor / Sonraki Kelime</div>
+        <div><strong>1 – 8 Tuşları:</strong> Oyuncu Seçimi (#1 – #8)</div>
+        <div><strong>R Tuşu:</strong> ✅ Doğru (+1 Puan)</div>
+        <div><strong>F Tuşu:</strong> ❌ Yanlış (-1 Puan)</div>
+      </div>
+
+      <span class="section-label">kelimeler.json Yapısı</span>
       <div class="file-box">
         <div>Sunucuda <strong>index.html</strong> ile aynı klasörde bulunan <strong>kelimeler.json</strong> dosyasını güncellediğinde <strong>"Sunucudan Yenile"</strong> butonuna basman yeterlidir:</div>
         <pre>{
   "Goethe A1": [
     { "german": "der Apfel", "turkish": "elma" }
   ],
-  "Yeni Başlık": [
-    { "german": "das Auto", "turkish": "araba" }
+  "W-Fragen": [
+    { "german": "Womit fährst du zur Arbeit?", "turkish": "İşe neyle gidiyorsun?" }
   ]
 }</pre>
       </div>
@@ -945,25 +1086,33 @@
     let currentCard = null;
     let cardsSeenCount = 0;
     let isRoundLocked = false;
+    let lastStateTransitionTs = 0;
 
     let cardTimerInterval = null;
     let cardTimeLeft = 15;
-    let ttsInterval = null;
     let sessionTimerInterval = null;
     let sessionSeconds = 0;
     const MAX_SESSION_SECONDS = 3600;
 
+    // TTS Loop State (waits until speech finishes before scheduling repeat)
+    let ttsRepeatTimeout = null;
+    let ttsFallbackTimeout = null;
+    let ttsSessionToken = 0;
+    let activeUtterance = null;
+
+    // Audio / Mic State
     let audioCtx = null;
     let analyser = null;
     let micStream = null;
     let micLoopActive = false;
-    let micThreshold = 38;
+    let micThreshold = 32;
     let lastBellTimestamp = 0;
 
     async function init() {
       loadSavedPreferences();
       renderPlayerCountButtons();
       renderPlayerInputs();
+      setupKeyboardShortcuts();
       await fetchFromServer(false);
     }
 
@@ -975,9 +1124,109 @@
       const savedSens = safeStorageGet('almanca_mic_sens');
       if (savedSens !== null && !isNaN(parseInt(savedSens, 10))) {
         micThreshold = parseInt(savedSens, 10);
-        document.getElementById('micSensitivity').value = micThreshold;
-        document.getElementById('sensLabel').textContent = `Eşik: ${micThreshold}`;
       }
+      document.getElementById('micSensitivity').value = micThreshold;
+      document.getElementById('sensLabel').textContent = `Eşik: ${micThreshold}`;
+      document.getElementById('modalMicThreshLine').style.left = `${micThreshold}%`;
+    }
+
+    // Keyboard Shortcuts Handler
+    function setupKeyboardShortcuts() {
+      window.addEventListener('keydown', function(e) {
+        const tag = (e.target && e.target.tagName) ? e.target.tagName.toUpperCase() : '';
+        if (tag === 'INPUT' || tag === 'TEXTAREA' || tag === 'SELECT') return;
+
+        const modalOpen = document.getElementById('settingsModal').classList.contains('open');
+        if (modalOpen) {
+          if (e.key === 'Escape') {
+            e.preventDefault();
+            closeSettings();
+          }
+          return;
+        }
+
+        if (!document.getElementById('gameScreen').classList.contains('active')) return;
+        if (e.repeat) return;
+
+        const now = Date.now();
+        if (now - lastStateTransitionTs < 280) {
+          if (e.code === 'Space' || e.key === 'Enter') e.preventDefault();
+          return;
+        }
+
+        if (document.activeElement && document.activeElement.tagName === 'BUTTON') {
+          document.activeElement.blur();
+        }
+
+        const waitingVisible = document.getElementById('waitingControls').style.display !== 'none';
+        const judgeVisible = document.getElementById('judgeControls').classList.contains('active');
+        const nextVisible = document.getElementById('timeoutControls').style.display !== 'none';
+
+        // 1. Number keys 1..8 -> Select Player (#1..#8)
+        let digit = null;
+        if (e.key >= '1' && e.key <= '8') {
+          digit = parseInt(e.key, 10);
+        } else if (e.code && e.code.startsWith('Digit')) {
+          const d = parseInt(e.code.replace('Digit', ''), 10);
+          if (d >= 1 && d <= 8) digit = d;
+        } else if (e.code && e.code.startsWith('Numpad')) {
+          const d = parseInt(e.code.replace('Numpad', ''), 10);
+          if (d >= 1 && d <= 8) digit = d;
+        }
+
+        if (digit !== null && digit <= players.length) {
+          e.preventDefault();
+          activePlayerIndex = digit - 1;
+          renderWhoButtons();
+          renderLiveScoreboard();
+          return;
+        }
+
+        // 2. SPACE -> Zil Çaldı (when waiting) OR Sonraki Kelime (when round finished)
+        if (e.code === 'Space' || e.key === ' ') {
+          e.preventDefault();
+          if (waitingVisible && !isRoundLocked) {
+            triggerBell('Klavye Space');
+          } else if (nextVisible) {
+            nextCard();
+          }
+          return;
+        }
+
+        // 3. ENTER -> Kimse Bilmiyor (when waiting) OR Türkçe Anlamını Göster (when judging) OR Sonraki Kelime (when finished)
+        if (e.key === 'Enter' || e.code === 'Enter' || e.code === 'NumpadEnter') {
+          e.preventDefault();
+          if (waitingVisible && !isRoundLocked) {
+            handlePassCard();
+          } else if (judgeVisible) {
+            const revealBtn = document.getElementById('revealAnswerBtn');
+            if (revealBtn && revealBtn.style.display !== 'none') {
+              revealMeaningOnly();
+            }
+          } else if (nextVisible) {
+            nextCard();
+          }
+          return;
+        }
+
+        // 4. R -> Doğru (+1) in Judge Panel
+        if (e.code === 'KeyR' || (e.key && e.key.toLowerCase() === 'r')) {
+          if (judgeVisible) {
+            e.preventDefault();
+            submitVerdict(true);
+          }
+          return;
+        }
+
+        // 5. F -> Yanlış (-1) in Judge Panel
+        if (e.code === 'KeyF' || (e.key && e.key.toLowerCase() === 'f')) {
+          if (judgeVisible) {
+            e.preventDefault();
+            submitVerdict(false);
+          }
+          return;
+        }
+      });
     }
 
     function normalizeWordData(raw) {
@@ -1134,7 +1383,7 @@
       headings.forEach(heading => {
         const btn = document.createElement('button');
         btn.className = 'choice-btn' + (selectedCategory === heading ? ' selected' : '');
-        btn.innerHTML = `${escapeHtml(heading)}<small>${wordCategories[heading].length} Kelime</small>`;
+        btn.innerHTML = `<span class="cat-title">${escapeHtml(heading)}</span><small>${wordCategories[heading].length} Kelime</small>`;
         btn.onclick = () => {
           selectedCategory = heading;
           renderCategoryButtons();
@@ -1146,7 +1395,7 @@
         const allWords = getCombinedDeduplicatedWords();
         const allBtn = document.createElement('button');
         allBtn.className = 'choice-btn' + (selectedCategory === '__ALL__' ? ' selected' : '');
-        allBtn.innerHTML = `🌟 Tümü Karışık<small>${allWords.length} Kelime</small>`;
+        allBtn.innerHTML = `<span class="cat-title">🌟 Tümü Karışık</span><small>${allWords.length} Kelime</small>`;
         allBtn.onclick = () => {
           selectedCategory = '__ALL__';
           renderCategoryButtons();
@@ -1195,6 +1444,7 @@
     function updateSensitivity(val) {
       micThreshold = parseInt(val, 10);
       document.getElementById('sensLabel').textContent = `Eşik: ${micThreshold}`;
+      document.getElementById('modalMicThreshLine').style.left = `${micThreshold}%`;
       safeStorageSet('almanca_mic_sens', String(micThreshold));
     }
 
@@ -1317,6 +1567,7 @@
       document.getElementById('hudSessionTime').textContent = `Süre: ${mins}:${secs}`;
     }
 
+    // Microphone & Sensitive Bell / Sound Spike Detection
     async function initMicrophone() {
       try {
         if (!navigator.mediaDevices || !navigator.mediaDevices.getUserMedia) {
@@ -1326,7 +1577,7 @@
         if (!micStream) {
           micStream = await navigator.mediaDevices.getUserMedia({
             audio: {
-              echoCancellation: true,
+              echoCancellation: false,
               noiseSuppression: false,
               autoGainControl: false
             }
@@ -1339,12 +1590,16 @@
         if (audioCtx.state === 'suspended') {
           await audioCtx.resume();
         }
-        const source = audioCtx.createMediaStreamSource(micStream);
-        analyser = audioCtx.createAnalyser();
-        analyser.fftSize = 512;
-        source.connect(analyser);
+        if (!analyser) {
+          const source = audioCtx.createMediaStreamSource(micStream);
+          analyser = audioCtx.createAnalyser();
+          analyser.fftSize = 1024;
+          analyser.smoothingTimeConstant = 0.2;
+          source.connect(analyser);
+        }
 
-        updateMicUI(true, 'Zil Dinleniyor...');
+        updateMicUI(true, 'Zil Dinleniyor');
+        document.getElementById('modalMicStatus').textContent = '✅ Mikrofon aktif! Ses seviyesi kırmızı çizgiyi geçtiğinde zil çalar.';
         if (!micLoopActive) {
           micLoopActive = true;
           monitorAudioLoop();
@@ -1352,6 +1607,7 @@
       } catch (err) {
         console.warn('Mic permission denied or unavailable:', err);
         updateMicUI(false, 'Mikrofon İzni Yok');
+        document.getElementById('modalMicStatus').textContent = '⚠️ Mikrofon izni verilmedi veya cihaz bulunamadı.';
       }
     }
 
@@ -1364,49 +1620,125 @@
 
     function monitorAudioLoop() {
       if (!micLoopActive) return;
-      if (analyser && !isRoundLocked && document.getElementById('gameScreen').classList.contains('active')) {
-        const dataArray = new Uint8Array(analyser.frequencyBinCount);
-        analyser.getByteFrequencyData(dataArray);
-        let maxVal = 0;
-        for (let i = 20; i < Math.min(180, dataArray.length); i++) {
-          if (dataArray[i] > maxVal) maxVal = dataArray[i];
+
+      if (analyser) {
+        if (audioCtx && audioCtx.state === 'suspended') {
+          audioCtx.resume().catch(() => {});
         }
-        const triggerLevel = 75 + (micThreshold * 1.8);
-        const now = Date.now();
-        if (maxVal > triggerLevel && now - lastBellTimestamp > 1200) {
-          lastBellTimestamp = now;
-          triggerBell('Mikrofon Zili');
+
+        // 1. Time-domain transient peak (great for desk bells, claps, taps)
+        const timeData = new Uint8Array(analyser.fftSize);
+        analyser.getByteTimeDomainData(timeData);
+        let maxDeviation = 0;
+        for (let i = 0; i < timeData.length; i++) {
+          const dev = Math.abs(timeData[i] - 128);
+          if (dev > maxDeviation) maxDeviation = dev;
+        }
+        const timeLevel = Math.min(100, (maxDeviation / 115) * 100);
+
+        // 2. Frequency-domain peak in bell/clap spectrum (400 Hz - 9000 Hz)
+        const freqData = new Uint8Array(analyser.frequencyBinCount);
+        analyser.getByteFrequencyData(freqData);
+        let maxFreq = 0;
+        const startBin = 8;
+        const endBin = Math.min(200, freqData.length);
+        for (let i = startBin; i < endBin; i++) {
+          if (freqData[i] > maxFreq) maxFreq = freqData[i];
+        }
+        const freqLevel = Math.min(100, (maxFreq / 220) * 100);
+
+        // Combined normalized level (0..100)
+        const combinedLevel = Math.round(Math.max(timeLevel, freqLevel * 0.9));
+
+        const hudMeter = document.getElementById('hudMicMeter');
+        if (hudMeter) {
+          hudMeter.style.width = `${combinedLevel}%`;
+          hudMeter.style.background = combinedLevel >= micThreshold ? '#f59e0b' : '#22c55e';
+        }
+        const modalMeter = document.getElementById('modalMicMeter');
+        if (modalMeter) {
+          modalMeter.style.width = `${combinedLevel}%`;
+          modalMeter.style.background = combinedLevel >= micThreshold ? '#ef4444' : '#10b981';
+        }
+
+        if (!isRoundLocked && document.getElementById('gameScreen').classList.contains('active')) {
+          const now = Date.now();
+          if (combinedLevel >= micThreshold && now - lastBellTimestamp > 1000) {
+            lastBellTimestamp = now;
+            triggerBell('Mikrofon Zili');
+          }
         }
       }
+
       requestAnimationFrame(monitorAudioLoop);
     }
 
-    function speakCurrentWord() {
-      if (!ttsEnabled || !currentCard || !('speechSynthesis' in window)) return;
+    // Speech Synthesis: Waits for full sentence completion (onend) before repeating after 3 seconds
+    function speakCurrentWord(forceRestart) {
+      if (!currentCard || !('speechSynthesis' in window)) return;
+      if (!ttsEnabled && !forceRestart) return;
+
+      clearTimeout(ttsRepeatTimeout);
+      clearTimeout(ttsFallbackTimeout);
+
+      const token = ++ttsSessionToken;
+      const textToSpeak = currentCard.german;
+
       try {
         window.speechSynthesis.cancel();
-        const utter = new SpeechSynthesisUtterance(currentCard.german);
-        utter.lang = 'de-DE';
-        utter.rate = 0.92;
-        window.speechSynthesis.speak(utter);
-      } catch (e) {
-        console.warn('TTS error:', e);
-      }
+      } catch (e) {}
+
+      setTimeout(() => {
+        if (token !== ttsSessionToken) return;
+        if (!ttsEnabled && !forceRestart) return;
+
+        try {
+          const utter = new SpeechSynthesisUtterance(textToSpeak);
+          utter.lang = 'de-DE';
+          utter.rate = 0.92;
+          activeUtterance = utter;
+
+          const scheduleNextAfterCompletion = () => {
+            if (token !== ttsSessionToken) return;
+            clearTimeout(ttsFallbackTimeout);
+            clearTimeout(ttsRepeatTimeout);
+            if (!isRoundLocked && ttsEnabled && document.getElementById('gameScreen').classList.contains('active')) {
+              ttsRepeatTimeout = setTimeout(() => {
+                if (token === ttsSessionToken && !isRoundLocked && ttsEnabled) {
+                  speakCurrentWord(false);
+                }
+              }, 3000);
+            }
+          };
+
+          utter.onend = scheduleNextAfterCompletion;
+          utter.onerror = scheduleNextAfterCompletion;
+
+          const generousMs = Math.max(5000, textToSpeak.length * 130 + 3000);
+          ttsFallbackTimeout = setTimeout(() => {
+            if (token === ttsSessionToken && !window.speechSynthesis.speaking) {
+              scheduleNextAfterCompletion();
+            }
+          }, generousMs);
+
+          window.speechSynthesis.speak(utter);
+        } catch (e) {
+          console.warn('TTS error:', e);
+        }
+      }, 60);
     }
 
     function startTTSLoop() {
       stopTTSLoop();
       if (!ttsEnabled) return;
-      speakCurrentWord();
-      ttsInterval = setInterval(() => {
-        if (!isRoundLocked && ttsEnabled) {
-          speakCurrentWord();
-        }
-      }, 3000);
+      speakCurrentWord(false);
     }
 
     function stopTTSLoop() {
-      clearInterval(ttsInterval);
+      ttsSessionToken++;
+      clearTimeout(ttsRepeatTimeout);
+      clearTimeout(ttsFallbackTimeout);
+      activeUtterance = null;
       if ('speechSynthesis' in window) {
         try {
           window.speechSynthesis.cancel();
@@ -1414,9 +1746,11 @@
       }
     }
 
+    // Card Progression
     function nextCard() {
       clearInterval(cardTimerInterval);
       stopTTSLoop();
+      lastStateTransitionTs = Date.now();
 
       if (deck.length === 0) {
         endGame();
@@ -1475,6 +1809,7 @@
     function triggerBell(source) {
       if (isRoundLocked) return;
       isRoundLocked = true;
+      lastStateTransitionTs = Date.now();
       clearInterval(cardTimerInterval);
       stopTTSLoop();
 
@@ -1488,6 +1823,7 @@
       document.getElementById('timeoutControls').style.display = 'none';
 
       renderWhoButtons();
+      renderLiveScoreboard();
       document.getElementById('judgeControls').classList.add('active');
     }
 
@@ -1502,10 +1838,11 @@
       players.forEach((p, idx) => {
         const btn = document.createElement('button');
         btn.className = 'who-btn' + (idx === activePlayerIndex ? ' active' : '');
-        btn.textContent = `#${p.id} ${p.name}`;
+        btn.innerHTML = `<span class="kbd-badge dark" style="margin-left:0; margin-right:5px;">${p.id}</span>${escapeHtml(p.name)}`;
         btn.onclick = () => {
           activePlayerIndex = idx;
           renderWhoButtons();
+          renderLiveScoreboard();
         };
         grid.appendChild(btn);
       });
@@ -1513,6 +1850,7 @@
 
     function submitVerdict(isCorrect) {
       if (!currentCard) return;
+      lastStateTransitionTs = Date.now();
       const playerName = players[activePlayerIndex].name;
       const feedbackTag = document.getElementById('revealFeedbackTag');
 
@@ -1538,6 +1876,7 @@
     function handlePassCard() {
       if (isRoundLocked) return;
       isRoundLocked = true;
+      lastStateTransitionTs = Date.now();
       clearInterval(cardTimerInterval);
       stopTTSLoop();
 
@@ -1560,6 +1899,7 @@
 
     function handleCardTimeout() {
       isRoundLocked = true;
+      lastStateTransitionTs = Date.now();
       clearInterval(cardTimerInterval);
       stopTTSLoop();
 
@@ -1588,11 +1928,11 @@
     function renderLiveScoreboard() {
       const strip = document.getElementById('liveScoreboard');
       strip.innerHTML = '';
-      players.forEach(p => {
+      players.forEach((p, idx) => {
         const chip = document.createElement('div');
-        chip.className = 'score-chip';
+        chip.className = 'score-chip' + (idx === activePlayerIndex ? ' selected-player' : '');
         chip.innerHTML = `
-          <div class="p-name">#${p.id} ${escapeHtml(p.name)}</div>
+          <div class="p-name">[${p.id}] ${escapeHtml(p.name)}</div>
           <div class="p-pts">${p.score}</div>
         `;
         strip.appendChild(chip);
