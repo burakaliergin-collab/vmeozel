@@ -5992,391 +5992,391 @@
   "Personalpronomen (Kişi Zamirleri)": [
     {
       "german": "Wo ist der Schlüssel? Er liegt auf dem Tisch.",
-      "turkish": "Anahtar nerede? O masanın üzerinde duruyor."
+      "turkish": "Anahtar nerede? O masanın üzerinde duruyor. (der Schlüssel eril olduğu için 'er' kullanılır.)"
     },
     {
       "german": "Wo ist die Lampe? Sie steht neben dem Bett.",
-      "turkish": "Lamba nerede? O yatağın yanında duruyor."
+      "turkish": "Lamba nerede? O yatağın yanında duruyor. (die Lampe dişil olduğu için 'sie' kullanılır.)"
     },
     {
       "german": "Wo ist das Handy? Es liegt in der Tasche.",
-      "turkish": "Telefon nerede? O çantanın içinde duruyor."
+      "turkish": "Telefon nerede? O çantanın içinde duruyor. (das Handy nötr olduğu için 'es' kullanılır.)"
     },
     {
       "german": "Wo sind die Schuhe? Sie stehen im Flur.",
-      "turkish": "Ayakkabılar nerede? Onlar koridorda duruyor."
+      "turkish": "Ayakkabılar nerede? Onlar koridorda duruyor. (die Schuhe çoğul olduğu için 'sie' kullanılır.)"
     },
     {
       "german": "Ich bin bereit, aber du bist noch müde.",
-      "turkish": "Ben hazırım ama sen hâlâ yorgunsun."
+      "turkish": "Ben hazırım ama sen hâlâ yorgunsun. (ich: 1. tekil kişi; du: 2. tekil kişi, yalın hâl.)"
     },
     {
       "german": "Wir kaufen heute ein neues Sofa.",
-      "turkish": "Biz bugün yeni bir kanepe satın alıyoruz."
+      "turkish": "Biz bugün yeni bir kanepe satın alıyoruz. (wir: 1. çoğul kişi, yalın hâl.)"
     },
     {
       "german": "Habt ihr den Ausweis dabei?",
-      "turkish": "Kimliğiniz yanınızda mı?"
+      "turkish": "Kimliğiniz yanınızda mı? (ihr: 2. çoğul kişi, samimi hitap, yalın hâl.)"
     },
     {
       "german": "Haben Sie kurz Zeit für mich?",
-      "turkish": "Benim için kısa bir vaktiniz var mı?"
+      "turkish": "Benim için kısa bir vaktiniz var mı? (Sie: resmî hitap, yalın hâl; mich: 'für' edatı akuzatif ister.)"
     },
     {
       "german": "Siehst du den Stift? Ja, ich sehe ihn.",
-      "turkish": "Kalemi görüyor musun? Evet, onu görüyorum."
+      "turkish": "Kalemi görüyor musun? Evet, onu görüyorum. (ihn: 'sehen' fiili akuzatif ister; der Stift eril olduğu için 'ihn'.)"
     },
     {
       "german": "Suchst du die Brille? Nein, ich habe sie schon.",
-      "turkish": "Gözlüğü mü arıyorsun? Hayır, o zaten bende."
+      "turkish": "Gözlüğü mü arıyorsun? Hayır, o zaten bende. (sie: 'haben' fiili akuzatif ister; die Brille dişil.)"
     },
     {
       "german": "Brauchst du das Buch? Ja, ich nehme es.",
-      "turkish": "Kitaba ihtiyacın var mı? Evet, onu alıyorum."
+      "turkish": "Kitaba ihtiyacın var mı? Evet, onu alıyorum. (es: 'nehmen' fiili akuzatif ister; das Buch nötr.)"
     },
     {
       "german": "Findest du die Tickets? Ja, ich habe sie hier.",
-      "turkish": "Biletleri bulabiliyor musun? Evet, onlar burada elimde."
+      "turkish": "Biletleri bulabiliyor musun? Evet, onlar burada elimde. (sie: akuzatif çoğul; die Tickets çoğul.)"
     },
     {
       "german": "Kannst du mich gut hören?",
-      "turkish": "Beni iyi duyabiliyor musun?"
+      "turkish": "Beni iyi duyabiliyor musun? (mich: 'hören' fiili akuzatif ister; 1. tekil kişi.)"
     },
     {
       "german": "Ich rufe dich heute Abend an.",
-      "turkish": "Seni bu akşam telefonla arayacağım."
+      "turkish": "Seni bu akşam telefonla arayacağım. (dich: 'anrufen' fiili akuzatif ister; 2. tekil kişi.)"
     },
     {
       "german": "Der Lehrer fragt uns nach den Hausaufgaben.",
-      "turkish": "Öğretmen bize ev ödevlerini soruyor."
+      "turkish": "Öğretmen bize ev ödevlerini soruyor. (uns: 'fragen' fiili akuzatif ister; 1. çoğul kişi.)"
     },
     {
       "german": "Ich lade euch morgen zum Essen ein.",
-      "turkish": "Sizi yarın yemeğe davet ediyorum."
+      "turkish": "Sizi yarın yemeğe davet ediyorum. (euch: 'einladen' fiili akuzatif ister; 2. çoğul kişi.)"
     },
     {
       "german": "Er kennt den Weg nicht und sucht ihn auf der Karte.",
-      "turkish": "O yolu bilmiyor ve haritada onu arıyor."
+      "turkish": "O yolu bilmiyor ve haritada onu arıyor. (ihn: 'suchen' fiili akuzatif ister; der Weg eril.)"
     },
     {
       "german": "Die Tasche ist sehr schön, ich kaufe sie.",
-      "turkish": "Çanta çok güzel, onu satın alıyorum."
+      "turkish": "Çanta çok güzel, onu satın alıyorum. (sie: 'kaufen' fiili akuzatif ister; die Tasche dişil.)"
     },
     {
       "german": "Das Fenster ist schmutzig, wir putzen es.",
-      "turkish": "Pencere kirli, onu temizliyoruz."
+      "turkish": "Pencere kirli, onu temizliyoruz. (es: 'putzen' fiili akuzatif ister; das Fenster nötr.)"
     },
     {
       "german": "Ich begleite Sie gerne bis zur Tür.",
-      "turkish": "Size kapıya kadar memnuniyetle eşlik ederim."
+      "turkish": "Size kapıya kadar memnuniyetle eşlik ederim. (Sie: 'begleiten' fiili akuzatif ister; resmî hitap.)"
     },
     {
       "german": "Gehört der Mantel dir? Ja, er gehört mir.",
-      "turkish": "Palto sana mı ait? Evet, bana ait."
+      "turkish": "Palto sana mı ait? Evet, bana ait. (dir/mir: 'gehören' fiili datif ister; 2. tekil ve 1. tekil datif.)"
     },
     {
       "german": "Die Jacke passt ihm sehr gut.",
-      "turkish": "Ceket ona çok iyi uyuyor."
+      "turkish": "Ceket ona çok iyi uyuyor. (ihm: 'passen' fiili datif ister; 3. tekil eril datif.)"
     },
     {
       "german": "Das neue Kleid gefällt ihr wirklich gut.",
-      "turkish": "Yeni elbise onun gerçekten çok hoşuna gidiyor."
+      "turkish": "Yeni elbise onun gerçekten çok hoşuna gidiyor. (ihr: 'gefallen' fiili datif ister; 3. tekil dişil datif.)"
     },
     {
       "german": "Dem Kind ist kalt, ich bringe ihm eine Decke.",
-      "turkish": "Çocuk üşüyor, ona bir battaniye getiriyorum."
+      "turkish": "Çocuk üşüyor, ona bir battaniye getiriyorum. (ihm: 'bringen' fiili datif ister; das Kind nötr → 3. tekil nötr datif 'ihm'.)"
     },
     {
       "german": "Kannst du uns bitte kurz helfen?",
-      "turkish": "Bize lütfen biraz yardım edebilir misin?"
+      "turkish": "Bize lütfen biraz yardım edebilir misin? (uns: 'helfen' fiili datif ister; 1. çoğul kişi datif.)"
     },
     {
       "german": "Schmeckt euch der Kaffee?",
-      "turkish": "Kahve hoşunuza gidiyor mu?"
+      "turkish": "Kahve hoşunuza gidiyor mu? (euch: 'schmecken' fiili datif ister; 2. çoğul kişi datif.)"
     },
     {
       "german": "Die Kinder spielen im Garten und ich gebe ihnen Wasser.",
-      "turkish": "Çocuklar bahçede oynuyor ve ben onlara su veriyorum."
+      "turkish": "Çocuklar bahçede oynuyor ve ben onlara su veriyorum. (ihnen: 'geben' fiili datif ister; die Kinder çoğul → 3. çoğul datif 'ihnen'.)"
     },
     {
       "german": "Ich danke Ihnen herzlich für die Hilfe.",
-      "turkish": "Yardım için size içtenlikle teşekkür ederim."
+      "turkish": "Yardım için size içtenlikle teşekkür ederim. (Ihnen: 'danken' fiili datif ister; resmî hitap → datif 'Ihnen'.)"
     },
     {
       "german": "Ich zeige ihm morgen den neuen Vertrag.",
-      "turkish": "Ona yarın yeni sözleşmeyi göstereceğim."
+      "turkish": "Ona yarın yeni sözleşmeyi göstereceğim. (ihm: 'zeigen' fiili datif ister; 3. tekil eril datif.)"
     },
     {
       "german": "Er schickt ihr eine Nachricht auf das Handy.",
-      "turkish": "O ona cep telefonuna bir mesaj gönderiyor."
+      "turkish": "O ona cep telefonuna bir mesaj gönderiyor. (ihr: 'schicken' fiili datif ister; 3. tekil dişil datif.)"
     },
     {
       "german": "Ich sehe den Mann und gebe ihm den Schlüssel.",
-      "turkish": "Adamı görüyorum ve ona anahtarı veriyorum."
+      "turkish": "Adamı görüyorum ve ona anahtarı veriyorum. (ihm: 'geben' fiili datif ister; der Mann eril → datif 'ihm'.)"
     },
     {
       "german": "Dort steht der Wagen, ich wasche ihn heute.",
-      "turkish": "Araba orada duruyor, bugün onu yıkıyorum."
+      "turkish": "Araba orada duruyor, bugün onu yıkıyorum. (ihn: 'waschen' fiili akuzatif ister; der Wagen eril.)"
     },
     {
       "german": "Meine Schwester ist hier, ich helfe ihr bei der Arbeit.",
-      "turkish": "Kız kardeşim burada, işinde ona yardım ediyorum."
+      "turkish": "Kız kardeşim burada, işinde ona yardım ediyorum. (ihr: 'helfen' fiili datif ister; die Schwester dişil → datif 'ihr'.)"
     },
     {
       "german": "Dort warten die Kunden. Ich begrüße sie und gebe ihnen die Dokumente.",
-      "turkish": "Müşteriler orada bekliyor. Onları selamlıyorum ve onlara belgeleri veriyorum."
+      "turkish": "Müşteriler orada bekliyor. Onları selamlıyorum ve onlara belgeleri veriyorum. (sie: 'begrüßen' akuzatif; ihnen: 'geben' datif ister; die Kunden çoğul.)"
     },
     {
       "german": "Das Fahrrad ist kaputt, aber ich repariere es.",
-      "turkish": "Bisiklet bozuk ama onu tamir ediyorum."
+      "turkish": "Bisiklet bozuk ama onu tamir ediyorum. (es: 'reparieren' akuzatif ister; das Fahrrad nötr.)"
     },
     {
       "german": "Das Baby schläft, bitte gib ihm keine Milch mehr.",
-      "turkish": "Bebek uyuyor, lütfen ona artık süt verme."
+      "turkish": "Bebek uyuyor, lütfen ona artık süt verme. (ihm: 'geben' fiili datif ister; das Baby nötr → datif 'ihm'.)"
     }
   ],
   "Possessivartikel (İyelik Artikelleri)": [
     {
       "german": "Mein Schlüssel liegt auf dem Tisch.",
-      "turkish": "Benim anahtarım masanın üzerinde duruyor."
+      "turkish": "Benim anahtarım masanın üzerinde duruyor. (mein: 1. tekil iyelik; der Schlüssel eril → 'mein'.)"
     },
     {
       "german": "Meine Tasche ist heute sehr schwer.",
-      "turkish": "Benim çantam bugün çok ağır."
+      "turkish": "Benim çantam bugün çok ağır. (meine: die Tasche dişil → '-e' eki.)"
     },
     {
       "german": "Mein Handy ist leider kaputt.",
-      "turkish": "Benim telefonum maalesef bozuk."
+      "turkish": "Benim telefonum maalesef bozuk. (mein: das Handy nötr → 'mein'.)"
     },
     {
       "german": "Meine Schuhe stehen vor der Tür.",
-      "turkish": "Benim ayakkabılarım kapının önünde duruyor."
+      "turkish": "Benim ayakkabılarım kapının önünde duruyor. (meine: die Schuhe çoğul → 'meine'.)"
     },
     {
       "german": "Dein Kaffee wird sonst kalt.",
-      "turkish": "Yoksa kahven soğuyacak."
+      "turkish": "Yoksa kahven soğuyacak. (dein: 2. tekil iyelik; der Kaffee eril.)"
     },
     {
       "german": "Deine Brille liegt neben dem Buch.",
-      "turkish": "Senin gözlüğün kitabın yanında duruyor."
+      "turkish": "Senin gözlüğün kitabın yanında duruyor. (deine: die Brille dişil.)"
     },
     {
       "german": "Sein neuer Wagen steht vor dem Haus.",
-      "turkish": "Onun yeni arabası evin önünde duruyor."
+      "turkish": "Onun yeni arabası evin önünde duruyor. (sein: 3. tekil eril sahibi; der Wagen eril.)"
     },
     {
       "german": "Seine Idee gefällt mir wirklich sehr.",
-      "turkish": "Onun fikri gerçekten çok hoşuma gidiyor."
+      "turkish": "Onun fikri gerçekten çok hoşuma gidiyor. (seine: die Idee dişil.)"
     },
     {
       "german": "Ihr Kind geht schon in die Schule.",
-      "turkish": "Onun çocuğu artık okula gidiyor."
+      "turkish": "Onun çocuğu artık okula gidiyor. (ihr: 3. tekil dişil sahibi; das Kind nötr → 'ihr'.)"
     },
     {
       "german": "Unser Tisch ist groß genug für alle.",
-      "turkish": "Bizim masamız herkes için yeterince büyük."
+      "turkish": "Bizim masamız herkes için yeterince büyük. (unser: 1. çoğul iyelik; der Tisch eril.)"
     },
     {
       "german": "Euer Zug fährt in zehn Minuten ab.",
-      "turkish": "Sizin treniniz on dakika içinde kalkıyor."
+      "turkish": "Sizin treniniz on dakika içinde kalkıyor. (euer: 2. çoğul iyelik; der Zug eril.)"
     },
     {
       "german": "Ihre Dokumente sind vollständig.",
-      "turkish": "Belgeleriniz eksiksiz."
+      "turkish": "Belgeleriniz eksiksiz. (Ihre: resmî hitap iyelik; die Dokumente çoğul → 'Ihre'.)"
     },
     {
       "german": "Ich suche meinen Stift schon seit zehn Minuten.",
-      "turkish": "On dakikadır kalemimi arıyorum."
+      "turkish": "On dakikadır kalemimi arıyorum. (meinen: 'suchen' akuzatif ister; der Stift eril → '-en'.)"
     },
     {
       "german": "Ich nehme meine Jacke mit, weil es regnet.",
-      "turkish": "Yağmur yağdığı için ceketimi yanıma alıyorum."
+      "turkish": "Yağmur yağdığı için ceketimi yanıma alıyorum. (meine: 'mitnehmen' akuzatif ister; die Jacke dişil.)"
     },
     {
       "german": "Ich habe mein Ticket bereits gekauft.",
-      "turkish": "Biletimi çoktan satın aldım."
+      "turkish": "Biletimi çoktan satın aldım. (mein: das Ticket nötr → akuzatif 'mein'.)"
     },
     {
       "german": "Hast du deinen Ausweis gefunden?",
-      "turkish": "Kimliğini buldun mu?"
+      "turkish": "Kimliğini buldun mu? (deinen: der Ausweis eril → akuzatif '-en'.)"
     },
     {
       "german": "Vergiss bitte deine Karte nicht.",
-      "turkish": "Lütfen kartını unutma."
+      "turkish": "Lütfen kartını unutma. (deine: die Karte dişil → akuzatif 'deine'.)"
     },
     {
       "german": "Er repariert heute sein altes Fahrrad.",
-      "turkish": "O bugün eski bisikletini tamir ediyor."
+      "turkish": "O bugün eski bisikletini tamir ediyor. (sein: das Fahrrad nötr → akuzatif 'sein'.)"
     },
     {
       "german": "Er packt seine Koffer für die Reise.",
-      "turkish": "O yolculuk için bavullarını topluyor."
+      "turkish": "O yolculuk için bavullarını topluyor. (seine: die Koffer çoğul → akuzatif 'seine'.)"
     },
     {
       "german": "Sie putzt gerade ihre Fenster.",
-      "turkish": "O şu an pencerelerini siliyor."
+      "turkish": "O şu an pencerelerini siliyor. (ihre: die Fenster çoğul → akuzatif 'ihre'.)"
     },
     {
       "german": "Wir besuchen am Wochenende unsere Freunde.",
-      "turkish": "Hafta sonu arkadaşlarımızı ziyaret ediyoruz."
+      "turkish": "Hafta sonu arkadaşlarımızı ziyaret ediyoruz. (unsere: die Freunde çoğul → akuzatif 'unsere'.)"
     },
     {
       "german": "Habt ihr euer Gepäck schon abgeholt?",
-      "turkish": "Bagajınızı çoktan teslim aldınız mı?"
+      "turkish": "Bagajınızı çoktan teslim aldınız mı? (euer: das Gepäck nötr → akuzatif 'euer'.)"
     },
     {
       "german": "Können Sie bitte Ihren Namen hier schreiben?",
-      "turkish": "Lütfen adınızı buraya yazabilir misiniz?"
+      "turkish": "Lütfen adınızı buraya yazabilir misiniz? (Ihren: der Name eril → akuzatif '-en'; resmî hitap.)"
     },
     {
       "german": "Die Kinder räumen ihre Zimmer auf.",
-      "turkish": "Çocuklar odalarını topluyor."
+      "turkish": "Çocuklar odalarını topluyor. (ihre: die Zimmer çoğul → akuzatif 'ihre'.)"
     },
     {
       "german": "Ich fahre jeden Tag mit meinem Auto zur Arbeit.",
-      "turkish": "Her gün arabamla işe gidiyorum."
+      "turkish": "Her gün arabamla işe gidiyorum. (meinem: 'mit' edatı datif ister; das Auto nötr → 'meinem'.)"
     },
     {
       "german": "Der Schlüssel ist in meiner Tasche.",
-      "turkish": "Anahtar benim çantamda."
+      "turkish": "Anahtar benim çantamda. (meiner: 'in' (yer) datif ister; die Tasche dişil → 'meiner'.)"
     },
     {
       "german": "Ich helfe meinem Bruder beim Umzug.",
-      "turkish": "Taşınmada erkek kardeşime yardım ediyorum."
+      "turkish": "Taşınmada erkek kardeşime yardım ediyorum. (meinem: 'helfen' datif ister; der Bruder eril.)"
     },
     {
       "german": "Gehst du heute mit deinem Hund spazieren?",
-      "turkish": "Bugün köpeğinle yürüyüşe çıkıyor musun?"
+      "turkish": "Bugün köpeğinle yürüyüşe çıkıyor musun? (deinem: 'mit' datif ister; der Hund eril.)"
     },
     {
       "german": "Er spielt mit seinen Freunden im Park.",
-      "turkish": "O parkta arkadaşlarıyla oynuyor."
+      "turkish": "O parkta arkadaşlarıyla oynuyor. (seinen: 'mit' datif ister; die Freunde çoğul → '-en'.)"
     },
     {
       "german": "Sie spricht gerade mit ihrer Mutter am Telefon.",
-      "turkish": "O şu an telefonda annesiyle konuşuyor."
+      "turkish": "O şu an telefonda annesiyle konuşuyor. (ihrer: 'mit' datif ister; die Mutter dişil → 'ihrer'.)"
     },
     {
       "german": "Wir wohnen seit September in unserer neuen Wohnung.",
-      "turkish": "Eylülden beri yeni dairemizde oturuyoruz."
+      "turkish": "Eylülden beri yeni dairemizde oturuyoruz. (unserer: 'in' datif ister; die Wohnung dişil → 'unserer'.)"
     },
     {
       "german": "Wie geht es eurem Sohn in der Schule?",
-      "turkish": "Oğlunuzun okulda durumu nasıl?"
+      "turkish": "Oğlunuzun okulda durumu nasıl? (eurem: 'es geht' datif ister; der Sohn eril → 'eurem'.)"
     },
     {
       "german": "Die Eltern sind mit ihren Kindern im Urlaub.",
-      "turkish": "Ebeveynler çocuklarıyla tatilde."
+      "turkish": "Ebeveynler çocuklarıyla tatilde. (ihren: 'mit' datif ister; die Kinder çoğul → 'ihren'.)"
     },
     {
       "german": "Ich bin mit Ihrer Arbeit sehr zufrieden.",
-      "turkish": "Çalışmanızdan çok memnunum."
+      "turkish": "Çalışmanızdan çok memnunum. (Ihrer: 'mit' datif ister; die Arbeit dişil; resmî hitap → 'Ihrer'.)"
     },
     {
       "german": "Der Ball liegt unter seinem Bett.",
-      "turkish": "Top onun yatağının altında duruyor."
+      "turkish": "Top onun yatağının altında duruyor. (seinem: 'unter' (yer) datif ister; das Bett nötr → 'seinem'.)"
     },
     {
       "german": "Sie gibt ihrem Kind ein Glas Wasser.",
-      "turkish": "O çocuğuna bir bardak su veriyor."
+      "turkish": "O çocuğuna bir bardak su veriyor. (ihrem: 'geben' datif ister; das Kind nötr → 'ihrem'.)"
     }
   ],
   "Possessivpronomen (İyelik Zamirleri)": [
     {
       "german": "Ist das dein Schlüssel? Ja, das ist meiner.",
-      "turkish": "Bu senin anahtarın mı? Evet, bu benimki."
+      "turkish": "Bu senin anahtarın mı? Evet, bu benimki. (meiner: 'der Schlüssel' eril → yalın hâl iyelik zamiri 'meiner'.)"
     },
     {
       "german": "Ist das deine Tasche? Ja, das ist meine.",
-      "turkish": "Bu senin çantan mı? Evet, bu benimki."
+      "turkish": "Bu senin çantan mı? Evet, bu benimki. (meine: die Tasche dişil → 'meine'.)"
     },
     {
       "german": "Ist das dein Handy? Ja, das ist meins.",
-      "turkish": "Bu senin telefonun mu? Evet, bu benimki."
+      "turkish": "Bu senin telefonun mu? Evet, bu benimki. (meins: das Handy nötr → 'meins'.)"
     },
     {
       "german": "Sind das deine Schuhe? Ja, das sind meine.",
-      "turkish": "Bunlar senin ayakkabıların mı? Evet, bunlar benimkiler."
+      "turkish": "Bunlar senin ayakkabıların mı? Evet, bunlar benimkiler. (meine: çoğul → 'meine'.)"
     },
     {
       "german": "Mein Kaffee ist kalt, wie ist deiner?",
-      "turkish": "Benim kahvem soğuk, seninki nasıl?"
+      "turkish": "Benim kahvem soğuk, seninki nasıl? (deiner: der Kaffee eril → 'deiner'.)"
     },
     {
       "german": "Meine Jacke ist schwarz, welche Farbe hat deine?",
-      "turkish": "Benim ceketim siyah, seninki ne renk?"
+      "turkish": "Benim ceketim siyah, seninki ne renk? (deine: die Jacke dişil → 'deine'.)"
     },
     {
       "german": "Unser Auto ist klein, aber seins ist sehr groß.",
-      "turkish": "Bizim arabamız küçük ama onunki çok büyük."
+      "turkish": "Bizim arabamız küçük ama onunki çok büyük. (seins: das Auto nötr → 'seins'.)"
     },
     {
       "german": "Wessen Brille liegt hier? Das ist ihre.",
-      "turkish": "Burada kimin gözlüğü duruyor? Bu onunki."
+      "turkish": "Burada kimin gözlüğü duruyor? Bu onunki. (ihre: die Brille dişil → 'ihre'.)"
     },
     {
       "german": "Euer Tisch ist rund, unserer ist eckig.",
-      "turkish": "Sizin masanız yuvarlak, bizimki köşeli."
+      "turkish": "Sizin masanız yuvarlak, bizimki köşeli. (unserer: der Tisch eril → 'unserer'.)"
     },
     {
       "german": "Mein Ticket habe ich schon, wo ist eures?",
-      "turkish": "Benim biletim zaten bende, sizinki nerede?"
+      "turkish": "Benim biletim zaten bende, sizinki nerede? (eures: das Ticket nötr → 'eures'.)"
     },
     {
       "german": "Ich finde meinen Stift nicht, kannst du mir deinen leihen?",
-      "turkish": "Kalemimi bulamıyorum, bana seninkini ödünç verebilir misin?"
+      "turkish": "Kalemimi bulamıyorum, bana seninkini ödünç verebilir misin? (deinen: 'leihen' akuzatif ister; der Stift eril → '-en'.)"
     },
     {
       "german": "Ich habe meine Karte vergessen, nimmst du deine mit?",
-      "turkish": "Kartımı unuttum, seninkini yanına alır mısın?"
+      "turkish": "Kartımı unuttum, seninkini yanına alır mısın? (deine: 'mitnehmen' akuzatif ister; die Karte dişil.)"
     },
     {
       "german": "Er hat sein Buch dabei, aber ich habe meins zu Hause gelassen.",
-      "turkish": "Onun kitabı yanında ama ben benimkini evde bıraktım."
+      "turkish": "Onun kitabı yanında ama ben benimkini evde bıraktım. (meins: das Buch nötr → akuzatif 'meins'.)"
     },
     {
       "german": "Sie sucht ihren Ausweis, und er sucht seinen.",
-      "turkish": "Kadın kendi kimliğini arıyor, adam da kendininkini arıyor."
+      "turkish": "Kadın kendi kimliğini arıyor, adam da kendininkini arıyor. (seinen: der Ausweis eril → akuzatif '-en'.)"
     },
     {
       "german": "Wir putzen heute unsere Fenster und morgen eure.",
-      "turkish": "Bugün bizim pencerelerimizi temizliyoruz, yarın sizinkileri."
+      "turkish": "Bugün bizim pencerelerimizi temizliyoruz, yarın sizinkileri. (eure: die Fenster çoğul → akuzatif 'eure'.)"
     },
     {
       "german": "Ich brauche einen Regenschirm, gibst du mir deinen?",
-      "turkish": "Bir şemsiyeye ihtiyacım var, bana seninkini verir misin?"
+      "turkish": "Bir şemsiyeye ihtiyacım var, bana seninkini verir misin? (deinen: der Regenschirm eril → akuzatif '-en'.)"
     },
     {
       "german": "Sie hat ihre Tasche schon gepackt, hast du deine auch fertig?",
-      "turkish": "O çantasını çoktan hazırladı, sen seninkini de hazırladın mı?"
+      "turkish": "O çantasını çoktan hazırladı, sen seninkini de hazırladın mı? (deine: die Tasche dişil → akuzatif 'deine'.)"
     },
     {
       "german": "Ich trinke meinen Tee, trinkst du deinen nicht?",
-      "turkish": "Ben çayımı içiyorum, sen seninkini içmiyor musun?"
+      "turkish": "Ben çayımı içiyorum, sen seninkini içmiyor musun? (deinen: der Tee eril → akuzatif '-en'.)"
     },
     {
       "german": "Ich fahre heute nicht mit meinem Auto, sondern mit deinem.",
-      "turkish": "Bugün benim arabamla değil, seninkiyle gidiyorum."
+      "turkish": "Bugün benim arabamla değil, seninkiyle gidiyorum. (deinem: 'mit' datif ister; das Auto nötr → 'deinem'.)"
     },
     {
       "german": "Der Schlüssel ist nicht in meiner Tasche, vielleicht ist er in deiner.",
-      "turkish": "Anahtar benim çantamda değil, belki seninkindedir."
+      "turkish": "Anahtar benim çantamda değil, belki seninkindedir. (deiner: 'in' datif ister; die Tasche dişil → 'deiner'.)"
     },
     {
       "german": "Ich spiele heute mit meinem Ball, nicht mit seinem.",
-      "turkish": "Bugün benim topumla oynuyorum, onunkiyle değil."
+      "turkish": "Bugün benim topumla oynuyorum, onunkiyle değil. (seinem: 'mit' datif ister; der Ball eril → 'seinem'.)"
     },
     {
       "german": "Wir wohnen in unserer Wohnung, und sie wohnen in ihrer.",
-      "turkish": "Biz kendi dairemizde oturuyoruz, onlar da kendi dairelerinde oturuyor."
+      "turkish": "Biz kendi dairemizde oturuyoruz, onlar da kendi dairelerinde oturuyor. (ihrer: 'in' datif ister; die Wohnung dişil → 'ihrer'.)"
     },
     {
       "german": "Er schreibt mit meinem Stift, weil er mit seinem nicht schreiben kann.",
-      "turkish": "Benim kalemimle yazıyor, çünkü kendi kalemiyle yazamıyor."
+      "turkish": "Benim kalemimle yazıyor, çünkü kendi kalemiyle yazamıyor. (seinem: 'mit' datif ister; der Stift eril → 'seinem'.)"
     },
     {
       "german": "Ich bin mit meiner Arbeit fertig, bist du mit deiner auch fertig?",
-      "turkish": "Ben işimi bitirdim, sen seninkini de bitirdin mi?"
+      "turkish": "Ben işimi bitirdim, sen seninkini de bitirdin mi? (deiner: 'mit' datif ister; die Arbeit dişil → 'deiner'.)"
     }
   ]
 }
